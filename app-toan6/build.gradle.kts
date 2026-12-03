@@ -13,11 +13,21 @@ android {
         applicationId = "vn.toan6.giaibaitap"
         minSdk = 26
         targetSdk = 35
-        versionCode = 7
-        versionName = "0.7.0-preview"
+        versionCode = 8
+        versionName = "0.7.1-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+    // Khoá ký cố định cho bản xem thử: mọi APK từ CI cùng chữ ký nên cài đè được, giữ dữ liệu.
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("xem-thu.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
     buildTypes {
+        debug { signingConfig = signingConfigs.getByName("debug") }
         release { isMinifyEnabled = false }
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
