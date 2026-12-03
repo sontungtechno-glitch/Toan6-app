@@ -60,7 +60,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                 }
             }
         },
-        bottomBar = { if (vm.focus.value != null) MathKeypad(onKey = vm::key) },
+        bottomBar = { if (vm.focus.value != null) MathKeypad(onKey = vm::key, hasNext = vm.nextSlot() != null) },
         containerColor = Paper,
     ) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("exercise"), verticalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -119,6 +119,9 @@ private fun WorkArea(vm: ExerciseViewModel, item: vn.toan6.core.content.Item) {
 
 @Composable
 private fun ModeChip(text: String, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
-    Text(text, style = MaterialTheme.typography.labelMedium, color = if (on) Color.White else TealDeep,
-        modifier = modifier.clip(PillShape).background(if (on) Teal else TealSoft).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 6.dp))
+    // Vùng chạm cao 44dp cho ngón tay học sinh, nhìn vẫn là viên thuốc gọn
+    Box(modifier.heightIn(min = 44.dp).clip(PillShape).clickable(onClick = onClick), contentAlignment = Alignment.Center) {
+        Text(text, style = MaterialTheme.typography.labelMedium, color = if (on) Color.White else TealDeep,
+            modifier = Modifier.clip(PillShape).background(if (on) Teal else TealSoft).padding(horizontal = 14.dp, vertical = 8.dp))
+    }
 }

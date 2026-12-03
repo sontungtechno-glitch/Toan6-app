@@ -69,7 +69,7 @@ jobs:
           script: |
             adb install -r apk/app-toan6-debug.apk
             adb install -r apk/app-toan6-debug-androidTest.apk
-            adb shell am instrument -w -e class vn.toan6.app.MigrationTest,vn.toan6.app.ScreenshotTour,vn.toan6.app.KnowledgeTour,vn.toan6.app.GeoTour,vn.toan6.app.AllExercisesTour vn.toan6.giaibaitap.test/androidx.test.runner.AndroidJUnitRunner | tee instrument.txt
+            adb shell am instrument -w -e class vn.toan6.app.MigrationTest,vn.toan6.app.ScreenshotTour,vn.toan6.app.KnowledgeTour,vn.toan6.app.GeoTour,vn.toan6.app.AllExercisesTour,vn.toan6.app.PdfTour vn.toan6.giaibaitap.test/androidx.test.runner.AndroidJUnitRunner | tee instrument.txt
             mkdir -p screens && adb exec-out run-as vn.toan6.giaibaitap tar c -C files screens > screens.tar && tar xf screens.tar -C screens --strip-components=1 || true
             adb logcat -d > screens/logcat.txt || true
             cp instrument.txt screens/ || true
@@ -101,7 +101,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git fetch -q origin ${{ github.ref_name }} && git checkout -q -B tmp FETCH_HEAD
-          rm -rf ci-preview && mkdir -p ci-preview && cp screens/*.png ci-preview/ 2>/dev/null || true; cp instrument.txt ci-preview/ 2>/dev/null || true
+          rm -rf ci-preview && mkdir -p ci-preview && cp screens/*.png screens/*.txt ci-preview/ 2>/dev/null || true; cp instrument.txt ci-preview/ 2>/dev/null || true
           git -c user.name=ci -c user.email=ci@local add ci-preview
           git -c user.name=ci -c user.email=ci@local commit -q -m "CI: ảnh chụp màn hình lần chạy ${{ github.run_number }}" || exit 0
           git push -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}

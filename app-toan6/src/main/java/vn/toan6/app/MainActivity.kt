@@ -77,7 +77,8 @@ fun AppNav(app: Toan6App) {
         }
         composable("result/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             ResultScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() }, onSolution = { nav.navigate("solution/$it") },
-                onRetry = { nav.navigate("exercise/$it") { popUpTo("result/{sid}") { inclusive = true } } })
+                onRetry = { nav.navigate("exercise/$it") { popUpTo("result/{sid}") { inclusive = true } } },
+                onNext = { nav.navigate("exercise/$it") { popUpTo("result/{sid}") { inclusive = true } } })
         }
         composable("solution/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             SolutionScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() })

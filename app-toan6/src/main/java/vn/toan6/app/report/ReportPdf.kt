@@ -57,6 +57,9 @@ object ReportPdf {
     private val COL = (W - 2 * M - GAP) / 2
     private val pages = mutableMapOf<String, Int>()
     fun pageCount(f: File) = pages[f.path] ?: 0
+    /** Lỗi bố cục của lần tạo gần nhất (khối tràn chân trang, đè lên nhau). Dùng cho kiểm thử. */
+    var layoutProblems: List<String> = emptyList(); private set
+    private val problems = mutableListOf<String>()
 
     private const val TEAL = 0xFF2FB5B0.toInt(); private const val TEAL_DEEP = 0xFF13706B.toInt(); private const val TEAL_SOFT = 0xFFE3F5F2.toInt()
     private const val CORAL = 0xFFFF6B6B.toInt(); private const val INK = 0xFF103F43.toInt(); private const val INK_SOFT = 0xFF5E7C7E.toInt()
@@ -115,6 +118,7 @@ object ReportPdf {
 
     private fun chip(label: String, bg: Int, fg: Int, width: Float): Piece {
         val p = paint(8.6f, bold, fg)
+        if (p.measureText(label) + 16f > width) problems += "Nhãn \"$label\" dài hơn cột"
         val w = minOf(width, p.measureText(label) + 16f)
         return BoxPiece(22f) { c, x, y ->
             c.drawRoundRect(RectF(x, y + 5f, x + w, y + 21f), 8f, 8f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = bg })
@@ -147,7 +151,14 @@ object ReportPdf {
         val vb = svg.documentViewBox ?: RectF(0f, 0f, svg.documentWidth, svg.documentHeight)
         var w = width; var h = w * vb.height() / vb.width()
         if (h > 230f) { h = 230f; w = h * vb.width() / vb.height() }
-        BoxPiece(h + 8f) { c, x, y -> svg.renderToCanvas(c, RectF(x + (width - w) / 2, y + 4f, x + (width + w) / 2, y + 4f + h)) }
+        // Vẽ hình thành Picture đúng kích thước gốc rồi co vào ô dành sẵn (có cắt mép), để hình không bao giờ
+        // tràn ra đè chữ, kể cả trên máy coi đơn vị trong SVG khác đi.
+        svg.setDocumentWidth(vb.width()); svg.setDocumentHeight(vb.height()); svg.setDocumentViewBox(vb.left, vb.top, vb.width(), vb.height())
+        val pic = svg.renderToPicture(vb.width().toInt().coerceAtLeast(1), vb.height().toInt().coerceAtLeast(1))
+        BoxPiece(h + 8f) { c, x, y ->
+            val dst = RectF(x + (width - w) / 2, y + 4f, x + (width + w) / 2, y + 4f + h)
+            c.save(); c.clipRect(dst); c.drawPicture(pic, dst); c.restore()
+        }
     }.getOrNull()
 
     /** Bài làm trực tiếp trên app, vẽ lại bằng chính bộ vẽ của màn hình. */
@@ -186,8 +197,11 @@ object ReportPdf {
     private class Pager(val ctx: Context, val profile: ProfileEntity?, val created: String) {
         val doc = PdfDocument(); var page: PdfDocument.Page? = null; var n = 0; var y = TOP
         val c: Canvas get() = page!!.canvas
+        val rects = mutableListOf<Pair<RectF, String>>()
+        var where = ""
         fun newPage() {
             page?.let { doc.finishPage(it) }
+            rects.clear()
             n++; page = doc.startPage(PdfDocument.PageInfo.Builder(W.toInt(), H.toInt(), n).create()); y = TOP
             val cv = page!!.canvas
             cv.drawRect(0f, 0f, W, 36f, Paint().apply { color = TEAL })
@@ -220,7 +234,14 @@ object ReportPdf {
                     used = avail
                 }
                 cols.forEachIndexed { i, (x, _, bg) -> if (bg != null && used > 0) c.drawRoundRect(RectF(x - 6f, y, x + widths[i] + 6f, y + used + 6f), 8f, 8f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = bg }) }
-                placed.forEach { (p, x, yy) -> p.draw(c, x, yy) }
+                placed.forEach { (p, x, yy) ->
+                    val wi = cols.indexOfFirst { it.first == x }.coerceAtLeast(0)
+                    val r = RectF(x, yy, x + widths[wi], yy + p.h)
+                    if (r.bottom > BOTTOM + 0.5f) problems += "Trang $n, $where: khối tràn xuống chân trang (${r.bottom.toInt()} > ${BOTTOM.toInt()})"
+                    rects.forEach { (o, ow) -> if (p.h > 0.5f && RectF.intersects(o, RectF(r.left + 0.5f, r.top + 0.5f, r.right - 0.5f, r.bottom - 0.5f))) problems += "Trang $n, $where: đè lên $ow" }
+                    if (p.h > 0.5f) rects += r to where
+                    p.draw(c, x, yy)
+                }
                 y += used
                 if (cols.any { it.second.isNotEmpty() }) newPage()
             }
@@ -239,6 +260,7 @@ object ReportPdf {
         val profile = kotlinx.coroutines.runBlocking { app.db.dao().profile() }
         val now = Date()
         val created = SimpleDateFormat("HH:mm, dd/MM/yyyy", Locale("vi")).format(now)
+        problems.clear()
         val pg = Pager(ctx, profile, created)
         pg.newPage()
         val fullW = W - 2 * M
@@ -247,7 +269,8 @@ object ReportPdf {
         val data = subs.map { s -> Triple(s, s.results(), s.review()) }
         pg.full(text("Báo cáo học tập", fullW, 20f, bold, INK, 0f), text(profile?.let { "Học sinh: ${it.name}   ·   Lớp: ${it.className}" } ?: "", fullW, 11f, regular, INK_SOFT, 2f))
         val n = data.size
-        val avg = if (n == 0) 0.0 else data.sumOf { it.first.score / it.first.maxScore * 10 } / n
+        val scored = data.filter { it.first.maxScore > 0 }   // bài làm vào vở không có điểm
+        val avg = if (scored.isEmpty()) 0.0 else scored.sumOf { it.first.score / it.first.maxScore * 10 } / scored.size
         val items = data.flatMap { (_, r, rv) -> r.items.filter { it.max > 0 }.map { it.finalScore(rv) } }
         val dur = data.sumOf { it.first.durationMillis }
         val tiles = listOf("Số bài" to "$n", "Điểm trung bình" to "${fmt(avg)}/10", "Câu đúng" to "${items.count { it >= 0.999 }}/${items.size}",
@@ -273,7 +296,7 @@ object ReportPdf {
             val pend = r.items.count { it.needsParent && rv?.items?.containsKey(it.itemId) != true }
             val note = when { pend > 0 -> "Còn $pend câu chờ phụ huynh chấm"; rv != null -> "Phụ huynh đã chấm"; else -> "Máy chấm" }
             val cells = listOf(exTitleFull(app, ex), SimpleDateFormat("HH:mm dd/MM/yyyy", Locale("vi")).format(Date(s.submittedAt)), duration(s.durationMillis),
-                "${fmt(s.score / s.maxScore * 10)}/10", note)
+                if (s.maxScore > 0) "${fmt(s.score / s.maxScore * 10)}/10" else "Vở", if (s.maxScore > 0) note else "Làm vào vở")
             pg.full(BoxPiece(17f) { c, x, y ->
                 if (idx % 2 == 1) c.drawRect(x, y, x + fullW, y + 17f, Paint().apply { color = PAPER })
                 cells.forEachIndexed { i, t ->
@@ -295,6 +318,7 @@ object ReportPdf {
         val f = File(dir, "BaoCao-Toan6-$slug-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(now)}.pdf")
         pg.finish(f)
         pages[f.path] = pg.n
+        layoutProblems = problems.toList()
         return f
     }
 
@@ -302,9 +326,10 @@ object ReportPdf {
 
     private fun exercise(app: Toan6App, pg: Pager, ex: Exercise, s: SubmissionEntity, r: SubmissionResults, rv: ParentReview?) {
         val fullW = W - 2 * M
+        pg.where = vn.toan6.app.ui.screens.exTitle(ex.no)
         val lesson = app.content.lessonOf(ex.id)
         val title = vn.toan6.app.ui.screens.exTitle(ex.no) + (lesson?.let { " · " + vn.toan6.app.ui.screens.lessonTitle(it.id, it.title) } ?: "")
-        val info = "Điểm ${fmt(s.score / s.maxScore * 10)}/10   ·   ${duration(s.durationMillis)}   ·   nộp lúc ${SimpleDateFormat("HH:mm dd/MM/yyyy", Locale("vi")).format(Date(s.submittedAt))}"
+        val info = (if (s.maxScore > 0) "Điểm ${fmt(s.score / s.maxScore * 10)}/10" else "Làm vào vở") + "   ·   ${duration(s.durationMillis)}   ·   nộp lúc ${SimpleDateFormat("HH:mm dd/MM/yyyy", Locale("vi")).format(Date(s.submittedAt))}"
         if (pg.avail < 200f) pg.newPage()
         pg.full(BoxPiece(40f) { c, x, y ->
             c.drawRoundRect(RectF(x, y + 2f, x + fullW, y + 38f), 10f, 10f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = INK })

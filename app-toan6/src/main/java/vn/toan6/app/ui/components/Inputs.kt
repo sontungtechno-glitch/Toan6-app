@@ -85,6 +85,7 @@ fun ItemInput(item: Item, vm: ExerciseViewModel, spec: InputSpec = item.input, p
     val focus = vm.focus.value
     @Composable fun slot(key: String, mod: Modifier = Modifier) {
         val full = prefix + key
+        remember(item.id, full) { vm.registerSlot(item.id, full) }
         AnswerSlot(st.slots[full] ?: "", focus == item.id to full, { vm.focus.value = item.id to full }, mod, tag = "${item.id}:$full")
     }
     when (spec.type) {

@@ -62,6 +62,7 @@ interface AttemptDao {
     @Upsert suspend fun saveSession(s: SessionEntity)
     @Query("DELETE FROM session WHERE exerciseId = :exerciseId") suspend fun clearSession(exerciseId: String)
     @Insert suspend fun insertSubmission(s: SubmissionEntity): Long
+    @Query("DELETE FROM submission WHERE id = :id") suspend fun deleteSubmission(id: Long)
     @Query("SELECT * FROM submission WHERE id = :id") suspend fun submission(id: Long): SubmissionEntity?
     @Query("SELECT * FROM submission WHERE id = :id") fun submissionFlow(id: Long): Flow<SubmissionEntity?>
     @Query("SELECT * FROM submission ORDER BY submittedAt DESC") fun allSubmissions(): Flow<List<SubmissionEntity>>
