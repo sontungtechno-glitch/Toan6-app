@@ -71,7 +71,7 @@ object MathParser {
                         } else if (out.isNotEmpty()) listOf(out.removeAt(out.size - 1)) else emptyList()
                         out += MSup(base, arg())
                     }
-                    c == '-' && (i + 1 < s.length && (s[i + 1].isDigit() || s[i + 1] == '\\')) -> { buf.append('−'); i++ }
+                    c == '-' && ((i + 1 < s.length && (s[i + 1].isDigit() || s[i + 1] == '\\')) || (i > 0 && s[i - 1] == ' ' && i + 1 < s.length && s[i + 1] == ' ')) -> { buf.append('−'); i++ }
                     else -> { buf.append(c); i++ }
                 }
             }

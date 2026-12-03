@@ -133,7 +133,7 @@ fun ItemInput(item: Item, vm: ExerciseViewModel, spec: InputSpec = item.input, p
                     Row(Modifier.height(IntrinsicSize.Min)) {
                         Box(Modifier.width(72.dp).fillMaxHeight().background(BlueSoft).border(0.5.dp, Ink.copy(alpha = 0.5f)), contentAlignment = Alignment.Center) { MathText(row.label, bold = true) }
                         row.cells.forEach { c ->
-                            Box(Modifier.width(96.dp).fillMaxHeight().border(0.5.dp, Ink.copy(alpha = 0.5f)).padding(4.dp), contentAlignment = Alignment.Center) {
+                            Box(Modifier.width(88.dp).fillMaxHeight().border(0.5.dp, Ink.copy(alpha = 0.5f)).padding(4.dp), contentAlignment = Alignment.Center) {
                                 if (c.slot != null) slot(c.slot!!) else MathText(c.text ?: "")
                             }
                         }
@@ -144,11 +144,11 @@ fun ItemInput(item: Item, vm: ExerciseViewModel, spec: InputSpec = item.input, p
         "pyramid" -> Box(Modifier.horizontalScroll(rememberScrollState())) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 spec.rowsBottomUp!!.withIndex().reversed().forEach { (_, row) ->
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         row.forEach { c ->
-                            Box(Modifier.width(80.dp), contentAlignment = Alignment.Center) {
-                                if (c.slot != null) slot(c.slot!!) else
-                                    Box(Modifier.defaultMinSize(72.dp, 52.dp).background(BlueSoft, RoundedCornerShape(26.dp)).border(1.5.dp, Blue, RoundedCornerShape(26.dp)), contentAlignment = Alignment.Center) { MathText(slashToLatex(c.text ?: ""), bold = true) }
+                            Box(Modifier.width(60.dp), contentAlignment = Alignment.Center) {
+                                if (c.slot != null) slot(c.slot!!, Modifier.width(58.dp)) else
+                                    Box(Modifier.size(58.dp, 52.dp).background(BlueSoft, RoundedCornerShape(26.dp)).border(1.5.dp, Blue, RoundedCornerShape(26.dp)), contentAlignment = Alignment.Center) { MathText(slashToLatex(c.text ?: ""), bold = true) }
                             }
                         }
                     }

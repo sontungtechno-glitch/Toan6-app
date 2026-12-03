@@ -44,7 +44,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
         containerColor = Paper,
     ) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("exercise"), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
+            Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     MathText(ex.stem)
                     ex.math?.let { Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { MathText(it) } }
@@ -53,7 +53,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                 }
             }
             if (vm.loaded.value) ex.items.forEach { item ->
-                Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
+                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
                     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         if (item.label != null || item.prompt != null) Row(verticalAlignment = Alignment.CenterVertically) {
                             item.label?.let { Text("$it) ", style = MaterialTheme.typography.titleMedium, color = Blue) }
