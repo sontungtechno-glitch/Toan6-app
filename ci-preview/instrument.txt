@@ -1,9 +1,0 @@
-
-vn.toan6.app.MigrationTest:.
-vn.toan6.app.ScreenshotTour:.
-
-Time: 68.407
-
-OK (2 tests)
-
-
