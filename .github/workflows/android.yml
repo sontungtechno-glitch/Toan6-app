@@ -61,7 +61,8 @@ jobs:
           name: screenshots
           path: screens/
       - name: Phát hành APK (GitHub Release) và lưu ảnh chụp vào nhánh ci-output
-        if: always()
+        # Chỉ phát hành từ main; chạy thử trên nhánh khác thì chỉ giữ APK và ảnh chụp ở mục Artifacts
+        if: always() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

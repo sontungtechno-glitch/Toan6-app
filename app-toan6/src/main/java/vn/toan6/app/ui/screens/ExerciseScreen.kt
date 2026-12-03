@@ -1,5 +1,6 @@
 package vn.toan6.app.ui.screens
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -35,16 +36,17 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
         topBar = {
             TopAppBar(
                 title = { Column { Text(if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium)
-                    Text("Thời gian: ${duration(now - vm.startedAt)} · Tự động lưu", style = MaterialTheme.typography.bodyMedium, color = Ink.copy(alpha = 0.6f)) } },
+                    Text("Thời gian: ${duration(now - vm.startedAt)} · Tự động lưu", style = MaterialTheme.typography.bodyMedium, color = InkSoft) } },
                 navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại") } },
-                actions = { Button(onClick = { confirm = true }, modifier = Modifier.padding(end = 8.dp).testTag("submit")) { Text("Nộp bài") } },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.White))
+                actions = { Button(onClick = { confirm = true }, modifier = Modifier.padding(end = 8.dp).testTag("submit"), shape = PillShape,
+                    colors = ButtonDefaults.buttonColors(containerColor = Coral, contentColor = Color.White)) { Text("Nộp bài", style = MaterialTheme.typography.labelLarge) } },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = SkyTop))
         },
         bottomBar = { if (vm.focus.value != null) MathKeypad(onKey = vm::key) },
         containerColor = Paper,
     ) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("exercise"), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
+            Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = CardShape, border = BorderStroke(2.dp, Line)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     MathText(ex.stem)
                     ex.math?.let { Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { MathText(it) } }
@@ -53,10 +55,10 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                 }
             }
             if (vm.loaded.value) ex.items.forEach { item ->
-                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
+                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = CardShape, border = BorderStroke(2.dp, Line)) {
                     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         if (item.label != null || item.prompt != null) Row(verticalAlignment = Alignment.CenterVertically) {
-                            item.label?.let { Text("$it) ", style = MaterialTheme.typography.titleMedium, color = Blue) }
+                            item.label?.let { Text("$it) ", style = MaterialTheme.typography.titleMedium, color = Sky) }
                             item.prompt?.let { MathText(it) }
                         }
                         ItemInput(item, vm)
