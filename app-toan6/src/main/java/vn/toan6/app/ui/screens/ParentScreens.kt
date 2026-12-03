@@ -266,7 +266,7 @@ fun ParentReviewScreen(app: Toan6App, sid: Long, onBack: () -> Unit) {
                 val fin = res.items.sumOf { it.finalScore(rv) }
                 scope.launch {
                     withContext(Dispatchers.IO) { app.db.dao().saveReview(s.id, json.encodeToString(ParentReview.serializer(), rv), System.currentTimeMillis(), fin) }
-                    savedMsg = "Đã lưu điểm. Tổng điểm mới: ${fmt(fin / s.maxScore * 10)}/10"
+                    withContext(Dispatchers.Main) { savedMsg = "Đã lưu điểm. Tổng điểm mới: ${fmt(fin / s.maxScore * 10)}/10" }
                 }
             }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("saveReview"), shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Coral)) { Text("Lưu điểm và nhận xét", style = MaterialTheme.typography.labelLarge) }

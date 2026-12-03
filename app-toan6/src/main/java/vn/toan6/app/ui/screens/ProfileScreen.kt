@@ -81,8 +81,7 @@ fun ProfileScreen(app: Toan6App, edit: Boolean, onDone: () -> Unit, onBack: (() 
                     val p = if (pin.isNotEmpty() || o == null) { val salt = Pin.newSalt(); ProfileEntity(1, n, c, Pin.hash(pin, salt), salt, o?.createdAt ?: System.currentTimeMillis()) }
                             else o!!.copy(name = n, className = c)
                     withContext(Dispatchers.IO) { dao.saveProfile(p) }
-                    if (!edit) app.lockParent()
-                    onDone()
+                    withContext(Dispatchers.Main) { if (!edit) app.lockParent(); onDone() }
                 }
             }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("saveProfile"), shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Coral)) {
