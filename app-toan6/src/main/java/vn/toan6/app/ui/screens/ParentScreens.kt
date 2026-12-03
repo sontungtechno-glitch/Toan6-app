@@ -115,7 +115,7 @@ fun ParentHomeScreen(app: Toan6App, onBack: () -> Unit, onReview: (Long) -> Unit
     val profile by app.db.dao().profileFlow().collectAsState(initial = null)
     val exporter = rememberPdfExporter(app)
     val pending = remember(subs) { subs.filter { it.pendingReview() > 0 } }
-    val avg = if (subs.isEmpty()) 0.0 else latestPerExercise(subs).let { l -> l.sumOf { it.score / it.maxScore * 10 } / l.size }
+    val avg = if (subs.isEmpty()) 0.0 else latestPerExercise(subs).filter { it.maxScore > 0 }.let { l -> if (l.isEmpty()) 0.0 else l.sumOf { it.score / it.maxScore * 10 } / l.size }
     Column(Modifier.fillMaxSize().background(Paper).verticalScroll(rememberScrollState()).testTag("parentHome")) {
         Header("Góc phụ huynh", profile?.let { "${it.name} · Lớp ${it.className}" } ?: "", onBack)
         Column(Modifier.padding(horizontal = 18.dp, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -162,7 +162,7 @@ private fun SubRow(app: Toan6App, s: SubmissionEntity, onReview: (Long) -> Unit)
             Text("${dateTime(s.submittedAt)} · ${duration(s.durationMillis)}", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         }
         Spacer(Modifier.width(10.dp))
-        Text(fmt(s.score / s.maxScore * 10), style = MaterialTheme.typography.titleLarge, color = Coral)
+        Text(if (s.maxScore > 0) fmt(s.score / s.maxScore * 10) else "–", style = MaterialTheme.typography.titleLarge, color = Coral)
         Text("/10", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         Spacer(Modifier.width(8.dp))
         when {
