@@ -24,8 +24,9 @@ import vn.toan6.app.ui.theme.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LessonScreen(app: Toan6App, lessonId: String, onBack: () -> Unit, onExercise: (String) -> Unit, onResult: (Long) -> Unit) {
+fun LessonScreen(app: Toan6App, lessonId: String, onBack: () -> Unit, onExercise: (String) -> Unit, onResult: (Long) -> Unit, onKnowledge: () -> Unit = {}) {
     val lesson = app.content.lesson(lessonId)!!
+    val knowledge = remember(lessonId) { app.content.knowledgeOf(lessonId) }
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
     val inProgress by app.db.dao().inProgress().collectAsState(initial = emptyList())
     val latest = subs.groupBy { it.exerciseId }.mapValues { it.value.maxBy { s -> s.submittedAt } }
@@ -35,6 +36,7 @@ fun LessonScreen(app: Toan6App, lessonId: String, onBack: () -> Unit, onExercise
             colors = TopAppBarDefaults.topAppBarColors(containerColor = Paper))
     }, containerColor = Paper) { pad ->
         LazyColumn(Modifier.padding(pad).fillMaxSize().testTag("lesson"), contentPadding = PaddingValues(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            knowledge?.let { k -> item(key = "knowledge") { KnowledgeEntryCard(k, onKnowledge) } }
             items(lesson.exercises) { ex ->
                 val sub = latest[ex.id]
                 Card(Modifier.fillMaxWidth().clickable { onExercise(ex.id) }.testTag("ex:${ex.no}"), colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {

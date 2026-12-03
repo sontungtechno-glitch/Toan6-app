@@ -1,0 +1,396 @@
+{
+  "chapter": "T6.V2.C07",
+  "lessons": [
+    {
+      "id": "T6.V2.C07.L28",
+      "tomTat": "Số thập phân là cách viết khác của phân số thập phân. So sánh số thập phân: số âm nhỏ hơn số dương; hai số dương thì so phần nguyên trước, rồi so từng hàng sau dấu phẩy.",
+      "mucTieu": [
+        "Đổi qua lại giữa phân số thập phân và số thập phân.",
+        "Nhận biết số thập phân âm và số đối của một số thập phân.",
+        "So sánh hai số thập phân."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Phân số thập phân",
+          "noiDung": "Phân số thập phân là phân số có mẫu là lũy thừa của 10: $10$; $100$; $1000$; …",
+          "viDu": "$\\frac{3}{10}$; $\\quad \\frac{-17}{100}$; $\\quad \\frac{241}{1000}$."
+        },
+        {
+          "ten": "Số thập phân",
+          "noiDung": "Phân số thập phân viết được dưới dạng số thập phân. Số thập phân gồm phần số nguyên (bên trái dấu phẩy) và phần thập phân (bên phải dấu phẩy).",
+          "viDu": "$\\frac{-17}{100} = -0,17$; $\\quad \\frac{241}{1000} = 0,241$. Trong $25,067$: phần nguyên là $25$, phần thập phân là $067$."
+        },
+        {
+          "ten": "Số đối",
+          "noiDung": "Số đối của số thập phân $a$ là $-a$; số đối của $-a$ là $a$.",
+          "viDu": "Số đối của $2,5$ là $-2,5$; số đối của $-0,07$ là $0,07$."
+        },
+        {
+          "ten": "Các hàng sau dấu phẩy",
+          "noiDung": "Chữ số thứ nhất, thứ hai, thứ ba sau dấu phẩy lần lượt ở hàng phần mười, phần trăm, phần nghìn.",
+          "viDu": "Trong $3,472$: chữ số 4 ở hàng phần mười, 7 ở hàng phần trăm, 2 ở hàng phần nghìn."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Phân số thập phân sang số thập phân",
+          "noiDung": "Mẫu có bao nhiêu chữ số 0 thì phần thập phân có bấy nhiêu chữ số.",
+          "congThuc": "$\\frac{35}{1000} = 0,035$"
+        },
+        {
+          "ten": "Số thập phân sang phân số thập phân",
+          "noiDung": "Tử là số viết được khi bỏ dấu phẩy; mẫu là 1 kèm theo số chữ số 0 bằng số chữ số ở phần thập phân.",
+          "congThuc": "$-1,25 = \\frac{-125}{100}$"
+        },
+        {
+          "ten": "So sánh hai số thập phân",
+          "noiDung": "Số thập phân âm luôn nhỏ hơn 0 và nhỏ hơn số thập phân dương.\nHai số dương: so sánh phần nguyên; nếu bằng nhau thì so sánh lần lượt hàng phần mười, phần trăm, …\nHai số âm: số nào có số đối lớn hơn thì số đó nhỏ hơn."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "So sánh $12,307$ và $12,31$.",
+          "cacBuoc": [
+            "Phần nguyên bằng nhau (12). Hàng phần mười bằng nhau (3).",
+            "Hàng phần trăm: $0 < 1$."
+          ],
+          "ketQua": "$12,307 < 12,31$."
+        },
+        {
+          "de": "So sánh $-3,25$ và $-3,4$.",
+          "cacBuoc": [
+            "So sánh hai số đối: $3,25 < 3,4$.",
+            "Số có số đối lớn hơn thì nhỏ hơn."
+          ],
+          "ketQua": "$-3,25 > -3,4$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "$2,15 > 2,9$ vì $15 > 9$.",
+          "dung": "So sánh từng hàng: hàng phần mười $1 < 9$ nên $2,15 < 2,9$.",
+          "viSao": "Có thể viết $2,9 = 2,90$ để thấy rõ: $15 < 90$."
+        },
+        {
+          "sai": "$-3,4 > -3,25$ vì $3,4 > 3,25$.",
+          "dung": "$-3,4 < -3,25$.",
+          "viSao": "Với số âm, số nào “xa 0 hơn” thì nhỏ hơn."
+        },
+        {
+          "sai": "$\\frac{7}{100} = 0,7$.",
+          "dung": "$\\frac{7}{100} = 0,07$.",
+          "viSao": "Mẫu 100 có hai chữ số 0 nên phần thập phân có hai chữ số."
+        }
+      ],
+      "meoNho": [
+        "Đếm số 0 ở mẫu bằng số chữ số sau dấu phẩy.",
+        "Thêm chữ số 0 vào cuối phần thập phân không làm thay đổi số: $2,9 = 2,90$."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Viết $\\frac{-9}{1000}$ dưới dạng số thập phân.", "dap": "$-0,009$." },
+        { "hoi": "Sắp xếp tăng dần: $0,5$; $-1,2$; $-0,8$; $0,45$.", "dap": "$-1,2 < -0,8 < 0,45 < 0,5$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C07.L29",
+      "tomTat": "Cộng, trừ, nhân, chia số thập phân có dấu làm giống như với số nguyên: tính phần không dấu rồi đặt dấu theo quy tắc.",
+      "mucTieu": [
+        "Cộng, trừ, nhân, chia số thập phân (cả số âm).",
+        "Nhân, chia nhanh với $0,1$; $0,01$; $0,001$.",
+        "Dùng tính chất của phép tính để tính hợp lí."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Số thập phân có dấu",
+          "noiDung": "Số thập phân dương, số thập phân âm và số 0 có cùng quy tắc dấu như số nguyên. Ta thường tính với hai số dương $a, b$ rồi đặt dấu.",
+          "viDu": "Để tính $(-2,5) \\cdot 4$, ta tính $2,5 \\cdot 4 = 10$ rồi đặt dấu âm: $-10$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Cộng hai số âm",
+          "noiDung": "Cộng hai phần không dấu rồi đặt dấu “−” trước kết quả.",
+          "congThuc": "$(-a) + (-b) = -(a + b)$"
+        },
+        {
+          "ten": "Cộng hai số khác dấu",
+          "noiDung": "Lấy số lớn trừ số bé (không dấu), đặt dấu của số có phần không dấu lớn hơn.",
+          "congThuc": "$(-a) + b = b - a$ nếu $b \\ge a$; $\\quad (-a) + b = -(a - b)$ nếu $a > b$"
+        },
+        {
+          "ten": "Phép trừ",
+          "noiDung": "Trừ đi một số là cộng với số đối của nó.",
+          "congThuc": "$a - b = a + (-b)$"
+        },
+        {
+          "ten": "Nhân, chia có dấu",
+          "noiDung": "Cùng dấu thì kết quả dương, khác dấu thì kết quả âm.",
+          "congThuc": "$(-a) \\cdot (-b) = a \\cdot b$; $\\quad (-a) \\cdot b = -(a \\cdot b)$"
+        },
+        {
+          "ten": "Nhân, chia với 0,1; 0,01; 0,001",
+          "noiDung": "Nhân với $0,1$; $0,01$; $0,001$: dời dấu phẩy sang trái 1; 2; 3 chữ số.\nChia cho $0,1$; $0,01$; $0,001$: dời dấu phẩy sang phải 1; 2; 3 chữ số."
+        },
+        {
+          "ten": "Tính chất",
+          "noiDung": "Phép cộng và phép nhân số thập phân có tính chất giao hoán, kết hợp; phép nhân phân phối với phép cộng."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Tính $(-2,5) + 1,3$.",
+          "cacBuoc": [
+            "Hai số khác dấu: $2,5 - 1,3 = 1,2$.",
+            "Số $-2,5$ có phần không dấu lớn hơn nên kết quả mang dấu “−”."
+          ],
+          "ketQua": "$-1,2$."
+        },
+        {
+          "de": "Tính hợp lí $2,5 \\cdot (-4,7) \\cdot 4$.",
+          "cacBuoc": [
+            "Đổi chỗ, nhóm $2,5$ với $4$: $(2,5 \\cdot 4) \\cdot (-4,7)$.",
+            "$= 10 \\cdot (-4,7) = -47$."
+          ],
+          "ketQua": "$-47$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "$(-1,2) \\cdot (-0,5) = -0,6$.",
+          "dung": "$(-1,2) \\cdot (-0,5) = 0,6$.",
+          "viSao": "Hai số cùng dấu nhân với nhau được số dương."
+        },
+        {
+          "sai": "$3,7 \\cdot 0,01 = 370$.",
+          "dung": "$3,7 \\cdot 0,01 = 0,037$.",
+          "viSao": "Nhân với $0,01$ làm số nhỏ đi, dời dấu phẩy sang trái 2 chữ số."
+        },
+        {
+          "sai": "Cộng không thẳng hàng dấu phẩy: $1,25 + 3,4 = 1,59$.",
+          "dung": "$1,25 + 3,40 = 4,65$.",
+          "viSao": "Phải cộng các chữ số cùng hàng: đặt các dấu phẩy thẳng cột."
+        }
+      ],
+      "meoNho": [
+        "Dấu: “cùng dấu thì dương, khác dấu thì âm” (cho nhân và chia).",
+        "Nhân với $0,1$ thì nhỏ đi, phẩy chạy sang trái. Chia cho $0,1$ thì lớn lên, phẩy chạy sang phải."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tính $(-4,5) : 0,9$.", "dap": "$-5$." },
+        { "hoi": "Tính $6,3 - 8,1$.", "dap": "$6,3 + (-8,1) = -1,8$." },
+        { "hoi": "Tính $12,5 : 0,01$.", "dap": "$1250$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C07.L30",
+      "tomTat": "Làm tròn: nhìn chữ số ngay bên phải hàng làm tròn. Nhỏ hơn 5 thì giữ nguyên, từ 5 trở lên thì cộng thêm 1. Ước lượng là làm tròn trước rồi mới tính để biết kết quả khoảng bao nhiêu.",
+      "mucTieu": [
+        "Làm tròn số thập phân và số nguyên đến một hàng cho trước.",
+        "Ước lượng kết quả phép tính để kiểm tra nhanh."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Hàng làm tròn",
+          "noiDung": "Hàng làm tròn là hàng mà ta giữ lại chữ số cuối cùng, ví dụ hàng chục, hàng đơn vị, hàng phần mười, hàng phần trăm.",
+          "viDu": "$3,1415$ làm tròn đến hàng phần trăm thì chữ số cuối giữ lại ở hàng phần trăm: $3,14$."
+        },
+        {
+          "ten": "Ước lượng",
+          "noiDung": "Ước lượng là tính gần đúng bằng cách làm tròn các số trước khi tính. Dùng để kiểm tra kết quả có hợp lí không.",
+          "viDu": "$19,8 \\cdot 5,1 \\approx 20 \\cdot 5 = 100$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Quy tắc làm tròn",
+          "noiDung": "Nếu chữ số ngay bên phải hàng làm tròn nhỏ hơn 5: giữ nguyên chữ số hàng làm tròn.\nNếu chữ số đó lớn hơn hoặc bằng 5: cộng thêm 1 vào chữ số hàng làm tròn."
+        },
+        {
+          "ten": "Xử lí các chữ số phía sau",
+          "noiDung": "Ở phần thập phân: bỏ đi.\nỞ phần số nguyên: thay bằng chữ số 0."
+        },
+        {
+          "ten": "Kí hiệu",
+          "noiDung": "Dùng dấu “$\\approx$” (đọc là “xấp xỉ”) để viết kết quả làm tròn.",
+          "congThuc": "$72\\,568 \\approx 73\\,000$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Làm tròn $72\\,568$ đến hàng nghìn.",
+          "cacBuoc": [
+            "Chữ số hàng nghìn là 2, chữ số ngay bên phải là 5.",
+            "$5 \\ge 5$ nên cộng thêm 1: $2 \\to 3$. Các chữ số sau thay bằng 0."
+          ],
+          "ketQua": "$72\\,568 \\approx 73\\,000$."
+        },
+        {
+          "de": "Làm tròn $1,4973$ đến hàng phần mười.",
+          "cacBuoc": [
+            "Chữ số hàng phần mười là 4, chữ số ngay bên phải là 9.",
+            "$9 \\ge 5$ nên $4 \\to 5$. Bỏ các chữ số sau."
+          ],
+          "ketQua": "$1,4973 \\approx 1,5$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Làm tròn “dây chuyền”: $2,449 \\to 2,45 \\to 2,5$ (làm tròn đến hàng phần mười).",
+          "dung": "Chỉ nhìn chữ số ngay bên phải hàng phần mười, đó là 4: $2,449 \\approx 2,4$.",
+          "viSao": "Mỗi lần làm tròn chỉ xét một chữ số, không làm tròn nhiều lần."
+        },
+        {
+          "sai": "Làm tròn $4\\,372$ đến hàng trăm được $44$.",
+          "dung": "$4\\,372 \\approx 4\\,400$.",
+          "viSao": "Ở phần số nguyên, các chữ số sau hàng làm tròn phải thay bằng 0, không được bỏ."
+        }
+      ],
+      "meoNho": [
+        "“Năm trở lên thì lên, dưới năm thì giữ.”",
+        "Làm xong phép tính dài, ước lượng lại xem kết quả có “gần gần” không."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Làm tròn $8,365$ đến hàng phần trăm.", "dap": "$8,37$ (chữ số sau hàng phần trăm là 5)." },
+        { "hoi": "Làm tròn $15\\,249$ đến hàng chục.", "dap": "$15\\,250$." },
+        { "hoi": "Ước lượng $49,7 + 30,2$.", "dap": "$\\approx 50 + 30 = 80$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C07.L31",
+      "tomTat": "Tỉ số của $a$ và $b$ là $a : b$. Đổi tỉ số sang phần trăm thì nhân với $100\\%$. Hai bài toán: tìm $m\\%$ của một số và tìm một số biết $m\\%$ của nó.",
+      "mucTieu": [
+        "Tìm tỉ số và tỉ số phần trăm của hai số, hai đại lượng.",
+        "Tìm giá trị phần trăm của một số.",
+        "Tìm một số khi biết giá trị phần trăm của nó."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Tỉ số",
+          "noiDung": "Tỉ số của $a$ và $b$ ($b \\ne 0$) là thương của phép chia $a$ cho $b$, viết là $a : b$ hoặc $\\frac{a}{b}$. Tỉ số của hai đại lượng cùng loại thì phải đổi về cùng đơn vị đo.",
+          "viDu": "Tỉ số của 30 cm và 1,5 m: đổi $1,5$ m $= 150$ cm, tỉ số là $\\frac{30}{150} = \\frac{1}{5}$."
+        },
+        {
+          "ten": "Tỉ số phần trăm",
+          "noiDung": "Tỉ số phần trăm của $a$ và $b$ cho biết $a$ bằng bao nhiêu phần trăm của $b$.",
+          "viDu": "Tỉ số phần trăm của 12 và 48 là $\\frac{12}{48} \\cdot 100\\% = 25\\%$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Tính tỉ số phần trăm",
+          "noiDung": "Chia $a$ cho $b$, nhân với 100 rồi viết thêm kí hiệu %.",
+          "congThuc": "$\\frac{a}{b} \\cdot 100\\%$"
+        },
+        {
+          "ten": "Bài toán 1: Tìm m% của một số",
+          "noiDung": "Muốn tìm $m\\%$ của số $a$, ta tính $a \\cdot \\frac{m}{100}$.",
+          "congThuc": "$m\\%$ của $a$ là $a \\cdot \\frac{m}{100}$"
+        },
+        {
+          "ten": "Bài toán 2: Tìm một số biết m% của nó",
+          "noiDung": "Muốn tìm một số khi biết $m\\%$ của số đó bằng $b$, ta tính $b : \\frac{m}{100}$.",
+          "congThuc": "Số cần tìm $= b : \\frac{m}{100}$"
+        },
+        {
+          "ten": "Giảm giá, tăng giá",
+          "noiDung": "Giá sau khi giảm $r\\%$ là $a \\cdot (1 - \\frac{r}{100})$. Giá sau khi tăng $r\\%$ là $a \\cdot (1 + \\frac{r}{100})$."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Một lớp có 40 học sinh, 15% số học sinh đạt giải. Có bao nhiêu bạn đạt giải?",
+          "cacBuoc": [
+            "Tìm 15% của 40.",
+            "$40 \\cdot \\frac{15}{100} = 6$."
+          ],
+          "ketQua": "6 bạn."
+        },
+        {
+          "de": "20% số tiền tiết kiệm của An là 14 nghìn đồng. An tiết kiệm được bao nhiêu?",
+          "cacBuoc": [
+            "Biết 20% của số tiền là 14 nghìn đồng, tìm cả số tiền.",
+            "$14 : \\frac{20}{100} = 14 \\cdot \\frac{100}{20} = 70$."
+          ],
+          "ketQua": "70 nghìn đồng."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Tỉ số của 30 cm và 1,5 m là $\\frac{30}{1,5} = 20$.",
+          "dung": "Đổi về cùng đơn vị: $\\frac{30}{150} = \\frac{1}{5}$.",
+          "viSao": "Hai đại lượng cùng loại phải cùng đơn vị đo rồi mới lập tỉ số."
+        },
+        {
+          "sai": "Tỉ số phần trăm của 3 và 4 là $\\frac{3}{4}\\%$.",
+          "dung": "$\\frac{3}{4} \\cdot 100\\% = 75\\%$.",
+          "viSao": "Phải nhân với 100 trước khi viết kí hiệu %."
+        },
+        {
+          "sai": "Biết 20% của số đó là 14 mà tính $14 \\cdot \\frac{20}{100} = 2,8$.",
+          "dung": "$14 : \\frac{20}{100} = 70$.",
+          "viSao": "Đề cho phần, hỏi cả thì phải chia. Thử lại: 20% của 70 là 14."
+        }
+      ],
+      "meoNho": [
+        "“Của” trong “m% của a” nghĩa là nhân.",
+        "Giống Bài 27: biết cả, tìm phần thì nhân; biết phần, tìm cả thì chia."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tỉ số phần trăm của 3 và 8 là bao nhiêu?", "dap": "$\\frac{3}{8} \\cdot 100\\% = 37,5\\%$." },
+        { "hoi": "Tìm 25% của 360.", "dap": "$360 \\cdot \\frac{25}{100} = 90$." },
+        { "hoi": "Chiếc áo giá 200 nghìn đồng, giảm 10%. Giá mới là bao nhiêu?", "dap": "$200 \\cdot (1 - \\frac{10}{100}) = 180$ nghìn đồng." }
+      ]
+    },
+    {
+      "id": "T6.V2.C07.OT7",
+      "tomTat": "Ôn lại Chương VII: số thập phân, bốn phép tính, làm tròn, ước lượng và các bài toán tỉ số phần trăm.",
+      "mucTieu": [
+        "Hệ thống lại kiến thức của 4 bài trong chương.",
+        "Tính hợp lí với số thập phân.",
+        "Giải bài toán thực tế có phần trăm."
+      ],
+      "soDo": [
+        { "ten": "Bài 28. Số thập phân", "y": ["Phân số thập phân $↔$ số thập phân", "Số âm < 0 < số dương; hai số âm: so số đối"] },
+        { "ten": "Bài 29. Tính toán", "y": ["Quy tắc dấu như số nguyên", "Nhân với $0,1$: phẩy sang trái; chia cho $0,1$: phẩy sang phải"] },
+        { "ten": "Bài 30. Làm tròn, ước lượng", "y": ["Chữ số bên phải $\\ge 5$ thì cộng 1, $< 5$ thì giữ", "Ước lượng: làm tròn trước rồi tính"] },
+        { "ten": "Bài 31. Tỉ số, phần trăm", "y": ["Tỉ số phần trăm: $\\frac{a}{b} \\cdot 100\\%$", "$m\\%$ của $a$ là $a \\cdot \\frac{m}{100}$", "Biết $m\\%$ của số đó là $b$: số đó $= b : \\frac{m}{100}$"] }
+      ],
+      "quyTac": [
+        {
+          "ten": "Tổng không đổi",
+          "noiDung": "Thêm vào số hạng này và bớt ở số hạng kia cùng một số thì tổng không đổi.",
+          "congThuc": "$9,8 + 4,7 = (9,8 + 0,2) + (4,7 - 0,2) = 10 + 4,5$"
+        },
+        {
+          "ten": "Hiệu không đổi",
+          "noiDung": "Cùng thêm vào số bị trừ và số trừ một số thì hiệu không đổi.",
+          "congThuc": "$7,3 - 2,9 = (7,3 + 0,1) - (2,9 + 0,1) = 7,4 - 3$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Tính hợp lí $3,7 \\cdot 4,5 + 3,7 \\cdot 5,5$.",
+          "cacBuoc": [
+            "Đặt thừa số chung: $3,7 \\cdot (4,5 + 5,5)$.",
+            "$= 3,7 \\cdot 10 = 37$."
+          ],
+          "ketQua": "$37$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Hiệu của hai số dương luôn dương: $2,5 - 4 = 1,5$.",
+          "dung": "$2,5 - 4 = -1,5$.",
+          "viSao": "Tổng, tích, thương của hai số dương là số dương, nhưng hiệu có thể âm."
+        }
+      ],
+      "meoNho": [
+        "Tìm cặp số có tổng tròn chục, tròn trăm (như $2,5$ và $7,5$) để tính nhanh."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tính hợp lí $(-0,25) \\cdot 7,9 \\cdot 4$.", "dap": "$((-0,25) \\cdot 4) \\cdot 7,9 = -7,9$." },
+        { "hoi": "Làm tròn $\\frac{2}{3} = 0,666\\ldots$ đến hàng phần trăm.", "dap": "$0,67$." }
+      ]
+    }
+  ]
+}

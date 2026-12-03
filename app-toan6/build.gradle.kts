@@ -13,8 +13,8 @@ android {
         applicationId = "vn.toan6.giaibaitap"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "0.5.0-preview"
+        versionCode = 6
+        versionName = "0.6.0-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {

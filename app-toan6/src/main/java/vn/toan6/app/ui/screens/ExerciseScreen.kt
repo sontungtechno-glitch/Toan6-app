@@ -9,6 +9,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.outlined.Lightbulb
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -32,7 +33,7 @@ import vn.toan6.app.ui.theme.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long) -> Unit, onModel: (String) -> Unit = {}) {
+fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long) -> Unit, onModel: (String) -> Unit = {}, onKnowledge: (() -> Unit)? = null) {
     val notebookOnly = vm.exercise.notebookOnly()
     val ex = vm.exercise
     var confirm by remember { mutableStateOf(false) }
@@ -48,6 +49,11 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                     Column(Modifier.weight(1f)) {
                         Text(if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.headlineSmall, color = Color.White)
                         Text("${duration(now - vm.startedAt)} · tự động lưu", style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Light), color = Color.White)
+                    }
+                    onKnowledge?.let { open ->
+                        IconButton(onClick = open, modifier = Modifier.testTag("openKnowledge")) {
+                            Icon(Icons.Outlined.Lightbulb, "Kiến thức cần nhớ", tint = Color.White)
+                        }
                     }
                     Button(onClick = { if (notebookOnly) onModel(ex.id) else confirm = true }, modifier = Modifier.testTag("submit"), shape = PillShape,
                         colors = ButtonDefaults.buttonColors(containerColor = Coral, contentColor = Color.White)) { Text(if (notebookOnly) "Lời giải mẫu" else "Nộp bài", style = MaterialTheme.typography.labelLarge) }
