@@ -1,0 +1,403 @@
+{
+  "chapter": "T6.V2.C09",
+  "lessons": [
+    {
+      "id": "T6.V2.C09.L38",
+      "tomTat": "Dữ liệu là các thông tin thu thập được. Dữ liệu là số gọi là số liệu. Có nhiều cách thu thập dữ liệu, và phải kiểm tra dữ liệu có hợp lí không.",
+      "mucTieu": [
+        "Phân biệt số liệu và dữ liệu không phải là số.",
+        "Biết các cách thu thập dữ liệu.",
+        "Nhận ra dữ liệu không hợp lí."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Dữ liệu và số liệu",
+          "noiDung": "Dữ liệu là những thông tin thu thập được như số, chữ, hình ảnh. Dữ liệu là số gọi là số liệu. Dữ liệu không phải là số có thể là tên, màu sắc, ý kiến, …",
+          "viDu": "Chiều cao các bạn (145 cm, 150 cm, …) là số liệu. Môn học yêu thích (Toán, Văn, …) là dữ liệu không phải là số."
+        },
+        {
+          "ten": "Cách thu thập dữ liệu",
+          "noiDung": "Quan sát, làm thí nghiệm, lập bảng hỏi (phiếu hỏi), phỏng vấn, hoặc lấy từ nguồn có sẵn như sách, báo, Internet.",
+          "viDu": "Đếm số xe qua cổng trường: quan sát. Hỏi ý kiến các bạn: lập phiếu hỏi hoặc phỏng vấn."
+        },
+        {
+          "ten": "Dữ liệu không hợp lí",
+          "noiDung": "Là dữ liệu sai với thực tế hoặc không đúng với yêu cầu của dãy dữ liệu.",
+          "viDu": "Trong dãy tuổi của học sinh lớp 6: 11; 12; 61; 11 thì 61 không hợp lí."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Kiểm tra tính hợp lí",
+          "noiDung": "Hỏi ba câu: Dữ liệu có đúng loại đề hỏi không? Có nằm trong khoảng giá trị thực tế không? Có bị ghi nhầm, ghi thiếu không?"
+        },
+        {
+          "ten": "Chọn cách thu thập",
+          "noiDung": "Chọn cách phù hợp với điều cần biết: hiện tượng tự nhiên thì quan sát hoặc làm thí nghiệm; ý kiến, sở thích thì phiếu hỏi hoặc phỏng vấn; số liệu lớn (dân số, thời tiết) thì lấy từ nguồn có sẵn."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Bạn Lan ghi chiều cao (cm) của tổ 1: 145; 150; 1480; 138; 142. Chỉ ra dữ liệu không hợp lí.",
+          "cacBuoc": [
+            "Chiều cao học sinh lớp 6 thường khoảng từ 130 cm đến 170 cm.",
+            "1480 cm (gần 15 m) không thể là chiều cao một bạn, có lẽ ghi nhầm 148."
+          ],
+          "ketQua": "1480 không hợp lí."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Coi “màu sắc yêu thích” là số liệu.",
+          "dung": "Đó là dữ liệu không phải là số.",
+          "viSao": "Chỉ dữ liệu là số (đo, đếm được) mới gọi là số liệu."
+        },
+        {
+          "sai": "Muốn biết nhiệt độ sôi của nước thì phỏng vấn các bạn.",
+          "dung": "Làm thí nghiệm hoặc tra từ nguồn có sẵn.",
+          "viSao": "Ý kiến các bạn có thể sai, không phải cách thu thập phù hợp cho hiện tượng tự nhiên."
+        }
+      ],
+      "meoNho": [
+        "Số liệu = dữ liệu “đo được, đếm được”.",
+        "Thấy một số “lạ” so với cả dãy, kiểm tra xem có hợp lí không."
+      ],
+      "tuKiemTra": [
+        { "hoi": "“Số anh chị em ruột của mỗi bạn” là số liệu hay dữ liệu không phải là số?", "dap": "Số liệu." },
+        { "hoi": "Muốn biết món ăn sáng các bạn trong lớp thích nhất, nên thu thập dữ liệu bằng cách nào?", "dap": "Lập phiếu hỏi hoặc phỏng vấn." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.L39",
+      "tomTat": "Bảng thống kê ghi các đối tượng và số lượng tương ứng. Biểu đồ tranh dùng biểu tượng, mỗi biểu tượng thay cho một số đối tượng nhất định.",
+      "mucTieu": [
+        "Đọc và lập bảng thống kê.",
+        "Đọc biểu đồ tranh và tính số lượng.",
+        "Vẽ biểu đồ tranh từ bảng thống kê."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Bảng thống kê",
+          "noiDung": "Bảng thống kê là cách trình bày dữ liệu dạng bảng gồm các hàng, các cột: ghi đối tượng (giá trị) và số lượng tương ứng.",
+          "viDu": "Bảng: Toán 12 bạn, Văn 8 bạn, Tiếng Anh 10 bạn."
+        },
+        {
+          "ten": "Biểu đồ tranh",
+          "noiDung": "Biểu đồ tranh dùng biểu tượng hoặc hình ảnh để biểu diễn dữ liệu. Mỗi biểu tượng thay cho một số đối tượng, ghi ở phần chú thích (quy ước).",
+          "viDu": "Quy ước: mỗi hình quả táo ứng với 10 quả táo."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đọc biểu đồ tranh",
+          "noiDung": "Số lượng bằng số biểu tượng nhân với giá trị của mỗi biểu tượng. Nửa biểu tượng ứng với một nửa giá trị.",
+          "congThuc": "Số lượng $=$ số biểu tượng $\\times$ giá trị mỗi biểu tượng"
+        },
+        {
+          "ten": "Vẽ biểu đồ tranh",
+          "noiDung": "Bước 1: Chọn biểu tượng và giá trị cho mỗi biểu tượng (thường là ước chung của các số liệu).\nBước 2: Mỗi đối tượng một hàng, vẽ đủ số biểu tượng.\nBước 3: Ghi tên biểu đồ và chú thích giá trị của biểu tượng."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Quy ước mỗi hình quyển sách ứng với 10 quyển. Hàng của lớp 6A có 3 hình và một nửa hình. Lớp 6A quyên góp bao nhiêu quyển sách?",
+          "cacBuoc": [
+            "3 hình nguyên: $3 \\times 10 = 30$ quyển.",
+            "Nửa hình: $10 : 2 = 5$ quyển.",
+            "Cộng lại: $30 + 5 = 35$."
+          ],
+          "ketQua": "35 quyển."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Đếm số biểu tượng rồi coi đó là số lượng: 3 hình là 3 quyển.",
+          "dung": "Nhân với giá trị mỗi biểu tượng: $3 \\times 10 = 30$ quyển.",
+          "viSao": "Mỗi biểu tượng thay cho nhiều đối tượng, phải đọc chú thích."
+        },
+        {
+          "sai": "Coi nửa biểu tượng như một biểu tượng.",
+          "dung": "Nửa biểu tượng ứng với một nửa giá trị.",
+          "viSao": "Biểu tượng bị cắt đôi để biểu diễn số lẻ."
+        }
+      ],
+      "meoNho": [
+        "Đọc biểu đồ tranh: luôn nhìn chú thích trước."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Mỗi biểu tượng ứng với 5 học sinh. Một hàng có 4 biểu tượng. Có bao nhiêu học sinh?", "dap": "$4 \\times 5 = 20$ học sinh." },
+        { "hoi": "Số liệu là 20; 35; 15. Mỗi biểu tượng nên ứng với bao nhiêu để vẽ đủ hình nguyên?", "dap": "5 (vì 5 là ước chung của 20, 35, 15)." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.L40",
+      "tomTat": "Biểu đồ cột: mỗi cột ứng với một đối tượng, chiều cao của cột (đọc trên trục đứng) cho biết số liệu của đối tượng đó.",
+      "mucTieu": [
+        "Đọc và nhận xét biểu đồ cột.",
+        "Vẽ biểu đồ cột từ bảng thống kê."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Biểu đồ cột",
+          "noiDung": "Biểu đồ cột có hai trục vuông góc: trục ngang ghi các đối tượng, trục đứng ghi số liệu theo các vạch chia đều. Mỗi đối tượng là một cột hình chữ nhật, cột càng cao thì số liệu càng lớn.",
+          "viDu": "Cột “Toán” cao đến vạch 12 nghĩa là có 12 bạn thích môn Toán."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đọc biểu đồ cột",
+          "noiDung": "Nhìn đỉnh cột, dóng ngang sang trục đứng để đọc số liệu. So sánh độ cao các cột để nhận xét: cột cao nhất, thấp nhất, chênh lệch."
+        },
+        {
+          "ten": "Các bước vẽ biểu đồ cột",
+          "noiDung": "Bước 1: Vẽ trục ngang và trục đứng vuông góc với nhau.\nBước 2: Trục ngang ghi tên các đối tượng, các cột cách đều nhau và rộng bằng nhau.\nBước 3: Trục đứng chọn khoảng chia phù hợp, ghi số ở các vạch.\nBước 4: Vẽ mỗi cột có chiều cao bằng số liệu của đối tượng.\nBước 5: Ghi tên biểu đồ, tên các trục, số liệu trên đỉnh cột (nếu cần)."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Biểu đồ cột cho số học sinh thích các môn: Toán 12, Văn 8, Anh 10. Môn nào được thích nhiều nhất? Hơn môn ít nhất bao nhiêu bạn?",
+          "cacBuoc": [
+            "Cột Toán cao nhất (12), cột Văn thấp nhất (8).",
+            "$12 - 8 = 4$."
+          ],
+          "ketQua": "Môn Toán, hơn môn Văn 4 bạn."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Chia vạch trục đứng không đều, ví dụ 0; 5; 10; 20; 25.",
+          "dung": "Khoảng cách giữa các vạch phải bằng nhau: 0; 5; 10; 15; 20; 25.",
+          "viSao": "Chia không đều làm chiều cao cột sai lệch so với số liệu."
+        },
+        {
+          "sai": "Đọc số liệu ở cột nằm giữa hai vạch theo vạch gần nhất.",
+          "dung": "Ước lượng đúng: cột nằm giữa vạch 10 và 15 thì số liệu khoảng 12 đến 13, hoặc đọc số ghi trên đỉnh cột.",
+          "viSao": "Mỗi khoảng chia có thể đại diện cho nhiều đơn vị."
+        }
+      ],
+      "meoNho": [
+        "“Ngang tên, đứng số”: trục ngang ghi tên, trục đứng ghi số."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Trục đứng chia 0; 20; 40; 60. Một cột cao đúng nửa khoảng giữa 40 và 60. Số liệu là bao nhiêu?", "dap": "50." },
+        { "hoi": "Khi vẽ biểu đồ cột, các cột có cần rộng bằng nhau không?", "dap": "Có, các cột rộng bằng nhau và cách đều nhau." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.L41",
+      "tomTat": "Biểu đồ cột kép dùng để so sánh hai bộ dữ liệu: mỗi đối tượng có hai cột đặt cạnh nhau, hai màu khác nhau, xem chú giải để biết màu nào ứng với dữ liệu nào.",
+      "mucTieu": [
+        "Đọc và so sánh số liệu trên biểu đồ cột kép.",
+        "Vẽ biểu đồ cột kép từ bảng thống kê có hai loại số liệu."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Biểu đồ cột kép",
+          "noiDung": "Biểu đồ cột kép giống biểu đồ cột, nhưng mỗi đối tượng có hai cột cạnh nhau ứng với hai loại số liệu. Hai loại cột có hai màu khác nhau và được ghi trong chú giải.",
+          "viDu": "Số học sinh nam (màu xanh) và nữ (màu cam) của từng lớp 6A, 6B, 6C."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đọc biểu đồ cột kép",
+          "noiDung": "Bước 1: Đọc chú giải để biết mỗi màu ứng với loại dữ liệu nào.\nBước 2: Đọc chiều cao từng cột trên trục đứng.\nBước 3: So sánh hai cột cạnh nhau (cùng đối tượng) hoặc các cột cùng màu (cùng loại dữ liệu)."
+        },
+        {
+          "ten": "Vẽ biểu đồ cột kép",
+          "noiDung": "Vẽ như biểu đồ cột, nhưng mỗi đối tượng vẽ hai cột sát nhau, mỗi loại một màu, và thêm chú giải."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Lớp 6A có 18 bạn nam (cột xanh) và 20 bạn nữ (cột cam). Lớp 6B có 22 nam và 17 nữ. Lớp nào có nhiều học sinh hơn?",
+          "cacBuoc": [
+            "Lớp 6A: $18 + 20 = 38$ học sinh.",
+            "Lớp 6B: $22 + 17 = 39$ học sinh."
+          ],
+          "ketQua": "Lớp 6B nhiều hơn 1 học sinh."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Không đọc chú giải, đoán màu xanh là nữ.",
+          "dung": "Luôn xem chú giải trước khi đọc số liệu.",
+          "viSao": "Mỗi biểu đồ có thể quy ước màu khác nhau."
+        },
+        {
+          "sai": "Vẽ biểu đồ cột kép mà thiếu chú giải.",
+          "dung": "Thêm chú giải: ô màu kèm tên loại dữ liệu.",
+          "viSao": "Thiếu chú giải thì người đọc không biết cột nào là dữ liệu nào."
+        }
+      ],
+      "meoNho": [
+        "Cột kép: “Đọc chú giải trước, so cặp cột sau”."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Biểu đồ cột kép có 4 đối tượng thì có tất cả bao nhiêu cột?", "dap": "$4 \\times 2 = 8$ cột." },
+        { "hoi": "Khi nào nên dùng biểu đồ cột kép thay cho biểu đồ cột?", "dap": "Khi cần so sánh hai bộ dữ liệu cùng loại của các đối tượng (ví dụ năm nay và năm trước, nam và nữ)." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.L42",
+      "tomTat": "Khi chơi trò chơi hay làm thí nghiệm, ta liệt kê được mọi kết quả có thể. Một sự kiện có thể xảy ra hoặc không xảy ra, tùy theo kết quả nhận được.",
+      "mucTieu": [
+        "Liệt kê đủ các kết quả có thể của trò chơi, thí nghiệm.",
+        "Biết một sự kiện xảy ra hay không xảy ra với một kết quả cho trước."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Kết quả có thể",
+          "noiDung": "Kết quả có thể là mọi kết quả có thể xảy ra khi thực hiện trò chơi hay thí nghiệm. Thường viết thành một tập hợp.",
+          "viDu": "Tung một đồng xu: hai kết quả có thể là mặt sấp (S) và mặt ngửa (N). Gieo một con xúc xắc: 6 kết quả là 1; 2; 3; 4; 5; 6 chấm."
+        },
+        {
+          "ten": "Sự kiện",
+          "noiDung": "Sự kiện là một điều có thể xảy ra hoặc không xảy ra tùy theo kết quả của trò chơi, thí nghiệm.",
+          "viDu": "Gieo xúc xắc, sự kiện “số chấm là số chẵn” xảy ra khi gieo được 2, 4 hoặc 6 chấm; không xảy ra khi gieo được 1, 3 hoặc 5 chấm."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Liệt kê kết quả có thể",
+          "noiDung": "Liệt kê có thứ tự để không thiếu, không trùng. Kiểm tra lại số lượng kết quả."
+        },
+        {
+          "ten": "Xét một sự kiện",
+          "noiDung": "Với mỗi kết quả có thể, hỏi: “Nếu ra kết quả này thì sự kiện có xảy ra không?”. Gom các kết quả làm sự kiện xảy ra."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Hộp có 3 quả bóng: xanh, đỏ, vàng. Lấy ngẫu nhiên 1 quả. Liệt kê các kết quả có thể. Sự kiện “lấy được bóng không phải màu đỏ” xảy ra khi nào?",
+          "cacBuoc": [
+            "Các kết quả có thể: \\{xanh; đỏ; vàng\\}.",
+            "Sự kiện xảy ra khi lấy được bóng xanh hoặc bóng vàng."
+          ],
+          "ketQua": "3 kết quả có thể; sự kiện xảy ra với kết quả xanh hoặc vàng."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Liệt kê thiếu kết quả, ví dụ gieo xúc xắc chỉ ghi 1; 2; 3; 4; 5.",
+          "dung": "Đủ 6 kết quả: 1; 2; 3; 4; 5; 6.",
+          "viSao": "Mỗi mặt của xúc xắc đều có thể xuất hiện."
+        },
+        {
+          "sai": "Nói “sự kiện số chấm lớn hơn 4 luôn xảy ra”.",
+          "dung": "Sự kiện chỉ xảy ra khi gieo được 5 hoặc 6 chấm.",
+          "viSao": "Sự kiện có xảy ra hay không còn phụ thuộc kết quả thực tế."
+        }
+      ],
+      "meoNho": [
+        "Trước tiên liệt kê tất cả, sau đó mới khoanh những kết quả làm sự kiện xảy ra."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Rút một thẻ từ 5 thẻ ghi số 1; 2; 3; 4; 5. Sự kiện “rút được số nguyên tố” xảy ra với những kết quả nào?", "dap": "2; 3; 5." },
+        { "hoi": "Tung một đồng xu có bao nhiêu kết quả có thể?", "dap": "2 kết quả: sấp và ngửa." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.L43",
+      "tomTat": "Xác suất thực nghiệm của sự kiện A bằng số lần A xảy ra chia cho tổng số lần thực hiện trò chơi, thí nghiệm.",
+      "mucTieu": [
+        "Tính xác suất thực nghiệm của một sự kiện.",
+        "Dùng xác suất thực nghiệm để nhận xét, dự đoán."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Xác suất thực nghiệm",
+          "noiDung": "Khi thực hiện một trò chơi hay thí nghiệm nhiều lần, xác suất thực nghiệm của sự kiện A là tỉ số giữa số lần A xảy ra và tổng số lần thực hiện.",
+          "viDu": "Tung đồng xu 20 lần, có 8 lần mặt ngửa: xác suất thực nghiệm xuất hiện mặt ngửa là $\\frac{8}{20} = \\frac{2}{5}$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Công thức",
+          "noiDung": "Xác suất thực nghiệm luôn nằm trong khoảng từ 0 đến 1.",
+          "congThuc": "$\\frac{\\text{Số lần sự kiện A xảy ra}}{\\text{Tổng số lần thực hiện}}$"
+        },
+        {
+          "ten": "Đếm số lần A xảy ra",
+          "noiDung": "Đọc bảng kết quả, cộng số lần của tất cả các kết quả làm A xảy ra."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Gieo xúc xắc 30 lần, kết quả: 1 chấm 5 lần, 2 chấm 6 lần, 3 chấm 4 lần, 4 chấm 5 lần, 5 chấm 3 lần, 6 chấm 7 lần. Tính xác suất thực nghiệm của sự kiện “gieo được số chấm chẵn”.",
+          "cacBuoc": [
+            "Số chấm chẵn: 2, 4, 6 chấm. Số lần: $6 + 5 + 7 = 18$.",
+            "Xác suất thực nghiệm: $\\frac{18}{30} = \\frac{3}{5}$."
+          ],
+          "ketQua": "$\\frac{3}{5}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Chia cho số lần A không xảy ra: $\\frac{8}{12}$.",
+          "dung": "Chia cho tổng số lần thực hiện: $\\frac{8}{20}$.",
+          "viSao": "Mẫu số là tổng số lần làm thí nghiệm."
+        },
+        {
+          "sai": "Chỉ đếm một kết quả khi sự kiện gồm nhiều kết quả.",
+          "dung": "Cộng số lần của mọi kết quả làm sự kiện xảy ra.",
+          "viSao": "Ví dụ “số chấm chẵn” gồm cả 2, 4 và 6 chấm."
+        }
+      ],
+      "meoNho": [
+        "“Xảy ra trên tổng số lần”.",
+        "Kết quả luôn từ 0 đến 1. Ra số lớn hơn 1 là đã chia ngược."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Gieo xúc xắc 30 lần, mặt 6 chấm xuất hiện 4 lần. Xác suất thực nghiệm xuất hiện mặt 6 chấm là bao nhiêu?", "dap": "$\\frac{4}{30} = \\frac{2}{15}$." },
+        { "hoi": "Lấy bóng 50 lần, được bóng đỏ 15 lần. Xác suất thực nghiệm lấy được bóng đỏ là bao nhiêu phần trăm?", "dap": "$\\frac{15}{50} = \\frac{3}{10} = 30\\%$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C09.OT9",
+      "tomTat": "Ôn lại Chương IX: thu thập dữ liệu, bảng thống kê, biểu đồ tranh, biểu đồ cột, biểu đồ cột kép, sự kiện và xác suất thực nghiệm.",
+      "mucTieu": [
+        "Chọn cách biểu diễn dữ liệu phù hợp.",
+        "Đọc, vẽ và nhận xét các loại biểu đồ.",
+        "Tính xác suất thực nghiệm."
+      ],
+      "soDo": [
+        { "ten": "Bài 38. Dữ liệu", "y": ["Số liệu là dữ liệu là số", "Thu thập: quan sát, thí nghiệm, phiếu hỏi, phỏng vấn, nguồn có sẵn"] },
+        { "ten": "Bài 39. Bảng, biểu đồ tranh", "y": ["Số lượng = số biểu tượng × giá trị mỗi biểu tượng"] },
+        { "ten": "Bài 40. Biểu đồ cột", "y": ["Ngang: tên đối tượng; đứng: số liệu"] },
+        { "ten": "Bài 41. Biểu đồ cột kép", "y": ["Hai cột cạnh nhau, đọc chú giải màu"] },
+        { "ten": "Bài 42. Kết quả có thể, sự kiện", "y": ["Liệt kê đủ kết quả; sự kiện xảy ra hoặc không"] },
+        { "ten": "Bài 43. Xác suất thực nghiệm", "y": ["$\\frac{\\text{số lần A xảy ra}}{\\text{tổng số lần}}$"] }
+      ],
+      "quyTac": [
+        {
+          "ten": "Chọn cách biểu diễn",
+          "noiDung": "Ít đối tượng, số liệu tròn, muốn sinh động: biểu đồ tranh.\nSo sánh số liệu các đối tượng: biểu đồ cột.\nSo sánh hai bộ dữ liệu cùng loại: biểu đồ cột kép."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Bảng điểm kiểm tra của tổ 1: điểm 7 có 3 bạn, điểm 8 có 4 bạn, điểm 9 có 2 bạn, điểm 10 có 1 bạn. Chọn ngẫu nhiên một bạn, tỉ lệ bạn được từ 9 điểm trở lên là bao nhiêu?",
+          "cacBuoc": [
+            "Tổng số bạn: $3 + 4 + 2 + 1 = 10$.",
+            "Số bạn từ 9 điểm trở lên: $2 + 1 = 3$. Tỉ lệ: $\\frac{3}{10}$."
+          ],
+          "ketQua": "$\\frac{3}{10} = 30\\%$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Vẽ biểu đồ mà quên tên biểu đồ, tên trục, chú thích.",
+          "dung": "Biểu đồ đầy đủ có tên, tên trục (hoặc chú thích biểu tượng), chú giải màu nếu là cột kép.",
+          "viSao": "Thiếu các thông tin này, người đọc không hiểu biểu đồ nói gì."
+        }
+      ],
+      "meoNho": [
+        "Đọc biểu đồ: tên biểu đồ, chú thích, trục, rồi mới đến số liệu."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Muốn so sánh số sách lớp 6A và 6B mượn trong từng tháng, nên dùng biểu đồ nào?", "dap": "Biểu đồ cột kép." },
+        { "hoi": "Tung đồng xu 40 lần, 22 lần sấp. Xác suất thực nghiệm mặt ngửa là bao nhiêu?", "dap": "Số lần ngửa: $40 - 22 = 18$. Xác suất thực nghiệm: $\\frac{18}{40} = \\frac{9}{20}$." }
+      ]
+    }
+  ]
+}
