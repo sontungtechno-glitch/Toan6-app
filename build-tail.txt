@@ -1,0 +1,176 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :core-math:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-math:processResources NO-SOURCE
+> Task :core-math:processTestResources NO-SOURCE
+> Task :core-grading:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-grading:processResources NO-SOURCE
+> Task :core-grading:processTestResources
+> Task :core-content:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-content:processResources NO-SOURCE
+> Task :core-content:processTestResources NO-SOURCE
+> Task :core-math:compileKotlin
+> Task :core-math:compileJava NO-SOURCE
+> Task :core-math:classes UP-TO-DATE
+> Task :core-math:jar
+> Task :core-math:compileTestKotlin
+> Task :core-math:compileTestJava NO-SOURCE
+> Task :core-math:testClasses UP-TO-DATE
+> Task :core-content:compileKotlin
+
+> Task :core-math:test
+
+RationalTest > simplified() PASSED
+
+RationalTest > parsing() PASSED
+
+RationalTest > arithmetic() PASSED
+
+> Task :core-content:compileJava NO-SOURCE
+> Task :core-content:classes UP-TO-DATE
+> Task :core-content:jar
+> Task :core-content:compileTestKotlin
+> Task :core-content:compileTestJava NO-SOURCE
+> Task :core-content:testClasses UP-TO-DATE
+> Task :core-grading:compileKotlin
+
+> Task :core-content:test
+
+LoaderTest > loadsChapter6() PASSED
+
+LoaderTest > loadsChapter7() PASSED
+
+LoaderTest > loadsChapter8and9() PASSED
+
+> Task :core-grading:compileJava NO-SOURCE
+> Task :core-grading:classes UP-TO-DATE
+> Task :core-grading:jar
+> Task :core-grading:compileTestKotlin
+> Task :core-grading:compileTestJava NO-SOURCE
+> Task :core-grading:testClasses
+
+> Task :core-grading:test
+
+GraderTest > chapter6() STANDARD_OUT
+    C06: đã chạy 355 test case, lỗi 0
+
+GraderTest > chapter6() PASSED
+
+GraderTest > chapter7() STANDARD_OUT
+    C07: đã chạy 367 test case, lỗi 0
+
+GraderTest > chapter7() PASSED
+
+GraderTest > chapter8() STANDARD_OUT
+    C08: đã chạy 202 test case, lỗi 0
+
+GraderTest > chapter8() PASSED
+
+GraderTest > chapter9() STANDARD_OUT
+    C09: đã chạy 294 test case, lỗi 0
+
+GraderTest > chapter9() PASSED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796290149086.json
+
+BUILD SUCCESSFUL in 22s
+13 actionable tasks: 13 executed
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app-toan6:preBuild UP-TO-DATE
+> Task :app-toan6:preDebugBuild UP-TO-DATE
+> Task :app-toan6:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :core-grading:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-math:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-math:compileKotlin UP-TO-DATE
+> Task :core-math:compileJava NO-SOURCE
+> Task :core-math:processResources NO-SOURCE
+> Task :core-math:classes UP-TO-DATE
+> Task :core-math:jar UP-TO-DATE
+> Task :core-grading:compileKotlin UP-TO-DATE
+> Task :core-grading:compileJava NO-SOURCE
+> Task :core-grading:processResources NO-SOURCE
+> Task :core-grading:classes UP-TO-DATE
+> Task :core-grading:jar UP-TO-DATE
+> Task :core-content:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-content:compileKotlin UP-TO-DATE
+> Task :core-content:compileJava NO-SOURCE
+> Task :core-content:processResources NO-SOURCE
+> Task :core-content:classes UP-TO-DATE
+> Task :core-content:jar UP-TO-DATE
+> Task :app-toan6:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app-toan6:checkDebugAarMetadata
+> Task :app-toan6:generateDebugResValues
+> Task :app-toan6:mapDebugSourceSetPaths
+> Task :app-toan6:generateDebugResources
+> Task :app-toan6:packageDebugResources
+> Task :app-toan6:mergeDebugResources
+> Task :app-toan6:createDebugCompatibleScreenManifests
+> Task :app-toan6:extractDeepLinksDebug
+> Task :app-toan6:parseDebugLocalResources
+> Task :app-toan6:processDebugMainManifest
+> Task :app-toan6:processDebugManifest
+> Task :app-toan6:javaPreCompileDebug
+> Task :app-toan6:mergeDebugShaders
+> Task :app-toan6:processDebugManifestForPackage
+> Task :app-toan6:compileDebugShaders NO-SOURCE
+> Task :app-toan6:generateDebugAssets UP-TO-DATE
+> Task :app-toan6:mergeDebugAssets
+> Task :app-toan6:desugarDebugFileDependencies
+> Task :app-toan6:compressDebugAssets
+> Task :app-toan6:mergeDebugJniLibFolders
+> Task :app-toan6:checkDebugDuplicateClasses
+> Task :app-toan6:mergeDebugNativeLibs
+> Task :app-toan6:processDebugResources
+> Task :app-toan6:mergeLibDexDebug
+
+> Task :app-toan6:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so.
+
+> Task :app-toan6:validateSigningDebug
+> Task :app-toan6:writeDebugAppMetadata
+> Task :app-toan6:writeDebugSigningConfigVersions
+> Task :app-toan6:preDebugAndroidTestBuild SKIPPED
+> Task :app-toan6:generateDebugAndroidTestResValues
+> Task :app-toan6:checkDebugAndroidTestAarMetadata
+> Task :app-toan6:mapDebugAndroidTestSourceSetPaths
+> Task :app-toan6:generateDebugAndroidTestResources
+> Task :app-toan6:processDebugAndroidTestManifest
+> Task :app-toan6:javaPreCompileDebugAndroidTest
+> Task :app-toan6:mergeDebugAndroidTestShaders
+> Task :app-toan6:compileDebugAndroidTestShaders NO-SOURCE
+> Task :app-toan6:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app-toan6:mergeDebugAndroidTestAssets
+> Task :app-toan6:compressDebugAndroidTestAssets
+> Task :app-toan6:desugarDebugAndroidTestFileDependencies
+> Task :app-toan6:mergeDebugAndroidTestResources
+> Task :app-toan6:checkDebugAndroidTestDuplicateClasses
+> Task :app-toan6:processDebugAndroidTestResources
+> Task :app-toan6:mergeLibDexDebugAndroidTest
+> Task :app-toan6:mergeExtDexDebugAndroidTest
+> Task :app-toan6:mergeDebugAndroidTestJniLibFolders
+> Task :app-toan6:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app-toan6:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app-toan6:validateSigningDebugAndroidTest
+> Task :app-toan6:writeDebugAndroidTestSigningConfigVersions
+
+> Task :app-toan6:kspDebugKotlin FAILED
+e: file:///home/runner/work/Toan6-app/Toan6-app/app-toan6/src/main/java/vn/toan6/app/draw/Painters.kt:165:47 Unexpected tokens (use ';' to separate expressions on the same line)
+
+> Task :app-toan6:mergeExtDexDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796290168990.json
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app-toan6:kspDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 26s
+52 actionable tasks: 46 executed, 6 up-to-date

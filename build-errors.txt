@@ -1,0 +1,15 @@
+> Task :app-toan6:kspDebugKotlin FAILED
+e: file:///home/runner/work/Toan6-app/Toan6-app/app-toan6/src/main/java/vn/toan6/app/draw/Painters.kt:165:47 Unexpected tokens (use ';' to separate expressions on the same line)
+
+> Task :app-toan6:mergeExtDexDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796290168990.json
+
+--
+* What went wrong:
+Execution failed for task ':app-toan6:kspDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+--
+BUILD FAILED in 26s
+52 actionable tasks: 46 executed, 6 up-to-date
