@@ -1,26 +1,9 @@
 
 vn.toan6.app.MigrationTest:.
-vn.toan6.app.ScreenshotTour:
-Error in tour(vn.toan6.app.ScreenshotTour):
-androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 15000 ms
-	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
-	at vn.toan6.app.ScreenshotTour.waitTag(ScreenshotTour.kt:41)
-	at vn.toan6.app.ScreenshotTour.waitTag$default(ScreenshotTour.kt:41)
-	at vn.toan6.app.ScreenshotTour.tour(ScreenshotTour.kt:197)
+vn.toan6.app.ScreenshotTour:.
 
+Time: 68.407
 
-Time: 66.964
-There was 1 failure:
-1) tour(vn.toan6.app.ScreenshotTour)
-androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 15000 ms
-	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
-	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
-	at vn.toan6.app.ScreenshotTour.waitTag(ScreenshotTour.kt:41)
-	at vn.toan6.app.ScreenshotTour.waitTag$default(ScreenshotTour.kt:41)
-	at vn.toan6.app.ScreenshotTour.tour(ScreenshotTour.kt:197)
-
-FAILURES!!!
-Tests run: 2,  Failures: 1
+OK (2 tests)
 
 
