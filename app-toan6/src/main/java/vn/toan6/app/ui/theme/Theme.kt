@@ -56,8 +56,8 @@ private val scheme = lightColorScheme(
     background = Paper, surface = Color.White, onSurface = Ink, onBackground = Ink,
     surfaceVariant = Color(0xFFE6F4F1), onSurfaceVariant = InkSoft, outline = Color(0xFFBFDCD7),
 )
-private fun t(size: Int, line: Int, w: FontWeight = FontWeight.Normal) =
-    TextStyle(fontFamily = BeVietnam, fontSize = size.sp, lineHeight = line.sp, fontWeight = w, color = Ink)
+private fun t(size: Int, line: Int, w: FontWeight = FontWeight.Normal, color: Color = Ink) =
+    TextStyle(fontFamily = BeVietnam, fontSize = size.sp, lineHeight = line.sp, fontWeight = w, color = color)
 private val typo = Typography(
     displaySmall = t(40, 44, FontWeight.ExtraBold),
     headlineMedium = t(26, 32, FontWeight.ExtraBold),
@@ -67,8 +67,8 @@ private val typo = Typography(
     bodyLarge = t(17, 26),
     bodyMedium = t(15, 22),
     bodySmall = t(13, 18),
-    labelLarge = t(15, 20, FontWeight.Bold),
-    labelMedium = t(13, 18, FontWeight.Bold),
+    labelLarge = t(15, 20, FontWeight.Bold, Color.Unspecified),
+    labelMedium = t(13, 18, FontWeight.Bold, Color.Unspecified),
 )
 private val shapes = Shapes(small = RoundedCornerShape(12.dp), medium = RoundedCornerShape(14.dp), large = RoundedCornerShape(22.dp))
 val CardShape = RoundedCornerShape(22.dp)

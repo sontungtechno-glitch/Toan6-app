@@ -158,7 +158,7 @@ private fun SubRow(app: Toan6App, s: SubmissionEntity, onReview: (Long) -> Unit)
     Row(Modifier.fillMaxWidth().clip(CardShape).background(Color.White).clickable { onReview(s.id) }.testTag("sub:${s.id}").padding(14.dp),
         verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
-            Text(exTitle(ex.no), style = MaterialTheme.typography.labelLarge)
+            Text(exTitle(ex.no), style = MaterialTheme.typography.labelLarge, color = Ink)
             Text("${dateTime(s.submittedAt)} · ${duration(s.durationMillis)}", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         }
         Text(fmt(s.score / s.maxScore * 10), style = MaterialTheme.typography.titleLarge, color = Coral)
