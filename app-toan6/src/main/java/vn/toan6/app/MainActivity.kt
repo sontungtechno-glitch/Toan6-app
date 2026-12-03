@@ -5,6 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
@@ -29,7 +30,15 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun AppNav(app: Toan6App) {
     val nav = rememberNavController()
-    NavHost(nav, startDestination = "home") {
+    val prefs = app.getSharedPreferences("toan6", android.content.Context.MODE_PRIVATE)
+    val start = remember { if (prefs.getBoolean("welcomed", false)) "home" else "welcome" }
+    NavHost(nav, startDestination = start) {
+        composable("welcome") {
+            WelcomeScreen(onStart = {
+                prefs.edit().putBoolean("welcomed", true).apply()
+                nav.navigate("home") { popUpTo("welcome") { inclusive = true } }
+            })
+        }
         composable("home") { HomeScreen(app) { nav.navigate("lesson/$it") } }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },

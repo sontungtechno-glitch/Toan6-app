@@ -32,6 +32,8 @@ class ScreenshotTour {
     }
 
     @Test fun tour() {
+        rule.waitUntil(10_000) { rule.onAllNodesWithTag("home").fetchSemanticsNodes().isNotEmpty() || rule.onAllNodesWithTag("start").fetchSemanticsNodes().isNotEmpty() }
+        if (rule.onAllNodesWithTag("start").fetchSemanticsNodes().isNotEmpty()) { shot("00_chao_mung"); rule.onNodeWithTag("start").performClick() }
         rule.waitUntil(10_000) { rule.onAllNodesWithTag("home").fetchSemanticsNodes().isNotEmpty() }
         shot("01_trang_chu")
         rule.onNodeWithTag("home").performScrollToNode(hasTestTag("lesson:T6.V2.C06.L23")); rule.onNodeWithTag("lesson:T6.V2.C06.L23").performClick()
