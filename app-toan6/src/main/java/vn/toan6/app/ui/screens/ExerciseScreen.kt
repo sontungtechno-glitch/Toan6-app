@@ -2,6 +2,7 @@ package vn.toan6.app.ui.screens
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -10,6 +11,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -68,10 +70,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                             item.prompt?.let { MathText(it) }
                         }
                         ItemInput(item, vm)
-                        if (item.workArea) {
-                            OutlinedTextField(value = vm.state(item.id).work, onValueChange = { t -> vm.update(item.id) { it.copy(work = t) } },
-                                label = { Text("Trình bày lời giải (phụ huynh xem lại)") }, minLines = 3, modifier = Modifier.fillMaxWidth())
-                        }
+                        WorkArea(vm, item)
                     }
                 }
             }
@@ -86,4 +85,30 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
             confirmButton = { Button(onClick = { confirm = false; scope.launch { val id = vm.submit(); withContext(Dispatchers.Main) { onSubmitted(id) } } }, modifier = Modifier.testTag("confirm")) { Text("Nộp bài") } },
             dismissButton = { TextButton(onClick = { confirm = false }) { Text("Làm tiếp") } })
     }
+}
+
+/** Phần trình bày: viết tay (mặc định với câu cần trình bày) hoặc gõ chữ. */
+@Composable
+private fun WorkArea(vm: ExerciseViewModel, item: vn.toan6.core.content.Item) {
+    val st = vm.state(item.id)
+    var mode by rememberSaveable(item.id) {
+        mutableStateOf(when { st.ink.isNotEmpty() -> "ink"; st.work.isNotBlank() -> "text"; item.workArea -> "ink"; else -> "none" })
+    }
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(if (item.workArea) "Trình bày lời giải" else "Nháp", style = MaterialTheme.typography.labelLarge, color = TealDeep, modifier = Modifier.weight(1f))
+        ModeChip("Viết tay", mode == "ink", Modifier.testTag("mode:ink:${item.id}")) { mode = if (mode == "ink" && !item.workArea) "none" else "ink" }
+        ModeChip("Gõ chữ", mode == "text", Modifier.testTag("mode:text:${item.id}")) { mode = if (mode == "text" && !item.workArea) "none" else "text" }
+    }
+    when (mode) {
+        "ink" -> InkPad(st.ink, { ink -> vm.update(item.id) { it.copy(ink = ink) } }, tag = "ink:${item.id}")
+        "text" -> OutlinedTextField(value = st.work, onValueChange = { t -> vm.update(item.id) { it.copy(work = t) } },
+            label = { Text(if (item.workArea) "Trình bày lời giải (phụ huynh xem lại)" else "Nháp") }, minLines = 3, modifier = Modifier.fillMaxWidth())
+    }
+    if (item.workArea) Text("Phụ huynh sẽ xem phần trình bày và chấm lại câu này.", style = MaterialTheme.typography.bodySmall, color = InkSoft)
+}
+
+@Composable
+private fun ModeChip(text: String, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
+    Text(text, style = MaterialTheme.typography.labelMedium, color = if (on) Color.White else TealDeep,
+        modifier = modifier.clip(PillShape).background(if (on) Teal else TealSoft).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 6.dp))
 }

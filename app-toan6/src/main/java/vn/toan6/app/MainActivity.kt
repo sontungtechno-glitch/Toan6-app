@@ -4,8 +4,14 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import vn.toan6.app.ui.theme.Paper
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
@@ -29,17 +35,21 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun AppNav(app: Toan6App) {
+    var start by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(Unit) { start = if (withContext(Dispatchers.IO) { app.db.dao().profile() } == null) "setup" else "home" }
+    val first = start ?: run { Box(Modifier.fillMaxSize().background(Paper)); return }
     val nav = rememberNavController()
     val prefs = app.getSharedPreferences("toan6", android.content.Context.MODE_PRIVATE)
-    val start = remember { if (prefs.getBoolean("welcomed", false)) "home" else "welcome" }
-    NavHost(nav, startDestination = start) {
+    val afterWelcome = if (first == "setup") "setup" else "home"
+    NavHost(nav, startDestination = if (prefs.getBoolean("welcomed", false)) first else "welcome") {
         composable("welcome") {
             WelcomeScreen(onStart = {
                 prefs.edit().putBoolean("welcomed", true).apply()
-                nav.navigate("home") { popUpTo("welcome") { inclusive = true } }
+                nav.navigate(afterWelcome) { popUpTo("welcome") { inclusive = true } }
             })
         }
-        composable("home") { HomeScreen(app) { nav.navigate("lesson/$it") } }
+        composable("setup") { ProfileScreen(app, edit = false, onDone = { nav.navigate("home") { popUpTo("setup") { inclusive = true } } }) }
+        composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }) }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },
                 onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") })
@@ -55,6 +65,17 @@ fun AppNav(app: Toan6App) {
         }
         composable("solution/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             SolutionScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() })
+        }
+        composable("parent") {
+            ParentGuard(app, onBack = { nav.popBackStack() }) {
+                ParentHomeScreen(app, onBack = { nav.popBackStack() }, onReview = { nav.navigate("review/$it") }, onProfile = { nav.navigate("profile") })
+            }
+        }
+        composable("review/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
+            ParentGuard(app, onBack = { nav.popBackStack() }) { ParentReviewScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() }) }
+        }
+        composable("profile") {
+            ParentGuard(app, onBack = { nav.popBackStack() }) { ProfileScreen(app, edit = true, onDone = { nav.popBackStack() }, onBack = { nav.popBackStack() }) }
         }
     }
 }

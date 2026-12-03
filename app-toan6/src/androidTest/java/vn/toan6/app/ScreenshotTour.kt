@@ -1,6 +1,12 @@
 package vn.toan6.app
 
 import android.graphics.Bitmap
+import android.graphics.Color
+import android.graphics.pdf.PdfRenderer
+import android.os.ParcelFileDescriptor
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -31,10 +37,42 @@ class ScreenshotTour {
         keys.forEach { rule.onNodeWithTag("key:$it").performClick() }
     }
 
+    private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }; rule.waitForIdle() }
+    private fun waitTag(tag: String, ms: Long = 15_000) = rule.waitUntil(ms) { rule.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty() }
+    private val tagPrefix = { p: String -> SemanticsMatcher("tag $p*") { it.config.getOrNull(SemanticsProperties.TestTag)?.startsWith(p) == true } }
+
+    /** Vẽ PDF ra ảnh PNG để duyệt bố cục (tối đa n trang). */
+    private fun renderPdf(prefix: String, maxPages: Int = 4) {
+        val ctx = InstrumentationRegistry.getInstrumentation().targetContext
+        val f = File(ctx.cacheDir, "reports").listFiles()!!.maxBy { it.lastModified() }
+        PdfRenderer(ParcelFileDescriptor.open(f, ParcelFileDescriptor.MODE_READ_ONLY)).use { r ->
+            for (i in 0 until minOf(maxPages, r.pageCount)) r.openPage(i).use { pg ->
+                val bmp = Bitmap.createBitmap(pg.width * 2, pg.height * 2, Bitmap.Config.ARGB_8888)
+                bmp.eraseColor(Color.WHITE)
+                pg.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                File(dir, "${prefix}_trang_${i + 1}.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+            }
+            File(dir, "${prefix}_so_trang.txt").writeText("${f.name}: ${r.pageCount} trang\n")
+        }
+        f.copyTo(File(dir, "$prefix.pdf"), overwrite = true)
+    }
+
     @Test fun tour() {
-        rule.waitUntil(10_000) { rule.onAllNodesWithTag("home").fetchSemanticsNodes().isNotEmpty() || rule.onAllNodesWithTag("start").fetchSemanticsNodes().isNotEmpty() }
-        if (rule.onAllNodesWithTag("start").fetchSemanticsNodes().isNotEmpty()) { shot("00_chao_mung"); rule.onNodeWithTag("start").performClick() }
-        rule.waitUntil(10_000) { rule.onAllNodesWithTag("home").fetchSemanticsNodes().isNotEmpty() }
+        // Lần đầu mở app: màn hình Chào mừng
+        waitTag("start")
+        shot("00_chao_mung")
+        rule.onNodeWithTag("start").performClick()
+        // Lần đầu mở app: tạo hồ sơ học sinh và mã PIN phụ huynh
+        waitTag("profile")
+        shot("00_tao_ho_so")
+        rule.onNodeWithTag("f:name").performScrollTo().performTextInput("Nguyễn Minh An")
+        rule.onNodeWithTag("f:class").performScrollTo().performTextClearance()
+        rule.onNodeWithTag("f:class").performTextInput("6A")
+        rule.onNodeWithTag("f:pin").performScrollTo().performTextInput("1234")
+        rule.onNodeWithTag("f:pin2").performScrollTo().performTextInput("1234")
+        shot("00b_ho_so_da_nhap")
+        rule.onNodeWithTag("saveProfile").performScrollTo().performClick()
+        waitTag("home")
         shot("01_trang_chu")
         rule.onNodeWithTag("home").performScrollToNode(hasTestTag("lesson:T6.V2.C06.L23")); rule.onNodeWithTag("lesson:T6.V2.C06.L23").performClick()
         shot("02_bai_hoc_23")
@@ -78,5 +116,65 @@ class ScreenshotTour {
         rule.waitUntil(10_000) { rule.onAllNodesWithTag("exercise").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithTag("slot:T6.V2.C06.L25.E21:a+b,0").performScrollTo()
         shot("12_bang_6_21")
+
+        // Bài 6.4: nhập đáp số, viết tay phần giải thích, nộp bài
+        back(); back()
+        rule.onNodeWithTag("home").performScrollToNode(hasTestTag("lesson:T6.V2.C06.L23")); rule.onNodeWithTag("lesson:T6.V2.C06.L23").performClick()
+        rule.onNodeWithTag("lesson").performScrollToNode(hasTestTag("ex:6.4")); rule.onNodeWithTag("ex:6.4").performClick()
+        waitTag("slot:T6.V2.C06.L23.E04.a:v")
+        type("slot:T6.V2.C06.L23.E04.a:v", listOf("7", "frac", "3", "done"))
+        rule.onNodeWithTag("ink:T6.V2.C06.L23.E04.a").performScrollTo().performTouchInput {
+            // "21 : 3 = 7" viết tay giản lược: vài nét
+            val w = width.toFloat(); val h = height.toFloat()
+            fun stroke(vararg p: Pair<Float, Float>) { down(Offset(p[0].first * w, p[0].second * h)); p.drop(1).forEach { moveTo(Offset(it.first * w, it.second * h)) }; up() }
+            stroke(0.08f to 0.25f, 0.14f to 0.15f, 0.2f to 0.25f, 0.08f to 0.45f, 0.21f to 0.45f)          // 2
+            stroke(0.27f to 0.2f, 0.31f to 0.15f, 0.31f to 0.45f)                                     // 1
+            stroke(0.06f to 0.52f, 0.34f to 0.52f)                                                    // gạch phân số
+            stroke(0.13f to 0.6f, 0.24f to 0.6f, 0.18f to 0.7f, 0.25f to 0.78f, 0.18f to 0.88f, 0.11f to 0.84f) // 9 (giản lược)
+            stroke(0.42f to 0.48f, 0.52f to 0.48f); stroke(0.42f to 0.56f, 0.52f to 0.56f)             // =
+            stroke(0.6f to 0.3f, 0.72f to 0.3f, 0.64f to 0.45f)                                       // 7
+            stroke(0.58f to 0.52f, 0.76f to 0.52f)
+            stroke(0.61f to 0.62f, 0.72f to 0.62f, 0.65f to 0.72f, 0.73f to 0.8f, 0.6f to 0.86f)       // 3
+        }
+        shot("13_viet_tay_6_4")
+        rule.onNodeWithTag("submit").performClick()
+        rule.onNodeWithTag("confirm").performClick()
+        waitTag("result")
+        rule.onNodeWithTag("result").performTouchInput { swipeUp() }
+        shot("14_ket_qua_6_4_cho_phu_huynh")
+        back(); back()
+
+        // Góc phụ huynh: nhập PIN, chấm câu có trình bày, xuất PDF
+        rule.onNodeWithTag("home").performScrollToNode(hasTestTag("parentCorner"))
+        shot("15_trang_chu_goc_phu_huynh")
+        rule.onNodeWithTag("parentCorner").performClick()
+        waitTag("pinGate")
+        listOf("1", "2", "3").forEach { rule.onNodeWithTag("pin:$it").performClick() }
+        shot("16_nhap_pin")
+        rule.onNodeWithTag("pin:4").performClick()
+        waitTag("parentHome")
+        shot("17_goc_phu_huynh")
+        rule.onAllNodes(tagPrefix("sub:")).onFirst().performScrollTo().performClick()
+        waitTag("review")
+        shot("18_cham_bai")
+        rule.onNodeWithTag("score:T6.V2.C06.L23.E04.a:0.5").performScrollTo().performClick()
+        rule.onNodeWithTag("comment:T6.V2.C06.L23.E04.a").performScrollTo().performTextInput("Đáp số đúng, cần ghi rõ chia cả tử và mẫu cho 3.")
+        rule.onNodeWithTag("score:T6.V2.C06.L23.E04.b:0.0").performScrollTo().performClick()
+        rule.onNodeWithTag("overall").performScrollTo().performTextInput("Con làm nhanh, nhớ trình bày đủ các bước.")
+        rule.onNodeWithTag("saveReview").performScrollTo().performClick()
+        waitTag("savedMsg")
+        shot("19_da_cham")
+        rule.onNodeWithTag("exportOne").performScrollTo().performClick()
+        waitTag("pdfReady", 30_000)
+        shot("20_pdf_san_sang", dialog = true)
+        renderPdf("21_pdf_bai_6_4")
+        rule.onNodeWithTag("pdfClose").performClick()
+        back()
+        waitTag("parentHome")
+        rule.onNodeWithTag("parentHome").performTouchInput { swipeUp() }
+        shot("22_lich_su_bai_nop")
+        rule.onNodeWithTag("exportAll").performScrollTo().performClick()
+        waitTag("pdfReady", 30_000)
+        renderPdf("23_pdf_tong_hop", maxPages = 6)
     }
 }

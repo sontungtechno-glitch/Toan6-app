@@ -91,7 +91,7 @@ class ExerciseViewModel(private val app: Toan6App, val exerciseId: String) : Vie
             val st = state(item.id)
             val ans = AnswerMapper.toJson(item, st)
             val g = runCatching { Grader.grade(item.rule, ans) }.getOrElse { vn.toan6.core.grading.GradeResult(0.0, "unreadable", "Chưa đọc được đáp án.") }
-            ItemResult(item.id, AnswerMapper.describe(item, st), st, ans, g.score, g.code, g.feedback, item.workArea && st.work.isNotBlank())
+            ItemResult(item.id, AnswerMapper.describe(item, st), st, ans, g.score, g.code, g.feedback, item.workArea && (st.work.isNotBlank() || st.ink.isNotEmpty()))
         }
         val res = SubmissionResults(exerciseId, results)
         val now = System.currentTimeMillis()

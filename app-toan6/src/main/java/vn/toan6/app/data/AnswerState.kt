@@ -12,8 +12,10 @@ data class ItemState(
     val unit: String? = null,
     val selected: List<String> = emptyList(),
     val work: String = "",
+    /** Nét viết tay: mỗi nét là dãy x0,y0,x1,y1,... chia cho bề rộng khung viết (không phụ thuộc kích thước màn hình). */
+    val ink: List<List<Float>> = emptyList(),
 ) {
-    fun isEmpty() = slots.values.all { it.isBlank() } && selected.isEmpty() && work.isBlank()
+    fun isEmpty() = slots.values.all { it.isBlank() } && selected.isEmpty() && work.isBlank() && ink.isEmpty()
 }
 
 /** Chuyển trạng thái giao diện sang dạng bài làm mà Grader đọc được. */
