@@ -32,6 +32,11 @@ class ExerciseViewModel(private val app: Toan6App, val exerciseId: String) : Vie
     private val dao = app.db.dao()
     val states = mutableStateMapOf<String, ItemState>()
     val focus = mutableStateOf<Pair<String, String>?>(null)
+    /** Thứ tự các ô nhập trên màn hình (theo thứ tự hiện ra), để phím "Ô tiếp" nhảy sang ô kế tiếp. */
+    private val slotOrder = LinkedHashSet<Pair<String, String>>()
+    fun registerSlot(itemId: String, slot: String) { slotOrder += itemId to slot }
+    /** Ô nhập ngay sau ô đang chọn, null nếu đang ở ô cuối. */
+    fun nextSlot(): Pair<String, String>? { val l = slotOrder.toList(); val i = l.indexOf(focus.value); return if (i >= 0) l.getOrNull(i + 1) else null }
     val loaded = mutableStateOf(false)
     var startedAt = System.currentTimeMillis(); private set
     private var editCount = 0
@@ -63,7 +68,8 @@ class ExerciseViewModel(private val app: Toan6App, val exerciseId: String) : Vie
     /** Phím của bàn phím toán. */
     fun key(k: String) {
         val (itemId, slot) = focus.value ?: return
-        if (k == "done") { focus.value = null; return }
+        if (k == "done") { focus.value = nextSlot(); return }
+        if (k == "hide") { focus.value = null; return }
         val cur = state(itemId).slots[slot] ?: ""
         val next = when (k) {
             "back" -> cur.dropLast(1)

@@ -42,7 +42,7 @@ fun rememberSubmission(app: Toan6App, id: Long): Pair<SubmissionEntity, Submissi
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSolution: (Long) -> Unit, onRetry: (String) -> Unit) {
+fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSolution: (Long) -> Unit, onRetry: (String) -> Unit, onNext: (String) -> Unit = {}) {
     val d = rememberSubmission(app, submissionId) ?: return
     val (sub, res) = d
     val ex = app.content.exercise(sub.exerciseId)!!
@@ -107,6 +107,11 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
             }
             Button(onClick = { onSolution(submissionId) }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("solution"), shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Coral)) { Text("Xem lời giải chi tiết", style = MaterialTheme.typography.labelLarge) }
+            val next = remember(sub.exerciseId) { nextExercise(app, sub.exerciseId) }
+            if (next != null) Button(onClick = { onNext(next.id) }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("nextExercise"), shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Teal, contentColor = Color.White)) {
+                Text("Làm bài tiếp theo: ${exTitle(next.no)}", style = MaterialTheme.typography.labelLarge)
+            }
             OutlinedButton(onClick = { onRetry(sub.exerciseId) }, modifier = Modifier.fillMaxWidth().height(52.dp), shape = RoundedCornerShape(16.dp),
                 border = BorderStroke(2.dp, Line)) { Text("Làm lại bài này", style = MaterialTheme.typography.labelLarge, color = Ink) }
             Spacer(Modifier.navigationBarsPadding())
@@ -119,4 +124,11 @@ private fun Stat(label: String, v: String, bg: Color, fg: Color, modifier: Modif
     Column(modifier.background(bg, RoundedCornerShape(18.dp)).padding(vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Text(v, color = fg, style = MaterialTheme.typography.titleLarge.copy(color = fg, fontWeight = FontWeight.ExtraBold)); Text(label, color = fg, style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold))
     }
+}
+
+/** Bài kế tiếp theo thứ tự trong sách (sang bài học sau nếu đã hết bài học này). */
+fun nextExercise(app: Toan6App, exerciseId: String): vn.toan6.core.content.Exercise? {
+    val all = app.content.chapters.flatMap { it.lessons }.flatMap { it.exercises }
+    val i = all.indexOfFirst { it.id == exerciseId }
+    return if (i >= 0) all.getOrNull(i + 1) else null
 }
