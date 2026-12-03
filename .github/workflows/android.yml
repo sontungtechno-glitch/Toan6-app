@@ -52,7 +52,7 @@ jobs:
             adb install -r apk/app-toan6-debug.apk
             adb install -r apk/app-toan6-debug-androidTest.apk
             adb shell am instrument -w -e class vn.toan6.app.ScreenshotTour vn.toan6.giaibaitap.test/androidx.test.runner.AndroidJUnitRunner | tee instrument.txt
-            mkdir -p screens && adb pull /sdcard/Android/data/vn.toan6.giaibaitap/files/screens screens/ || true
+            mkdir -p screens && adb exec-out run-as vn.toan6.giaibaitap tar c -C files screens > screens.tar && tar xf screens.tar -C screens --strip-components=1 || true
             adb logcat -d > screens/logcat.txt || true
             cp instrument.txt screens/ || true
       - uses: actions/upload-artifact@v4

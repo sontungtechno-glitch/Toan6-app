@@ -18,7 +18,7 @@ class ScreenshotTour {
 
     private val dir by lazy {
         val ctx = InstrumentationRegistry.getInstrumentation().targetContext
-        File(ctx.getExternalFilesDir(null), "screens").apply { mkdirs() }
+        File(ctx.filesDir, "screens").apply { mkdirs() }
     }
     private fun shot(name: String, dialog: Boolean = false) {
         rule.waitForIdle(); Thread.sleep(800); rule.waitForIdle()

@@ -17,6 +17,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.Dispatchers
 import vn.toan6.app.ui.ExerciseViewModel
 import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
@@ -73,7 +75,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
         AlertDialog(onDismissRequest = { confirm = false },
             title = { Text("Nộp bài?") },
             text = { Text(if (missing > 0) "Còn $missing/${ex.items.size} câu chưa làm. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết." else "Em đã làm đủ ${ex.items.size} câu. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết.") },
-            confirmButton = { Button(onClick = { confirm = false; scope.launch { onSubmitted(vm.submit()) } }, modifier = Modifier.testTag("confirm")) { Text("Nộp bài") } },
+            confirmButton = { Button(onClick = { confirm = false; scope.launch { val id = vm.submit(); withContext(Dispatchers.Main) { onSubmitted(id) } } }, modifier = Modifier.testTag("confirm")) { Text("Nộp bài") } },
             dismissButton = { TextButton(onClick = { confirm = false }) { Text("Làm tiếp") } })
     }
 }
