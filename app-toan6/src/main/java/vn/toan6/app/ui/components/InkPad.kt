@@ -57,7 +57,9 @@ private fun DrawScope.ruled() {
 /** Khung viết tay bằng ngón tay hoặc bút S Pen. Chỉ báo thay đổi khi nhấc bút (để tự lưu). */
 @Composable
 fun InkPad(strokes: List<List<Float>>, onChange: (List<List<Float>>) -> Unit, modifier: Modifier = Modifier, tag: String = "ink") {
-    val latest by rememberUpdatedState(strokes)
+    // Giữ danh sách nét mới nhất ngay cả khi nhiều nét được vẽ liên tiếp trước khi giao diện kịp vẽ lại.
+    val acc = remember { arrayOf(strokes) }
+    acc[0] = strokes
     val change by rememberUpdatedState(onChange)
     val current = remember { mutableStateListOf<Float>() }
     Column(modifier, verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -76,7 +78,7 @@ fun InkPad(strokes: List<List<Float>>, onChange: (List<List<Float>>) -> Unit, mo
                         if (x != current[current.size - 2] || y != current[current.size - 1]) { current += x; current += y }
                         ch.consume()
                     }
-                    if (current.isNotEmpty()) change(latest + listOf(current.toList()))
+                    if (current.isNotEmpty()) { acc[0] = acc[0] + listOf(current.toList()); change(acc[0]) }
                     current.clear()
                 }
             }) {

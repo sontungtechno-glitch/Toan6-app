@@ -209,6 +209,7 @@ fun ParentReviewScreen(app: Toan6App, sid: Long, onBack: () -> Unit) {
     val ctx = LocalContext.current
     val exporter = rememberPdfExporter(app)
     val total = res.items.sumOf { r -> scores[r.itemId] ?: r.score }
+    var savedMsg by remember { mutableStateOf<String?>(null) }
     Column(Modifier.fillMaxSize().background(Paper).verticalScroll(rememberScrollState()).testTag("review")) {
         Header("Chấm ${exTitle(ex.no)}", "Nộp lúc ${dateTime(s.submittedAt)} · ${fmt(total / s.maxScore * 10)}/10", onBack)
         Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -265,10 +266,11 @@ fun ParentReviewScreen(app: Toan6App, sid: Long, onBack: () -> Unit) {
                 val fin = res.items.sumOf { it.finalScore(rv) }
                 scope.launch {
                     withContext(Dispatchers.IO) { app.db.dao().saveReview(s.id, json.encodeToString(ParentReview.serializer(), rv), System.currentTimeMillis(), fin) }
-                    Toast.makeText(ctx, "Đã lưu điểm phụ huynh chấm", Toast.LENGTH_SHORT).show()
+                    savedMsg = "Đã lưu điểm. Tổng điểm mới: ${fmt(fin / s.maxScore * 10)}/10"
                 }
             }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("saveReview"), shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Coral)) { Text("Lưu điểm và nhận xét", style = MaterialTheme.typography.labelLarge) }
+            savedMsg?.let { Text(it, color = Good, style = MaterialTheme.typography.labelLarge, modifier = Modifier.testTag("savedMsg")) }
             OutlinedButton(onClick = { exporter.export(listOf(s)) }, modifier = Modifier.fillMaxWidth().height(52.dp).testTag("exportOne"),
                 shape = RoundedCornerShape(16.dp), border = BorderStroke(2.dp, Line)) {
                 Icon(Icons.Filled.PictureAsPdf, null, tint = Coral); Spacer(Modifier.width(8.dp)); Text("Xuất báo cáo PDF bài này", style = MaterialTheme.typography.labelLarge, color = Ink)
@@ -289,8 +291,9 @@ class PdfExporter(private val app: Toan6App, private val scope: kotlinx.coroutin
         busy = true
         scope.launch {
             val r = withContext(Dispatchers.IO) { runCatching { ReportPdf.build(app, subs) } }
-            busy = false
-            r.onSuccess { file = it }.onFailure { error = it.message ?: it.toString() }
+            withContext(Dispatchers.Main) { busy = false
+            
+            r.onSuccess { file = it }.onFailure { error = it.message ?: it.toString() } }
         }
     }
     @Composable fun Dialog() {

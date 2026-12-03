@@ -158,6 +158,7 @@ class ScreenshotTour {
         rule.onNodeWithTag("score:T6.V2.C06.L23.E04.b:0.0").performScrollTo().performClick()
         rule.onNodeWithTag("overall").performScrollTo().performTextInput("Con làm nhanh, nhớ trình bày đủ các bước.")
         rule.onNodeWithTag("saveReview").performScrollTo().performClick()
+        waitTag("savedMsg")
         shot("19_da_cham")
         rule.onNodeWithTag("exportOne").performScrollTo().performClick()
         waitTag("pdfReady", 30_000)
