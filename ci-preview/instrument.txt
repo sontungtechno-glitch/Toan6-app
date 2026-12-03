@@ -1,0 +1,12 @@
+
+vn.toan6.app.MigrationTest:.
+vn.toan6.app.ScreenshotTour:.
+vn.toan6.app.KnowledgeTour:..
+vn.toan6.app.GeoTour:.
+vn.toan6.app.AllExercisesTour:.
+
+Time: 705.282
+
+OK (6 tests)
+
+
