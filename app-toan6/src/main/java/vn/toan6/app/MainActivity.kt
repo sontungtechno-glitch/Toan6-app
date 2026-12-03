@@ -39,7 +39,15 @@ fun AppNav(app: Toan6App) {
     LaunchedEffect(Unit) { start = if (withContext(Dispatchers.IO) { app.db.dao().profile() } == null) "setup" else "home" }
     val first = start ?: run { Box(Modifier.fillMaxSize().background(Paper)); return }
     val nav = rememberNavController()
-    NavHost(nav, startDestination = first) {
+    val prefs = app.getSharedPreferences("toan6", android.content.Context.MODE_PRIVATE)
+    val afterWelcome = if (first == "setup") "setup" else "home"
+    NavHost(nav, startDestination = if (prefs.getBoolean("welcomed", false)) first else "welcome") {
+        composable("welcome") {
+            WelcomeScreen(onStart = {
+                prefs.edit().putBoolean("welcomed", true).apply()
+                nav.navigate(afterWelcome) { popUpTo("welcome") { inclusive = true } }
+            })
+        }
         composable("setup") { ProfileScreen(app, edit = false, onDone = { nav.navigate("home") { popUpTo("setup") { inclusive = true } } }) }
         composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }) }
         composable("lesson/{id}") { b ->

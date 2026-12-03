@@ -58,6 +58,10 @@ class ScreenshotTour {
     }
 
     @Test fun tour() {
+        // Lần đầu mở app: màn hình Chào mừng
+        waitTag("start")
+        shot("00_chao_mung")
+        rule.onNodeWithTag("start").performClick()
         // Lần đầu mở app: tạo hồ sơ học sinh và mã PIN phụ huynh
         waitTag("profile")
         shot("00_tao_ho_so")

@@ -79,7 +79,7 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) 
                 NumberTile(lessonCode(next.id), Teal)
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
-                    Text("Học tiếp", style = MaterialTheme.typography.labelLarge)
+                    Text("Học tiếp", style = MaterialTheme.typography.labelLarge, color = Ink)
                     Text(lessonTitle(next.id, next.title), style = MaterialTheme.typography.bodySmall, color = InkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = Coral)
