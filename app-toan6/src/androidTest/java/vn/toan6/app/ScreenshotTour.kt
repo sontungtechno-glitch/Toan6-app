@@ -193,6 +193,8 @@ class ScreenshotTour {
         // Chương IX: kéo cột (9.20b)
         openExercise("T6.V2.C09.L40", "9.20")
         val bar = "bar:T6.V2.C09.L40.E20.b"
+        shot("29_bai_9_20")
+        waitTag(bar)
         rule.onNodeWithTag(bar).performScrollTo().performTouchInput {
             val d = density; val w = width.toFloat(); val h = height.toFloat()
             val left = 34 * d; val right = w - 10 * d; val top = (26 + 14) * d; val bottom = h - 44 * d
