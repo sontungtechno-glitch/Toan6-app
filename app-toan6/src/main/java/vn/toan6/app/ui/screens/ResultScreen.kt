@@ -47,10 +47,11 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
     val (sub, res) = d
     val ex = app.content.exercise(sub.exerciseId)!!
     val rv = remember(sub.reviewJson) { sub.review() }
-    val n = res.items.size
-    val correct = res.items.count { it.finalScore(rv) >= 0.999 }; val wrong = res.items.count { it.finalScore(rv) == 0.0 }; val partial = n - correct - wrong
+    val graded = res.items.filter { it.max > 0 }
+    val n = graded.size
+    val correct = graded.count { it.finalScore(rv) >= 0.999 }; val wrong = graded.count { it.finalScore(rv) == 0.0 }; val partial = n - correct - wrong
     val check = res.items.count { it.needsParent && rv?.items?.containsKey(it.itemId) != true }
-    val answered = res.items.count { it.answerText != "(bỏ trống)" }
+    val answered = graded.count { it.answerText != "(bỏ trống)" }
     val s10 = sub.score / sub.maxScore * 10
     val stars = when { s10 >= 9.99 -> 3; s10 >= 7 -> 2; s10 >= 4 -> 1; else -> 0 }
     Column(Modifier.fillMaxSize().background(Teal).verticalScroll(rememberScrollState()).testTag("result")) {
@@ -92,10 +93,12 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
                     Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(item.label?.let { "Câu $it)" } ?: "Câu trả lời", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
-                            Chip(if (fin >= 0.999) "Đúng" else if (fin > 0) "Đúng một phần" else "Chưa đúng", bg, fg)
+                            if (r.max == 0.0) Chip("Làm vào vở", WarnSoft, Warn) else Chip(if (fin >= 0.999) "Đúng" else if (fin > 0) "Đúng một phần" else "Chưa đúng", bg, fg)
                         }
                         Row { Text("Bài làm: ", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold); MathText(slashToLatex(r.answerText), style = MaterialTheme.typography.bodyMedium) }
-                        Text(r.feedback + "  (${fmt(r.score)}/1 điểm)", style = MaterialTheme.typography.bodyMedium, color = fg)
+                        AnswerVisual(item, r.state)
+                        if (r.max > 0) Text(r.feedback + "  (${fmt(r.score)}/1 điểm)", style = MaterialTheme.typography.bodyMedium, color = fg)
+                        else Text("Em và bố mẹ kiểm tra bài này trên vở, rồi xem lời giải mẫu.", style = MaterialTheme.typography.bodyMedium, color = Warn)
                         if (r.state.ink.isNotEmpty()) InkView(r.state.ink)
                         if (pr != null) Text("Phụ huynh chấm: ${fmt(pr.score)}/1" + (if (pr.comment.isNotBlank()) " · ${pr.comment}" else ""), style = MaterialTheme.typography.bodyMedium, color = Coral)
                         else if (r.needsParent) Text("Phần trình bày đang chờ phụ huynh chấm.", style = MaterialTheme.typography.bodyMedium, color = TealDeep)
