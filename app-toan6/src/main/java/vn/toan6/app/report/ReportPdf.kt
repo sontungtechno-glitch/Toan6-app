@@ -57,6 +57,9 @@ object ReportPdf {
     private val COL = (W - 2 * M - GAP) / 2
     private val pages = mutableMapOf<String, Int>()
     fun pageCount(f: File) = pages[f.path] ?: 0
+    /** Lỗi bố cục của lần tạo gần nhất (khối tràn chân trang, đè lên nhau). Dùng cho kiểm thử. */
+    var layoutProblems: List<String> = emptyList(); private set
+    private val problems = mutableListOf<String>()
 
     private const val TEAL = 0xFF2FB5B0.toInt(); private const val TEAL_DEEP = 0xFF13706B.toInt(); private const val TEAL_SOFT = 0xFFE3F5F2.toInt()
     private const val CORAL = 0xFFFF6B6B.toInt(); private const val INK = 0xFF103F43.toInt(); private const val INK_SOFT = 0xFF5E7C7E.toInt()
@@ -115,6 +118,7 @@ object ReportPdf {
 
     private fun chip(label: String, bg: Int, fg: Int, width: Float): Piece {
         val p = paint(8.6f, bold, fg)
+        if (p.measureText(label) + 16f > width) problems += "Nhãn \"$label\" dài hơn cột"
         val w = minOf(width, p.measureText(label) + 16f)
         return BoxPiece(22f) { c, x, y ->
             c.drawRoundRect(RectF(x, y + 5f, x + w, y + 21f), 8f, 8f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = bg })
@@ -186,8 +190,11 @@ object ReportPdf {
     private class Pager(val ctx: Context, val profile: ProfileEntity?, val created: String) {
         val doc = PdfDocument(); var page: PdfDocument.Page? = null; var n = 0; var y = TOP
         val c: Canvas get() = page!!.canvas
+        val rects = mutableListOf<Pair<RectF, String>>()
+        var where = ""
         fun newPage() {
             page?.let { doc.finishPage(it) }
+            rects.clear()
             n++; page = doc.startPage(PdfDocument.PageInfo.Builder(W.toInt(), H.toInt(), n).create()); y = TOP
             val cv = page!!.canvas
             cv.drawRect(0f, 0f, W, 36f, Paint().apply { color = TEAL })
@@ -220,7 +227,14 @@ object ReportPdf {
                     used = avail
                 }
                 cols.forEachIndexed { i, (x, _, bg) -> if (bg != null && used > 0) c.drawRoundRect(RectF(x - 6f, y, x + widths[i] + 6f, y + used + 6f), 8f, 8f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = bg }) }
-                placed.forEach { (p, x, yy) -> p.draw(c, x, yy) }
+                placed.forEach { (p, x, yy) ->
+                    val wi = cols.indexOfFirst { it.first == x }.coerceAtLeast(0)
+                    val r = RectF(x, yy, x + widths[wi], yy + p.h)
+                    if (r.bottom > BOTTOM + 0.5f) problems += "Trang $n, $where: khối tràn xuống chân trang (${r.bottom.toInt()} > ${BOTTOM.toInt()})"
+                    rects.forEach { (o, ow) -> if (p.h > 0.5f && RectF.intersects(o, RectF(r.left + 0.5f, r.top + 0.5f, r.right - 0.5f, r.bottom - 0.5f))) problems += "Trang $n, $where: đè lên $ow" }
+                    if (p.h > 0.5f) rects += r to where
+                    p.draw(c, x, yy)
+                }
                 y += used
                 if (cols.any { it.second.isNotEmpty() }) newPage()
             }
@@ -239,6 +253,7 @@ object ReportPdf {
         val profile = kotlinx.coroutines.runBlocking { app.db.dao().profile() }
         val now = Date()
         val created = SimpleDateFormat("HH:mm, dd/MM/yyyy", Locale("vi")).format(now)
+        problems.clear()
         val pg = Pager(ctx, profile, created)
         pg.newPage()
         val fullW = W - 2 * M
@@ -295,6 +310,7 @@ object ReportPdf {
         val f = File(dir, "BaoCao-Toan6-$slug-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(now)}.pdf")
         pg.finish(f)
         pages[f.path] = pg.n
+        layoutProblems = problems.toList()
         return f
     }
 
@@ -302,6 +318,7 @@ object ReportPdf {
 
     private fun exercise(app: Toan6App, pg: Pager, ex: Exercise, s: SubmissionEntity, r: SubmissionResults, rv: ParentReview?) {
         val fullW = W - 2 * M
+        pg.where = vn.toan6.app.ui.screens.exTitle(ex.no)
         val lesson = app.content.lessonOf(ex.id)
         val title = vn.toan6.app.ui.screens.exTitle(ex.no) + (lesson?.let { " · " + vn.toan6.app.ui.screens.lessonTitle(it.id, it.title) } ?: "")
         val info = "Điểm ${fmt(s.score / s.maxScore * 10)}/10   ·   ${duration(s.durationMillis)}   ·   nộp lúc ${SimpleDateFormat("HH:mm dd/MM/yyyy", Locale("vi")).format(Date(s.submittedAt))}"
