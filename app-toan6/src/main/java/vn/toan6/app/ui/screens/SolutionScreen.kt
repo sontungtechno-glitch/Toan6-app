@@ -49,6 +49,7 @@ fun SolutionScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit) {
                             Row { Text("Bài làm của em: ", fontWeight = FontWeight.SemiBold, color = fg); MathText(slashToLatex(r.answerText), style = MaterialTheme.typography.bodyMedium) }
                             Text(r.feedback, color = fg, style = MaterialTheme.typography.bodyMedium)
                             if (r.state.work.isNotBlank()) Text("Lời giải em viết: " + r.state.work, style = MaterialTheme.typography.bodyMedium)
+                            if (r.state.ink.isNotEmpty()) { Spacer(Modifier.height(6.dp)); InkView(r.state.ink) }
                         }
                     }
                 }

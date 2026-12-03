@@ -10,6 +10,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -24,11 +25,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import vn.toan6.app.Toan6App
+import vn.toan6.app.ui.pendingReview
 import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
 
 @Composable
-fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit) {
+fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) {
+    val profile by app.db.dao().profileFlow().collectAsState(initial = null)
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
     val doneIds = subs.map { it.exerciseId }.toSet()
     val chapters = app.content.chapters
@@ -42,8 +45,9 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit) {
                 Avatar(52.dp)
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
-                    Text("Xin chào", style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.Light))
-                    Text("Bạn học lớp 6", style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold))
+                    Text("Xin chào" + (profile?.className?.let { " · Lớp $it" } ?: ""), style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.Light))
+                    Text(profile?.name ?: "Bạn học lớp 6", style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.testTag("greeting"))
                 }
                 Pill("$done/$total bài", Color.White, TealDeep)
             }
@@ -81,6 +85,22 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit) {
                 Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = Coral)
             }
         }
+        item {
+            val pend = subs.sumOf { it.pendingReview() }
+            Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp).clip(CardShape).background(Ink)
+                .clickable(onClick = onParent).testTag("parentCorner").padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(44.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp)).background(Coral), contentAlignment = Alignment.Center) {
+                    Icon(Icons.Filled.Lock, contentDescription = null, tint = Color.White)
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Góc phụ huynh", style = MaterialTheme.typography.labelLarge, color = Color.White)
+                    Text(if (pend > 0) "$pend câu đang chờ chấm · báo cáo PDF" else "Chấm bài, lịch sử và báo cáo PDF", style = MaterialTheme.typography.bodySmall, color = TealSoft)
+                }
+                if (pend > 0) Pill("$pend", Coral, Color.White)
+                Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = Color.White)
+            }
+        }
         chapters.forEach { ch ->
             item { Text(ch.chapter, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) }
             items(ch.lessons) { l ->
@@ -103,7 +123,7 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit) {
             }
         }
         item {
-            Text("Bản xem thử 0.1 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
+            Text("Bản xem thử 0.2 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
                 color = InkSoft, modifier = Modifier.padding(20.dp))
         }
     }
