@@ -14,7 +14,8 @@ class ContentRepository(private val ctx: Context) {
 
     companion object {
         /** Kiểu nhập app đã hỗ trợ. Câu có kiểu khác (gói chương mới hơn app) được ẩn, bài không còn câu nào cũng ẩn. */
-        val SUPPORTED = setOf("value", "values", "named", "compare", "choice", "table", "pyramid", "equations", "multi")
+        val SUPPORTED = setOf("value", "values", "named", "compare", "choice", "table", "pyramid", "equations", "multi",
+            "bar_chart", "pictogram", "experiment", "geo", "notebook")
         private fun ok(i: vn.toan6.core.content.InputSpec): Boolean = i.type in SUPPORTED && (i.parts ?: emptyList()).all { ok(it.input) }
         fun supportedOnly(p: ContentPackage): ContentPackage = p.copy(lessons = p.lessons.map { l ->
             l.copy(exercises = l.exercises.map { e -> e.copy(items = e.items.filter { ok(it.input) }) }.filter { it.items.isNotEmpty() })
