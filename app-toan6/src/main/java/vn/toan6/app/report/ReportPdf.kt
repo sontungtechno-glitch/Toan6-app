@@ -36,6 +36,7 @@ object PlainMath {
                     val neg = f.startsWith("-") || f.startsWith("−")
                     if (neg && out.toString().trimEnd().lastOrNull()?.let { c -> c in "+-−×·:=" } == true) out.append("(").append(f).append(")") else out.append(f)
                 }
+                is MHat -> out.append("∠").append(nodes(it.body))
                 is MSup -> out.append(nodes(it.base)).append(nodes(it.exp).trim().let { e -> if (e.isNotEmpty() && e.all { c -> c in supMap }) e.map { c -> supMap[c] }.joinToString("") else "^($e)" })
             }
         }
