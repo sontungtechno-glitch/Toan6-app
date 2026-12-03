@@ -59,12 +59,16 @@ object GeoMath {
         val x = GP(a.p.x + t * rx, a.p.y + t * ry)
         return if (onObj(x, a, 0.02) && onObj(x, b, 0.02)) x else null
     }
-    fun intersections(objs: List<GObj>, cols: Int, rows: Int): List<GP> {
-        val out = mutableListOf<GP>()
+    /** Giao điểm (kèm tên hai đường cắt nhau) của các hình nằm trong khung vẽ. */
+    data class Inter(val p: GP, val a: String, val b: String) {
+        val label get() = if (a.isNotEmpty() && b.isNotEmpty()) "giao điểm $a và $b" else "giao điểm"
+    }
+    fun intersections(objs: List<GObj>, cols: Int, rows: Int): List<Inter> {
+        val out = mutableListOf<Inter>()
         for (i in objs.indices) for (j in i + 1 until objs.size) {
             val x = intersect(objs[i], objs[j]) ?: continue
             if (x.x < -0.01 || x.y < -0.01 || x.x > cols + 0.01 || x.y > rows + 0.01) continue
-            if (out.none { d(it, x) < 0.02 }) out += x
+            if (out.none { d(it.p, x) < 0.02 }) out += Inter(x, objs[i].name, objs[j].name)
         }
         return out
     }
@@ -115,7 +119,7 @@ object GeoPainter {
         fun X(p: GP) = (p.x * cell).toFloat()
         fun Y(p: GP) = (p.y * cell).toFloat()
 
-        overlay?.protractor?.let { drawProtractor(c, it, cell, u, tf, overlay.angleReading) }
+        overlay?.protractor?.let { drawProtractor(c, it, cell, u, tf, overlay?.angleReading) }
         overlay?.ruler?.let { (a, b) -> drawRuler(c, a, b, cell, u, tf) }
 
         (objects + listOfNotNull(preview)).forEach { o ->
@@ -169,7 +173,7 @@ object GeoPainter {
             val ring = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Palette.CORAL; style = Paint.Style.STROKE; strokeWidth = u * 1.6f }
             c.drawCircle(X(s), Y(s), u * 9f, ring)
             c.drawCircle(X(s), Y(s), u * 2.4f, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Palette.CORAL })
-            overlay.snapLabel?.let { lb ->
+            overlay?.snapLabel?.let { lb ->
                 val tp = text(u * 10f, Palette.CORAL, tf); val tw = tp.measureText(lb)
                 halo(c, lb, (X(s) - tw / 2).coerceIn(u * 2f, w - tw - u * 2f), (Y(s) - u * 13f).coerceAtLeast(u * 11f), tp, u)
             }

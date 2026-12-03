@@ -76,9 +76,9 @@ private data class Snapped(val p: GP, val name: String? = null, val label: Strin
  * Bắt điểm theo thứ tự ưu tiên: điểm đã có → giao điểm của hai đường → trung điểm đoạn thẳng → nút lưới
  * (nếu nút lưới không nằm trên đường gần ngón tay thì đặt lên đường đó).
  */
-private fun snap(raw: GP, st: GeoState, cv: GeoCanvas, inters: List<GP>): Snapped {
+private fun snap(raw: GP, st: GeoState, cv: GeoCanvas, inters: List<GeoMath.Inter>): Snapped {
     st.points.minByOrNull { GeoMath.d(it.value, raw) }?.let { if (GeoMath.d(it.value, raw) < 0.45) return Snapped(it.value, it.key) }
-    if (cv.snapToIntersections) inters.minByOrNull { GeoMath.d(it, raw) }?.let { if (GeoMath.d(it, raw) < 0.45) return Snapped(it, null, "giao điểm") }
+    if (cv.snapToIntersections) inters.minByOrNull { GeoMath.d(it.p, raw) }?.let { if (GeoMath.d(it.p, raw) < 0.45) return Snapped(it.p, null, it.label) }
     st.objects.filter { it.type == "segment" }.map { GP((it.p.x + it.q.x) / 2, (it.p.y + it.q.y) / 2) }
         .minByOrNull { GeoMath.d(it, raw) }?.let { if (GeoMath.d(it, raw) < 0.3) return Snapped(it, null, "trung điểm") }
     fun clamp(p: GP) = GP(p.x.coerceIn(0.0, cv.cols.toDouble()), p.y.coerceIn(0.0, cv.rows.toDouble()))
@@ -126,7 +126,7 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
             else if (o.type != "ray" && GeoMath.onObj(c, o, 0.05)) { val t = GeoMath.angleOf(o.p, o.q); out += t; out += t + PI }
         }
         out += 0.0; out += PI
-        return out.fold(mutableListOf()) { acc2, t -> if (acc2.none { abs(sin((it - t) / 2)) < 0.01 }) acc2 += t; acc2 }
+        return out.fold(mutableListOf<Double>()) { acc2, t -> if (acc2.none { abs(sin((it - t) / 2)) < 0.01 }) acc2 += t; acc2 }
     }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -169,10 +169,24 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
                     var end = start
                     var reading: Int? = null
                     var curPr = pr
+                    var lastSnap = s0
 
                     /** Điểm cuối khi kéo: bắt theo thước đo góc, theo tia đối của tia đã có, hoặc như bình thường. */
                     fun endAt(raw: GP): Snapped {
                         val L = GeoMath.d(start, raw)
+                        if (tool == "ray" && L > 0.3) {
+                            // gần ngược hướng một tia chung gốc: bắt đúng thành tia đối
+                            val phi = GeoMath.angleOf(start, raw)
+                            val onPoint = !fromProtractor && snap(raw, st0, cv, inters).let { it.name != null || it.label != null }
+                            if (!onPoint) st0.objects.filter { it.type == "ray" && GeoMath.d(it.p, start) < 0.05 }.forEach { r ->
+                                val opp = GeoMath.angleOf(r.p, r.q) + PI
+                                if (abs(sin((phi - opp) / 2)) < sin(Math.toRadians(4.0) / 2)) {
+                                    reading = null
+                                    val len = max(L, 2.0)
+                                    return Snapped(GP(start.x + len * cos(opp), start.y + len * sin(opp)), null, "tia đối của ${r.name}")
+                                }
+                            }
+                        }
                         if (fromProtractor && L > 0.3) {
                             val phi = GeoMath.angleOf(start, raw)
                             var p = curPr!!
@@ -184,18 +198,7 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
                             return Snapped(GP(start.x + len * cos(dir), start.y + len * sin(dir)), null, "$k°")
                         }
                         reading = null
-                        val sn = snap(raw, st0, cv, inters)
-                        if (tool == "ray" && L > 0.3 && sn.name == null && sn.label == null) {
-                            val phi = GeoMath.angleOf(start, raw)
-                            st0.objects.filter { it.type == "ray" && GeoMath.d(it.p, start) < 0.05 }.forEach { r ->
-                                val opp = GeoMath.angleOf(r.p, r.q) + PI
-                                if (abs(sin((phi - opp) / 2)) < sin(Math.toRadians(4.0) / 2) || abs(cos((phi - opp) / 2)) < 1e-9) {
-                                    val len = max(L, 2.0)
-                                    return Snapped(GP(start.x + len * cos(opp), start.y + len * sin(opp)), null, "tia đối của ${r.name}")
-                                }
-                            }
-                        }
-                        return sn
+                        return snap(raw, st0, cv, inters)
                     }
 
                     when (tool) {
@@ -208,7 +211,7 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
                         if (!ch.pressed) { ch.consume(); break }
                         val raw = rawAt(ch.position)
                         when (tool) {
-                            "point" -> { val s = snap(raw, st0, cv, inters); end = s.p; live = GeoOverlay(snap = s.p, snapLabel = s.label, protractor = pr) }
+                            "point" -> { val s = snap(raw, st0, cv, inters); end = s.p; lastSnap = s; live = GeoOverlay(snap = s.p, snapLabel = s.label, protractor = pr) }
                             "segment", "ray", "line" -> {
                                 val s = endAt(raw); end = s.p
                                 preview = GObj(tool, "", start, end)
@@ -224,7 +227,7 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
                     fun ensurePoint(p: GP): String = ps.entries.firstOrNull { GeoMath.d(it.value, p) < 0.05 }?.key ?: nextPointName(ps).also { ps[it] = p }
                     when (tool) {
                         "point" -> {
-                            val s = snap(GP(end.x, end.y), st0, cv, inters)
+                            val s = lastSnap
                             if (s.name != null) { if (s.name !in given) renaming = s.name to true }
                             else { val n = nextPointName(ps); ps[n] = s.p; commit(GeoState(ps, os)); message = "Đã chấm điểm $n. Chạm vào điểm để đổi tên." }
                         }
@@ -254,7 +257,7 @@ fun GeoBoard(spec: InputSpec, a: JsonObject?, onChange: (JsonObject) -> Unit, ta
                             message = ruler?.let { "Thước đo được ${String.format(java.util.Locale.US, "%.1f", GeoMath.d(start, end)).replace('.', ',')} cm." } }
                         "protractor" -> {
                             val np = st0.points.entries.minByOrNull { GeoMath.d(it.value, tap) }?.takeIf { GeoMath.d(it.value, tap) < 0.5 }
-                            val c0 = np?.value ?: inters.firstOrNull { GeoMath.d(it, tap) < 0.45 }
+                            val c0 = np?.value ?: inters.firstOrNull { GeoMath.d(it.p, tap) < 0.45 }?.p
                             if (c0 == null) { protractor = null; message = "Đã cất thước đo góc." }
                             else {
                                 val bases = baselines(c0, st0)
