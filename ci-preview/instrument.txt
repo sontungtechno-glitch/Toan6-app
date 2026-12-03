@@ -5,7 +5,7 @@ vn.toan6.app.KnowledgeTour:..
 vn.toan6.app.GeoTour:.
 vn.toan6.app.AllExercisesTour:.
 
-Time: 645.741
+Time: 694.525
 
 OK (6 tests)
 
