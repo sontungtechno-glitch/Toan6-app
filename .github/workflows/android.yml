@@ -61,7 +61,8 @@ jobs:
           name: screenshots
           path: screens/
       - name: Phát hành APK (GitHub Release) và lưu ảnh chụp vào nhánh ci-output
-        if: always()
+        # Chỉ phát hành từ main; chạy thử trên nhánh khác thì chỉ giữ APK và ảnh chụp ở mục Artifacts
+        if: always() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -76,3 +77,13 @@ jobs:
           git -c user.name=ci -c user.email=ci@local add -A
           git -c user.name=ci -c user.email=ci@local commit -q -m "CI run ${{ github.run_number }}"
           git push -f -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} ci-output
+      - name: Nhánh thử nghiệm - lưu ảnh chụp vào thư mục ci-preview của chính nhánh đó
+        if: always() && github.ref != 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q origin ${{ github.ref_name }} && git checkout -q -B tmp FETCH_HEAD
+          rm -rf ci-preview && mkdir -p ci-preview && cp screens/*.png ci-preview/ 2>/dev/null || true
+          git -c user.name=ci -c user.email=ci@local add ci-preview
+          git -c user.name=ci -c user.email=ci@local commit -q -m "CI: ảnh chụp màn hình lần chạy ${{ github.run_number }}" || exit 0
+          git push -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}

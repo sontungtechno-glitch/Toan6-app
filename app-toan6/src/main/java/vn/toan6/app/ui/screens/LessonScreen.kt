@@ -31,7 +31,7 @@ fun LessonScreen(app: Toan6App, lessonId: String, onBack: () -> Unit, onExercise
     Scaffold(topBar = {
         TopAppBar(title = { Text(lessonTitle(lesson.id, lesson.title), maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleMedium) },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại") } },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.White))
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Paper))
     }, containerColor = Paper) { pad ->
         LazyColumn(Modifier.padding(pad).fillMaxSize().testTag("lesson"), contentPadding = PaddingValues(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             items(lesson.exercises) { ex ->
