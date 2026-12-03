@@ -247,7 +247,7 @@ object GeoPainter {
             c.drawLine(cx, cy, cx + cos(phi).toFloat() * R, cy + sin(phi).toFloat() * R,
                 Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Palette.CORAL; strokeWidth = u * 1.4f })
             val s = "$reading°"; val big = text(u * 15f, Palette.CORAL, tf)
-            val mid = pr.dirOf(reading / 2.0); val rr = R * 0.42f
+            val mid = pr.dirOf(reading / 2.0); val rr = R * 0.58f
             halo(c, s, cx + cos(mid).toFloat() * rr - big.measureText(s) / 2, cy + sin(mid).toFloat() * rr + u * 5f, big, u)
         }
     }

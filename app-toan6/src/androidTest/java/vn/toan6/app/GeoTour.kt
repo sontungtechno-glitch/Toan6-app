@@ -130,11 +130,13 @@ class GeoTour {
         openExercise("T6.V2.C08.OT8", "8.55")
         val g55 = "geo:T6.V2.C08.OT8.E55"
         tool(g55, "line")
+        // đỉnh dưới (7, 9) nằm đúng mép khung: chạm hơi vào trong (8,8), điểm vẫn bắt về nút lưới
+        fun e(v: Int) = if (v == 9) 8.8 else v.toDouble()
         listOf(listOf(7, 1, 1, 7), listOf(1, 7, 13, 7), listOf(13, 7, 7, 1), listOf(7, 9, 1, 3), listOf(1, 3, 13, 3), listOf(13, 3, 7, 9))
-            .forEach { (a, b, c, d) -> drag(g55, a.toDouble(), b.toDouble(), c.toDouble(), d.toDouble()) }
+            .forEach { (a, b, c, d) -> drag(g55, e(a), e(b), e(c), e(d)) }
         tool(g55, "point")
         listOf(7 to 1, 1 to 7, 13 to 7, 7 to 9, 1 to 3, 13 to 3, 3 to 5, 5 to 3, 5 to 7, 9 to 3, 9 to 7, 11 to 5)
-            .forEach { (x, y) -> tap(g55, x.toDouble(), y.toDouble()) }
+            .forEach { (x, y) -> tap(g55, e(x), e(y)) }
         shot("48_ngoi_sao_8_55")
         submitAndShot("49_ket_qua_8_55")
         home()
