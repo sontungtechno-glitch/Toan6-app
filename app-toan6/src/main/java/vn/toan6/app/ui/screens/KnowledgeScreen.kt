@@ -28,6 +28,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.onGloballyPositioned
@@ -261,10 +263,9 @@ private fun WhiteCard(content: @Composable ColumnScope.() -> Unit) =
 @Composable
 private fun AccentCard(accent: Color, content: @Composable ColumnScope.() -> Unit) =
     Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White), shape = CardShape, elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
-        Row(Modifier.height(IntrinsicSize.Min)) {
-            Box(Modifier.width(6.dp).fillMaxHeight().background(accent))
-            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp), content = content)
-        }
+        // Vạch màu vẽ phía sau (không đo chiều cao nội tại, vì FlowRow của công thức đo sai và làm cụt chữ)
+        Column(Modifier.fillMaxWidth().drawBehind { drawRect(accent, size = Size(6.dp.toPx(), size.height)) }
+            .padding(start = 22.dp, end = 16.dp, top = 16.dp, bottom = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp), content = content)
     }
 
 @Composable
