@@ -12,6 +12,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -20,6 +21,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import vn.toan6.app.R
 import vn.toan6.app.Toan6App
 import vn.toan6.app.data.SubmissionEntity
 import vn.toan6.app.ui.SubmissionResults
@@ -46,40 +48,43 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
     val correct = res.items.count { it.score >= 0.999 }; val wrong = res.items.count { it.score == 0.0 }; val partial = n - correct - wrong
     val check = res.items.count { it.needsParent }
     val answered = res.items.count { it.answerText != "(bỏ trống)" }
-    Scaffold(topBar = {
-        TopAppBar(title = { Text("Kết quả · " + if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium) },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại") } },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = SkyTop))
-    }, containerColor = Paper) { pad ->
-        Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("result"), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            val s10 = sub.score / sub.maxScore * 10
-            val stars = when { s10 >= 9.99 -> 3; s10 >= 7 -> 2; s10 >= 4 -> 1; else -> 0 }
-            SkyCard(rainbowAlpha = 0.35f, rainbowTop = true) {
-                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                    MascotImage(if (stars == 3) Mascot.CaoCam else Mascot.Mam, 60.dp)
-                    Text(when (stars) { 3 -> "Cả vườn nở hoa!"; 2 -> "Cây của em vừa ra hoa!"; 1 -> "Cây đang lớn dần!"; else -> "Mầm cần thêm nước!" },
-                        style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center)
-                    Text("${fmt(s10)}/10", style = MaterialTheme.typography.headlineMedium.copy(fontSize = 46.sp, lineHeight = 52.sp), color = Ink)
-                    Stars(stars)
-                    Spacer(Modifier.height(6.dp))
-                    Text(when {
-                        stars == 3 -> "Cáo Cam ghé thăm vườn để chúc mừng em."
-                        partial > 0 -> "Mầm: xem lại câu đúng một phần để được thêm sao nhé."
-                        else -> "Mầm: đọc lời giải rồi làm lại, cây sẽ lớn nhanh hơn."
-                    }, style = MaterialTheme.typography.bodyMedium, color = InkSoft, textAlign = TextAlign.Center)
-                    Text("Thời gian làm bài: ${duration(sub.durationMillis)}", style = MaterialTheme.typography.bodyMedium, color = InkSoft)
-                    if (stars > 0) { Spacer(Modifier.height(8.dp)); Pill("+$stars giọt nước cho cây", Color.White, Sky) }
+    val s10 = sub.score / sub.maxScore * 10
+    val stars = when { s10 >= 9.99 -> 3; s10 >= 7 -> 2; s10 >= 4 -> 1; else -> 0 }
+    Column(Modifier.fillMaxSize().background(Teal).verticalScroll(rememberScrollState()).testTag("result")) {
+        Box(Modifier.fillMaxWidth().height(320.dp)) {
+            Landscape(Modifier.fillMaxSize())
+            KidImage(190.dp, Modifier.align(Alignment.BottomCenter).padding(bottom = 30.dp))
+            Picture(R.drawable.sao, 26.dp, Modifier.align(Alignment.CenterStart).padding(start = 64.dp))
+            Picture(R.drawable.sao, 20.dp, Modifier.align(Alignment.TopEnd).padding(top = 120.dp, end = 70.dp))
+            Row(Modifier.statusBarsPadding().padding(start = 4.dp, top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại", tint = Ink) }
+                Text("Kết quả · " + if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium)
+            }
+        }
+        Column(Modifier.offset(y = (-28).dp).fillMaxWidth().clip(RoundedCornerShape(topStart = 30.dp, topEnd = 30.dp)).background(Paper)
+            .padding(start = 20.dp, end = 20.dp, top = 22.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Row(verticalAlignment = Alignment.Bottom) {
+                Column(Modifier.weight(1f)) {
+                    Text(when (stars) { 3 -> "Xuất sắc"; 2 -> "Làm tốt lắm"; 1 -> "Cố lên nhé"; else -> "Đừng nản nhé" },
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Light))
+                    Text(when (stars) { 3 -> "Trọn điểm!"; 2 -> "Gần trọn rồi!"; 1 -> "Sắp được rồi!"; else -> "Xem lời giải nào!" }, style = MaterialTheme.typography.headlineSmall)
                 }
+                Text(fmt(s10), style = MaterialTheme.typography.displaySmall.copy(fontSize = 48.sp, lineHeight = 50.sp), color = Coral)
+                Text("/10", style = MaterialTheme.typography.titleMedium, color = InkSoft, modifier = Modifier.padding(bottom = 6.dp))
+            }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Stars(stars); Spacer(Modifier.width(10.dp))
+                Text("Thời gian: ${duration(sub.durationMillis)}", style = MaterialTheme.typography.bodySmall, color = InkSoft)
             }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Stat("Đúng", "$correct", GoodSoft, Good, Modifier.weight(1f)); Stat("Một phần", "$partial", WarnSoft, Warn, Modifier.weight(1f))
-                Stat("Sai", "$wrong", BadSoft, Bad, Modifier.weight(1f)); Stat("Cần PH xem", "$check", BlueSoft, Blue, Modifier.weight(1f))
+                Stat("Sai", "$wrong", BadSoft, Bad, Modifier.weight(1f)); Stat("Cần PH xem", "$check", TealSoft, TealDeep, Modifier.weight(1f))
             }
-            Text("Hoàn thành $answered/$n câu", style = MaterialTheme.typography.bodyMedium)
+            Text("Hoàn thành $answered/$n câu", style = MaterialTheme.typography.bodySmall, color = InkSoft)
             res.items.forEach { r ->
                 val item = ex.items.first { it.id == r.itemId }
                 val (bg, fg) = scoreColors(r.score)
-                Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = CardShape, border = BorderStroke(2.dp, Line)) {
+                Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = CardShape, elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                     Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(item.label?.let { "Câu $it)" } ?: "Câu trả lời", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
@@ -87,12 +92,15 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
                         }
                         Row { Text("Bài làm: ", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold); MathText(slashToLatex(r.answerText), style = MaterialTheme.typography.bodyMedium) }
                         Text(r.feedback + "  (${fmt(r.score)}/1 điểm)", style = MaterialTheme.typography.bodyMedium, color = fg)
-                        if (r.needsParent) Text("Có phần trình bày lời giải để phụ huynh xem.", style = MaterialTheme.typography.bodyMedium, color = Blue)
+                        if (r.needsParent) Text("Có phần trình bày lời giải để phụ huynh xem.", style = MaterialTheme.typography.bodyMedium, color = TealDeep)
                     }
                 }
             }
-            Button(onClick = { onSolution(submissionId) }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("solution"), shape = PillShape) { Text("Xem lời giải chi tiết", style = MaterialTheme.typography.labelLarge) }
-            OutlinedButton(onClick = { onRetry(sub.exerciseId) }, modifier = Modifier.fillMaxWidth().height(50.dp), shape = PillShape, border = BorderStroke(2.dp, Line)) { Text("Làm lại bài này", style = MaterialTheme.typography.labelLarge, color = Ink) }
+            Button(onClick = { onSolution(submissionId) }, modifier = Modifier.fillMaxWidth().height(54.dp).testTag("solution"), shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Coral)) { Text("Xem lời giải chi tiết", style = MaterialTheme.typography.labelLarge) }
+            OutlinedButton(onClick = { onRetry(sub.exerciseId) }, modifier = Modifier.fillMaxWidth().height(52.dp), shape = RoundedCornerShape(16.dp),
+                border = BorderStroke(2.dp, Line)) { Text("Làm lại bài này", style = MaterialTheme.typography.labelLarge, color = Ink) }
+            Spacer(Modifier.navigationBarsPadding())
         }
     }
 }
@@ -100,6 +108,6 @@ fun ResultScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit, onSoluti
 @Composable
 private fun Stat(label: String, v: String, bg: Color, fg: Color, modifier: Modifier) {
     Column(modifier.background(bg, RoundedCornerShape(18.dp)).padding(vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(v, color = fg, style = MaterialTheme.typography.titleLarge.copy(color = fg)); Text(label, color = fg, style = MaterialTheme.typography.bodyMedium)
+        Text(v, color = fg, style = MaterialTheme.typography.titleLarge.copy(color = fg, fontWeight = FontWeight.ExtraBold)); Text(label, color = fg, style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold))
     }
 }

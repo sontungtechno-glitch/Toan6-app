@@ -1,18 +1,27 @@
 package vn.toan6.app.ui.screens
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import vn.toan6.app.Toan6App
 import vn.toan6.app.ui.components.*
@@ -23,67 +32,91 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit) {
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
     val doneIds = subs.map { it.exerciseId }.toSet()
     val chapters = app.content.chapters
-    val total = chapters.sumOf { c -> c.lessons.sumOf { it.exercises.size } }
-    val done = chapters.sumOf { c -> c.lessons.sumOf { l -> l.exercises.count { it.id in doneIds } } }
-    val p = if (total == 0) 0f else done.toFloat() / total
-    LazyColumn(Modifier.fillMaxSize().background(Paper).testTag("home"), contentPadding = PaddingValues(bottom = 24.dp)) {
+    val lessons = chapters.flatMap { it.lessons }
+    val total = lessons.sumOf { it.exercises.size }
+    val done = lessons.sumOf { l -> l.exercises.count { it.id in doneIds } }
+    val next = lessons.firstOrNull { l -> l.exercises.any { it.id !in doneIds } }
+    LazyColumn(Modifier.fillMaxSize().background(Paper).testTag("home"), contentPadding = PaddingValues(bottom = 28.dp)) {
         item {
-            Box(Modifier.fillMaxWidth().background(SkyBrush)) {
-                Cloud(64.dp, Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(top = 6.dp, start = 40.dp))
-                Cloud(40.dp, Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(top = 44.dp, end = 70.dp))
-                Column(Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 20.dp, vertical = 16.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) {
-                            Text("Chào em!", style = MaterialTheme.typography.headlineMedium)
-                            Text("Hôm nay trời nắng đẹp, mình cùng học nhé", style = MaterialTheme.typography.bodyMedium, color = InkSoft)
+            Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 20.dp, end = 20.dp, top = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Avatar(52.dp)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Xin chào", style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.Light))
+                    Text("Bạn học lớp 6", style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold))
+                }
+                Pill("$done/$total bài", Color.White, TealDeep)
+            }
+            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 14.dp)) {
+                Text("Khám phá", style = MaterialTheme.typography.headlineMedium)
+                Text("Mỗi ngày một bài, giỏi Toán lúc nào không hay.", style = MaterialTheme.typography.bodyMedium, color = InkSoft)
+            }
+        }
+        item {
+            LazyRow(contentPadding = PaddingValues(horizontal = 20.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                itemsIndexed(lessons) { i, l ->
+                    val n = l.exercises.size; val d = l.exercises.count { it.id in doneIds }
+                    val (art, bg) = lessonArt(i)
+                    Box(Modifier.size(168.dp, 228.dp).shadow(8.dp, CardShape).clip(CardShape).background(bg).clickable { onLesson(l.id) }) {
+                        if (i == 0) Landscape(Modifier.fillMaxSize())
+                        Image(painterResource(art), contentDescription = null, modifier = Modifier.align(Alignment.TopCenter).padding(top = 30.dp).size(104.dp))
+                        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(0.5f to Color.Transparent, 1f to Color.Black.copy(alpha = 0.5f))))
+                        Column(Modifier.align(Alignment.BottomStart).padding(12.dp)) {
+                            Text(lessonTitle(l.id, l.title), color = Color.White, style = MaterialTheme.typography.labelLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                            Text("$d/$n bài đã làm", color = Color.White.copy(alpha = 0.9f), style = MaterialTheme.typography.bodySmall)
                         }
-                        MascotImage(Mascot.Mam, 68.dp)
-                    }
-                    Spacer(Modifier.height(16.dp))
-                    SkyCard {
-                        Text("Vườn Toán 6 của em", style = MaterialTheme.typography.titleLarge)
-                        Text(chapters.first().book, style = MaterialTheme.typography.bodyMedium, color = InkSoft)
-                        Spacer(Modifier.height(10.dp))
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Pill("Đã làm $done/$total bài", Color.White, LeafDeep)
-                            Spacer(Modifier.width(8.dp))
-                            Text(plantStage(p), style = MaterialTheme.typography.labelMedium, color = Ink)
-                        }
-                        Spacer(Modifier.height(10.dp))
-                        LeafBar(p, Modifier.fillMaxWidth(0.62f))
-                        Spacer(Modifier.height(6.dp))
                     }
                 }
+            }
+        }
+        if (next != null) item {
+            Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 18.dp).shadow(6.dp, CardShape).clip(CardShape).background(Color.White)
+                .clickable { onLesson(next.id) }.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                NumberTile(lessonCode(next.id), Teal)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Học tiếp", style = MaterialTheme.typography.labelLarge)
+                    Text(lessonTitle(next.id, next.title), style = MaterialTheme.typography.bodySmall, color = InkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = Coral)
             }
         }
         chapters.forEach { ch ->
-            item { Text(ch.chapter, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 20.dp, top = 18.dp, bottom = 8.dp)) }
+            item { Text(ch.chapter, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) }
             items(ch.lessons) { l ->
                 val n = l.exercises.size; val d = l.exercises.count { it.id in doneIds }
-                Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 5.dp).clip(CardShape).background(Color.White)
-                    .border(2.dp, Line, CardShape).clickable { onLesson(l.id) }.testTag("lesson:${l.id}").padding(14.dp),
-                    verticalAlignment = Alignment.CenterVertically) {
-                    LessonBadge(l.id.substringAfterLast('.').let { if (it.startsWith("L")) it.drop(1) else "ÔT" }, done = n > 0 && d == n)
+                Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 5.dp).clip(CardShape).background(Color.White)
+                    .clickable { onLesson(l.id) }.testTag("lesson:${l.id}").padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                    NumberTile(lessonCode(l.id), if (n > 0 && d == n) Coral else Teal)
                     Spacer(Modifier.width(14.dp))
                     Column(Modifier.weight(1f)) {
-                        Text(lessonTitle(l.id, l.title), style = MaterialTheme.typography.bodyLarge.copy(fontFamily = Nunito, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold))
-                        Text("$d/$n bài đã làm", style = MaterialTheme.typography.bodyMedium, color = InkSoft)
+                        Text(lessonTitle(l.id, l.title), style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold))
+                        Text("$d/$n bài đã làm", style = MaterialTheme.typography.bodySmall, color = InkSoft)
                     }
                     Spacer(Modifier.width(8.dp))
                     when {
-                        n > 0 && d == n -> Pill("Xong", Leaf, Color.White)
-                        d > 0 -> Pill("${d * 100 / n}%", LeafSoft, LeafDeep)
-                        else -> Pill("Mới", SkySoft, Sky)
+                        n > 0 && d == n -> Pill("Xong", Coral, Color.White)
+                        d > 0 -> Pill("${d * 100 / n}%", TealSoft, TealDeep)
+                        else -> Pill("Mới", Paper, InkSoft)
                     }
                 }
             }
         }
         item {
-            Text("Bản xem thử 0.1 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodyMedium,
+            Text("Bản xem thử 0.1 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
                 color = InkSoft, modifier = Modifier.padding(20.dp))
         }
     }
 }
+
+@Composable
+fun NumberTile(text: String, bg: Color) {
+    Box(Modifier.size(44.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp)).background(bg), contentAlignment = Alignment.Center) {
+        Text(text, color = Color.White, style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold))
+    }
+}
+
+fun lessonCode(id: String): String = id.substringAfterLast('.').let { if (it.startsWith("L")) it.drop(1) else "ÔT" }
 
 fun lessonTitle(id: String, title: String): String {
     val code = id.substringAfterLast('.')

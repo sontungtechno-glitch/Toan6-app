@@ -22,7 +22,7 @@ fun MathKeypad(onKey: (String) -> Unit, modifier: Modifier = Modifier) {
         listOf("1", "2", "3", "neg"),
         listOf("mixed", "0", "comma", "done"),
     )
-    Surface(color = Color(0xFFEAF4FD), tonalElevation = 0.dp, modifier = modifier.testTag("keypad")) {
+    Surface(color = Paper, tonalElevation = 0.dp, modifier = modifier.testTag("keypad")) {
         Column(Modifier.fillMaxWidth().padding(6.dp).navigationBarsPadding(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             rows.forEach { row ->
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -33,18 +33,18 @@ fun MathKeypad(onKey: (String) -> Unit, modifier: Modifier = Modifier) {
                             shape = MaterialTheme.shapes.medium,
                             contentPadding = PaddingValues(0.dp),
                             colors = ButtonDefaults.buttonColors(
-                                containerColor = when (k) { "done" -> Sky; "frac", "mixed" -> Leaf; "back", "neg", "comma" -> SkySoft; else -> Color.White },
-                                contentColor = if (k == "done" || k == "frac" || k == "mixed") Color.White else Ink),
+                                containerColor = when (k) { "done" -> Coral; "frac", "mixed", "back", "neg", "comma" -> TealSoft; else -> Color.White },
+                                contentColor = when (k) { "done" -> Color.White; "frac", "mixed", "back", "neg", "comma" -> TealDeep; else -> Ink }),
                             elevation = ButtonDefaults.buttonElevation(defaultElevation = 1.dp, pressedElevation = 0.dp),
                         ) {
                             when (k) {
                                 "back" -> Icon(Icons.AutoMirrored.Filled.Backspace, contentDescription = "Xóa")
-                                "frac" -> MathInline(MathParser.parse("\\frac{a}{b}"), MaterialTheme.typography.bodyMedium.copy(color = Color.White))
+                                "frac" -> MathInline(MathParser.parse("\\frac{a}{b}"), MaterialTheme.typography.bodyMedium.copy(color = TealDeep))
                                 "neg" -> Text("−", fontSize = 24.sp)
                                 "mixed" -> Text("Hỗn số", fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
                                 "comma" -> Text(",", fontSize = 24.sp)
                                 "done" -> Text("Xong", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                                else -> Text(k, fontSize = 22.sp, fontWeight = FontWeight.Bold, fontFamily = Nunito)
+                                else -> Text(k, fontSize = 22.sp, fontWeight = FontWeight.Bold, fontFamily = BeVietnam)
                             }
                         }
                     }

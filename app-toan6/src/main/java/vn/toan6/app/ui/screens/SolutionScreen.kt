@@ -30,7 +30,7 @@ fun SolutionScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit) {
     Scaffold(topBar = {
         TopAppBar(title = { Text("Lời giải · " + if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium) },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại") } },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = SkyTop))
+            colors = TopAppBarDefaults.topAppBarColors(containerColor = Paper))
     }, containerColor = Paper) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("solutionScreen"), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Section("1. Đề bài") {
