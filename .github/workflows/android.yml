@@ -105,3 +105,13 @@ jobs:
           git -c user.name=ci -c user.email=ci@local add ci-preview
           git -c user.name=ci -c user.email=ci@local commit -q -m "CI: ảnh chụp màn hình lần chạy ${{ github.run_number }}" || exit 0
           git push -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}
+      - name: Nhánh thử nghiệm - ảnh thu nhỏ của mọi bài vào nhánh riêng ci-all (ghi đè mỗi lần)
+        if: always() && github.ref != 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -d screens/all ] || exit 0
+          cd screens/all && git init -q -b ci-all
+          git -c user.name=ci -c user.email=ci@local add -A
+          git -c user.name=ci -c user.email=ci@local commit -q -m "Ảnh mọi bài, lần chạy ${{ github.run_number }}"
+          git push -f -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} ci-all

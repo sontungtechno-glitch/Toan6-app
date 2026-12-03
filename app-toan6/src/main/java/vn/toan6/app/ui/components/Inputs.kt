@@ -9,7 +9,13 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import kotlinx.coroutines.delay
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -23,11 +29,16 @@ import vn.toan6.core.content.InputSpec
 import vn.toan6.core.content.Item
 
 /** Ô nhập đáp án: hiển thị phân số/hỗn số dạng xếp chồng ngay khi gõ. */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun AnswerSlot(raw: String, focused: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier, tag: String = "") {
     val shape = RoundedCornerShape(10.dp)
+    // Khi ô được chọn, bàn phím toán hiện ở đáy màn hình: cuộn để ô đang nhập không bị bàn phím che.
+    val bring = remember { BringIntoViewRequester() }
+    LaunchedEffect(focused) { if (focused) { delay(250); bring.bringIntoView() } }
     Box(
         modifier
+            .bringIntoViewRequester(bring)
             .defaultMinSize(minWidth = 72.dp, minHeight = 52.dp)
             .background(if (focused) BlueSoft.copy(alpha = 0.45f) else Color.White, shape)
             .border(BorderStroke(if (focused) 2.dp else 1.2.dp, if (focused) Blue else MaterialTheme.colorScheme.outline), shape)
