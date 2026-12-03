@@ -134,7 +134,7 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit, 
             }
         }
         item {
-            Text("Bản xem thử 0.5 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
+            Text("Bản xem thử ${app.versionName.substringBefore("-")} · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
                 color = InkSoft, modifier = Modifier.padding(20.dp).navigationBarsPadding())
         }
     }
