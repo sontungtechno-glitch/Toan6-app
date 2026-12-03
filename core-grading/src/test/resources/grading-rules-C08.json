@@ -1,0 +1,4253 @@
+{
+ "packageId": "T6.V2.C08",
+ "schemaVersion": 1,
+ "generated": "2026-12-03",
+ "mathMarkup": "Văn bản dùng $...$ cho công thức (LaTeX rút gọn: \\frac, \\cdot, \\left/\\right, ^). Số thập phân viết dấu phẩy.",
+ "scoring": {
+  "maxPerItem": 1,
+  "notSimplified": 0.5,
+  "missingUnit": "x0.75",
+  "notLCD": 0.75,
+  "notCommonDen": 0.25,
+  "cells": "tỉ lệ ô đúng",
+  "choiceSet": "(đúng − sai)/số đáp án đúng, không âm",
+  "steps": "parent_review: lời giải từng bước lưu lại để phụ huynh xem, điểm tự động chỉ chấm đáp số"
+ },
+ "rules": {
+  "T6.V2.C08.L32.E01": {
+   "kind": "choice_set",
+   "values": [
+    "d",
+    "d₁"
+   ],
+   "options": [
+    "d",
+    "d₁",
+    "d₂"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E02": {
+   "kind": "choice",
+   "values": [
+    "d"
+   ],
+   "options": [
+    "d",
+    "d₁",
+    "d₂"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E03": {
+   "kind": "multi_part",
+   "parts": {
+    "catDuong": {
+     "kind": "choice",
+     "values": [
+      "d₁",
+      "d₂"
+     ],
+     "options": [
+      "d₁",
+      "d₂"
+     ],
+     "multi": true,
+     "title": "Đường thẳng d cắt những đường thẳng nào?"
+    },
+    "giaoD1": {
+     "kind": "choice",
+     "values": [
+      "A"
+     ],
+     "options": [
+      "A",
+      "B"
+     ],
+     "title": "Giao điểm của d và d₁:"
+    },
+    "giaoD2": {
+     "kind": "choice",
+     "values": [
+      "B"
+     ],
+     "options": [
+      "A",
+      "B"
+     ],
+     "title": "Giao điểm của d và d₂:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E04": {
+   "kind": "choice",
+   "values": [
+    "Không"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E05": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "line",
+    "label"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "on",
+     "say": "A phải nằm trên d",
+     "point": "A",
+     "line": "d"
+    },
+    {
+     "type": "not_on",
+     "say": "B không được nằm trên d",
+     "point": "B",
+     "line": "d"
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E06": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "line",
+    "label"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "distinct_lines",
+     "say": "a và b là hai đường thẳng khác nhau",
+     "lines": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "type": "on",
+     "say": "M thuộc a",
+     "point": "M",
+     "line": "a"
+    },
+    {
+     "type": "on",
+     "say": "M thuộc b",
+     "point": "M",
+     "line": "b"
+    },
+    {
+     "type": "on",
+     "say": "N thuộc b",
+     "point": "N",
+     "line": "b"
+    },
+    {
+     "type": "not_on",
+     "say": "N không thuộc a",
+     "point": "N",
+     "line": "a"
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E07": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "line",
+    "label"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "distinct_lines",
+     "say": "a, b, c là ba đường thẳng khác nhau",
+     "lines": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "type": "on",
+     "say": "S nằm trên a",
+     "point": "S",
+     "line": "a"
+    },
+    {
+     "type": "on",
+     "say": "S nằm trên b",
+     "point": "S",
+     "line": "b"
+    },
+    {
+     "type": "on",
+     "say": "S nằm trên c",
+     "point": "S",
+     "line": "c"
+    },
+    {
+     "type": "on",
+     "say": "A nằm trên a",
+     "point": "A",
+     "line": "a"
+    },
+    {
+     "type": "on",
+     "say": "B nằm trên b",
+     "point": "B",
+     "line": "b"
+    },
+    {
+     "type": "on",
+     "say": "C nằm trên c",
+     "point": "C",
+     "line": "c"
+    },
+    {
+     "type": "collinear",
+     "say": "A, B, C thẳng hàng",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E08": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "line"
+   ],
+   "given": {
+    "points": {
+     "A": [
+      3.455,
+      1.83
+     ],
+     "B": [
+      6.905,
+      1.53
+     ],
+     "C": [
+      9.55,
+      1.3
+     ],
+     "D": [
+      2.65,
+      4.1375
+     ],
+     "E": [
+      6.33,
+      4.5775
+     ],
+     "F": [
+      10.24,
+      5.045
+     ]
+    },
+    "objects": [],
+    "locked": true
+   },
+   "checks": [
+    {
+     "type": "line_through",
+     "say": "Đường thẳng AE",
+     "points": [
+      "A",
+      "E"
+     ]
+    },
+    {
+     "type": "line_through",
+     "say": "Đường thẳng BD",
+     "points": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "line_through",
+     "say": "Đường thẳng BF",
+     "points": [
+      "B",
+      "F"
+     ]
+    },
+    {
+     "type": "line_through",
+     "say": "Đường thẳng EC",
+     "points": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "type": "line_through",
+     "say": "Đường thẳng AF",
+     "points": [
+      "A",
+      "F"
+     ]
+    },
+    {
+     "type": "line_through",
+     "say": "Đường thẳng DC",
+     "points": [
+      "D",
+      "C"
+     ]
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E09": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "label"
+   ],
+   "given": {
+    "points": {
+     "A": [
+      3.455,
+      1.83
+     ],
+     "B": [
+      6.905,
+      1.53
+     ],
+     "C": [
+      9.55,
+      1.3
+     ],
+     "D": [
+      2.65,
+      4.1375
+     ],
+     "E": [
+      6.33,
+      4.5775
+     ],
+     "F": [
+      10.24,
+      5.045
+     ]
+    },
+    "objects": [
+     {
+      "type": "line",
+      "name": "AE",
+      "p": [
+       3.455,
+       1.83
+      ],
+      "q": [
+       6.33,
+       4.5775
+      ]
+     },
+     {
+      "type": "line",
+      "name": "BD",
+      "p": [
+       6.905,
+       1.53
+      ],
+      "q": [
+       2.65,
+       4.1375
+      ]
+     },
+     {
+      "type": "line",
+      "name": "BF",
+      "p": [
+       6.905,
+       1.53
+      ],
+      "q": [
+       10.24,
+       5.045
+      ]
+     },
+     {
+      "type": "line",
+      "name": "EC",
+      "p": [
+       6.33,
+       4.5775
+      ],
+      "q": [
+       9.55,
+       1.3
+      ]
+     },
+     {
+      "type": "line",
+      "name": "AF",
+      "p": [
+       3.455,
+       1.83
+      ],
+      "q": [
+       10.24,
+       5.045
+      ]
+     },
+     {
+      "type": "line",
+      "name": "DC",
+      "p": [
+       2.65,
+       4.1375
+      ],
+      "q": [
+       9.55,
+       1.3
+      ]
+     }
+    ],
+    "locked": true
+   },
+   "checks": [
+    {
+     "type": "intersection",
+     "say": "I là giao điểm của AE và BD",
+     "point": "I",
+     "of": [
+      [
+       "A",
+       "E"
+      ],
+      [
+       "B",
+       "D"
+      ]
+     ]
+    },
+    {
+     "type": "intersection",
+     "say": "J là giao điểm của BF và EC",
+     "point": "J",
+     "of": [
+      [
+       "B",
+       "F"
+      ],
+      [
+       "E",
+       "C"
+      ]
+     ]
+    },
+    {
+     "type": "intersection",
+     "say": "K là giao điểm của AF và DC",
+     "point": "K",
+     "of": [
+      [
+       "A",
+       "F"
+      ],
+      [
+       "D",
+       "C"
+      ]
+     ]
+    }
+   ],
+   "hint": "Chạm vào chỗ hai đường thẳng cắt nhau rồi đặt tên điểm.",
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E10": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E11.a": {
+   "kind": "multi_part",
+   "parts": {
+    "ABvaCD": {
+     "kind": "choice",
+     "values": [
+      "Có"
+     ],
+     "options": [
+      "Có",
+      "Không"
+     ],
+     "title": "AB và CD có song song không?"
+    },
+    "ADvaBC": {
+     "kind": "choice",
+     "values": [
+      "Có"
+     ],
+     "options": [
+      "Có",
+      "Không"
+     ],
+     "title": "AD và BC có song song không?"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E11.b": {
+   "kind": "choice",
+   "values": [
+    "AC và BD"
+   ],
+   "options": [
+    "AC và BD",
+    "AB và CD",
+    "AD và BC"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E12": {
+   "kind": "number",
+   "value": "3",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E13": {
+   "kind": "number",
+   "value": "6",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E14": {
+   "kind": "number",
+   "value": "10",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L32.E15": {
+   "kind": "choice",
+   "values": [
+    "Khi đường thẳng AB song song với m hoặc với n"
+   ],
+   "options": [
+    "Khi đường thẳng AB song song với m hoặc với n",
+    "Khi A và B nằm khác phía đối với m",
+    "Khi m và n cắt nhau"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E16": {
+   "kind": "choice_set",
+   "values": [
+    "AB",
+    "Ax",
+    "Ay",
+    "BA",
+    "Bx",
+    "By"
+   ],
+   "options": [
+    "AB",
+    "Ax",
+    "Ay",
+    "BA",
+    "Bx",
+    "By",
+    "xA",
+    "yB"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E17": {
+   "kind": "choice_set",
+   "values": [
+    "Ax và Ay",
+    "Bx và By"
+   ],
+   "options": [
+    "Ax và Ay",
+    "Bx và By",
+    "Ax và By",
+    "AB và BA",
+    "Ay và Bx"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E18": {
+   "kind": "choice",
+   "values": [
+    "By"
+   ],
+   "options": [
+    "Bx",
+    "By",
+    "Ax",
+    "Ay"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E19": {
+   "kind": "number",
+   "value": "6",
+   "note": "Chấm số tia; danh sách tia xem lời giải.",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E20": {
+   "kind": "choice",
+   "values": [
+    "A"
+   ],
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E21": {
+   "kind": "choice_set",
+   "values": [
+    "AB",
+    "AC"
+   ],
+   "options": [
+    "AB",
+    "AC",
+    "BA",
+    "BC",
+    "CA"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E22": {
+   "kind": "choice",
+   "values": [
+    "O"
+   ],
+   "options": [
+    "M",
+    "N",
+    "O"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E23": {
+   "kind": "choice_set",
+   "values": [
+    "b"
+   ],
+   "partial": "per_option",
+   "options": [
+    "a",
+    "b"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E24": {
+   "kind": "choice",
+   "values": [
+    "Tia PQ"
+   ],
+   "options": [
+    "Tia PQ",
+    "Tia đối của tia PQ",
+    "Đoạn thẳng PQ",
+    "Đường thẳng PQ"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L33.E25": {
+   "kind": "choice",
+   "values": [
+    "Tia đối của tia PQ"
+   ],
+   "options": [
+    "Tia PQ",
+    "Tia đối của tia PQ",
+    "Đoạn thẳng PQ",
+    "Đường thẳng PQ"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E26": {
+   "kind": "multi_part",
+   "parts": {
+    "ABvaCD": {
+     "kind": "choice",
+     "values": [
+      "Bằng nhau"
+     ],
+     "options": [
+      "Bằng nhau",
+      "Không bằng nhau"
+     ],
+     "title": "AB và CD:"
+    },
+    "ADvaBC": {
+     "kind": "choice",
+     "values": [
+      "Bằng nhau"
+     ],
+     "options": [
+      "Bằng nhau",
+      "Không bằng nhau"
+     ],
+     "title": "AD và BC:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E27": {
+   "kind": "choice",
+   "values": [
+    "IA = IC và IB = ID"
+   ],
+   "options": [
+    "IA = IC và IB = ID",
+    "IA = IB = IC = ID",
+    "IA = IB và IC = ID"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E28": {
+   "kind": "number",
+   "value": "4",
+   "unit": "đơn vị",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E29.a": {
+   "kind": "number",
+   "value": "4",
+   "unit": "cm",
+   "note": "Bài vẽ hình; app chấm độ dài OB suy ra từ hình mẫu (Hình 8.49a).",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E29.b": {
+   "kind": "number",
+   "value": "10",
+   "unit": "cm",
+   "note": "Bài vẽ hình; app chấm độ dài OB suy ra từ hình mẫu (Hình 8.49b).",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E30": {
+   "kind": "number",
+   "value": "8",
+   "unit": "cm",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E31": {
+   "kind": "compare",
+   "value": "=",
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E32": {
+   "kind": "number",
+   "value": "3",
+   "unit": "cm",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E33": {
+   "kind": "number",
+   "value": "8.5",
+   "unit": "m",
+   "acceptUnits": {
+    "cm": "0.01"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E34": {
+   "kind": "choice",
+   "values": [
+    "A"
+   ],
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L34.E35": {
+   "kind": "choice",
+   "values": [
+    "A"
+   ],
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E36": {
+   "kind": "number",
+   "value": "16",
+   "unit": "cm",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E37": {
+   "kind": "number",
+   "value": "19",
+   "unit": "cm",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E38": {
+   "kind": "number",
+   "value": "600",
+   "unit": "m",
+   "acceptUnits": {
+    "km": "1000"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E39.a": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "segment",
+    "ray",
+    "line",
+    "ruler",
+    "label"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "length",
+     "say": "BC dài 4 cm",
+     "points": [
+      "B",
+      "C"
+     ],
+     "value": 4
+    },
+    {
+     "type": "not_collinear",
+     "say": "A không nằm trên đường thẳng BC",
+     "points": [
+      "B",
+      "C",
+      "A"
+     ]
+    },
+    {
+     "type": "on_ray_beyond",
+     "say": "D nằm trên tia AB, khác A và B",
+     "point": "D",
+     "ray": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "midpoint",
+     "say": "I là trung điểm của BC",
+     "point": "I",
+     "of": [
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E39.b": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L35.E40": {
+   "kind": "choice",
+   "values": [
+    "Không đúng"
+   ],
+   "options": [
+    "Đúng",
+    "Không đúng"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E41": {
+   "kind": "multi_part",
+   "parts": {
+    "cacGoc": {
+     "kind": "choice",
+     "values": [
+      "aOx",
+      "aOy",
+      "xOy"
+     ],
+     "options": [
+      "aOx",
+      "aOy",
+      "xOy",
+      "xaO",
+      "Oay"
+     ],
+     "multi": true,
+     "title": "Các góc trên hình:"
+    },
+    "gocBet": {
+     "kind": "choice",
+     "values": [
+      "xOy"
+     ],
+     "options": [
+      "aOx",
+      "aOy",
+      "xOy"
+     ],
+     "title": "Góc bẹt là:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E42": {
+   "kind": "choice",
+   "values": [
+    "Chung cạnh Oa, còn hai cạnh Ox và Oy là hai tia đối nhau"
+   ],
+   "options": [
+    "Chung cạnh Oa, còn hai cạnh Ox và Oy là hai tia đối nhau",
+    "Không có cạnh chung",
+    "Chung cạnh Ox, còn hai cạnh Oa và Oy trùng nhau"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E43": {
+   "kind": "choice",
+   "values": [
+    "Không"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E44.a": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E44.b": {
+   "kind": "multi_part",
+   "parts": {
+    "cho1": {
+     "kind": "choice",
+     "values": [
+      "điểm trong"
+     ],
+     "options": [
+      "điểm trong",
+      "cạnh",
+      "đỉnh"
+     ],
+     "title": "Chỗ chấm thứ nhất:"
+    },
+    "cho2": {
+     "kind": "choice",
+     "values": [
+      "điểm trong"
+     ],
+     "options": [
+      "điểm trong",
+      "cạnh",
+      "đỉnh"
+     ],
+     "title": "Chỗ chấm thứ hai:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E45": {
+   "kind": "choice",
+   "values": [
+    "M"
+   ],
+   "options": [
+    "A",
+    "B",
+    "M"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E46": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L36.E47": {
+   "kind": "choice",
+   "values": [
+    "Hai khái niệm liên quan: M là điểm trong của góc xOy thì M nằm giữa A và B (A ∈ Ox, B ∈ Oy, A, M, B thẳng hàng); ngược lại, M nằm giữa A và B thì M là điểm trong của góc"
+   ],
+   "options": [
+    "Hai khái niệm liên quan: M là điểm trong của góc xOy thì M nằm giữa A và B (A ∈ Ox, B ∈ Oy, A, M, B thẳng hàng); ngược lại, M nằm giữa A và B thì M là điểm trong của góc",
+    "Mọi điểm nằm giữa hai điểm bất kì đều là điểm trong của góc xOy",
+    "Điểm trong của góc không liên quan đến điểm nằm giữa hai điểm"
+   ],
+   "note": "Câu trả lời bằng lời: app cho chọn phát biểu đúng; lời giải đầy đủ để phụ huynh xem.",
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E48": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "ray",
+    "protractor",
+    "label"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "angle",
+     "say": "Góc xMy bằng 45°",
+     "rays": [
+      "Mx",
+      "My"
+     ],
+     "deg": 45,
+     "tol": 2
+    },
+    {
+     "type": "opposite_ray",
+     "say": "Mx' là tia đối của Mx",
+     "ray": "Mx'",
+     "of": "Mx"
+    },
+    {
+     "type": "opposite_ray",
+     "say": "My' là tia đối của My",
+     "ray": "My'",
+     "of": "My"
+    }
+   ],
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E49": {
+   "kind": "choice_set",
+   "values": [
+    "xMy",
+    "xMy'",
+    "x'My",
+    "x'My'"
+   ],
+   "options": [
+    "xMy",
+    "xMy'",
+    "x'My",
+    "x'My'",
+    "xMx'",
+    "yMy'"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E50": {
+   "kind": "multi_part",
+   "parts": {
+    "nhon": {
+     "kind": "choice",
+     "values": [
+      "xMy",
+      "x'My'"
+     ],
+     "options": [
+      "xMy",
+      "xMy'",
+      "x'My",
+      "x'My'"
+     ],
+     "multi": true,
+     "title": "Các góc nhọn:"
+    },
+    "tu": {
+     "kind": "choice",
+     "values": [
+      "xMy'",
+      "x'My"
+     ],
+     "options": [
+      "xMy",
+      "xMy'",
+      "x'My",
+      "x'My'"
+     ],
+     "multi": true,
+     "title": "Các góc tù:"
+    },
+    "soDo": {
+     "kind": "named_numbers",
+     "values": {
+      "nhon": "45",
+      "tu": "135"
+     },
+     "unit": "°",
+     "unitOptional": true,
+     "labels": {
+      "nhon": "Số đo mỗi góc nhọn",
+      "tu": "Số đo mỗi góc tù"
+     },
+     "title": "Số đo:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E51": {
+   "kind": "multi_part",
+   "parts": {
+    "soDo": {
+     "kind": "named_numbers",
+     "values": {
+      "BAC": "75",
+      "ACB": "60",
+      "ABC": "45"
+     },
+     "unit": "°",
+     "unitOptional": true,
+     "labels": {
+      "BAC": "Góc BAC",
+      "ACB": "Góc ACB",
+      "ABC": "Góc ABC"
+     },
+     "title": "Số đo các góc:"
+    },
+    "thuTu": {
+     "kind": "choice",
+     "values": [
+      "BAC > ACB > ABC"
+     ],
+     "options": [
+      "BAC > ACB > ABC",
+      "ABC > ACB > BAC",
+      "ACB > BAC > ABC",
+      "BAC > ABC > ACB"
+     ],
+     "title": "Thứ tự từ lớn đến bé:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E52": {
+   "kind": "number",
+   "value": "180",
+   "unit": "°",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.L37.E53": {
+   "kind": "number",
+   "value": "70",
+   "unit": "°",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN1": {
+   "kind": "choice_set",
+   "values": [
+    "D"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN2": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN3": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN4": {
+   "kind": "choice_set",
+   "values": [
+    "D"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN5": {
+   "kind": "choice_set",
+   "values": [
+    "C"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.TN6": {
+   "kind": "choice_set",
+   "values": [
+    "C"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E54": {
+   "kind": "multi_part",
+   "parts": {
+    "duongNgang": {
+     "kind": "choice",
+     "values": [
+      "a"
+     ],
+     "options": [
+      "a",
+      "c"
+     ],
+     "title": "Tên đường thẳng nằm ngang:"
+    },
+    "duongXien": {
+     "kind": "choice",
+     "values": [
+      "c"
+     ],
+     "options": [
+      "a",
+      "c"
+     ],
+     "title": "Tên đường thẳng đi qua A, xuống bên phải:"
+    },
+    "diemTrai": {
+     "kind": "choice",
+     "values": [
+      "C"
+     ],
+     "options": [
+      "B",
+      "C"
+     ],
+     "title": "Tên giao điểm bên trái (của b và đường ngang):"
+    },
+    "diemPhai": {
+     "kind": "choice",
+     "values": [
+      "B"
+     ],
+     "options": [
+      "B",
+      "C"
+     ],
+     "title": "Tên giao điểm bên phải:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E55": {
+   "kind": "geo_construct",
+   "mode": "in_app",
+   "canvas": {
+    "cols": 14,
+    "rows": 9,
+    "unit": "cm",
+    "snapToGrid": true,
+    "snapToIntersections": true
+   },
+   "tools": [
+    "point",
+    "line"
+   ],
+   "given": {
+    "points": {},
+    "objects": []
+   },
+   "checks": [
+    {
+     "type": "point_count",
+     "say": "Đủ 12 cây",
+     "value": 12
+    },
+    {
+     "type": "rows_of_k",
+     "say": "Có 6 hàng, mỗi hàng 4 cây thẳng hàng",
+     "rows": 6,
+     "k": 4
+    }
+   ],
+   "hint": "Gợi ý: thử vẽ hai tam giác đều lồng vào nhau (ngôi sao 6 cánh).",
+   "method": "geometry_checks",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E56": {
+   "kind": "number",
+   "value": "2.5",
+   "unit": "đơn vị",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E57.a": {
+   "kind": "number",
+   "value": "11",
+   "unit": "cm",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E57.b": {
+   "kind": "number_set",
+   "values": [
+    2,
+    8
+   ],
+   "unit": "cm",
+   "note": "Hai trường hợp; nhập cả hai giá trị (cm).",
+   "method": "set_match",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E58": {
+   "kind": "number",
+   "value": "2",
+   "unit": "tia",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E59.a": {
+   "kind": "choice_set",
+   "values": [
+    "xMy",
+    "x'My",
+    "xMy'",
+    "x'My'",
+    "aNy",
+    "a'Ny",
+    "aNy'",
+    "a'Ny'"
+   ],
+   "options": [
+    "xMy",
+    "x'My",
+    "xMy'",
+    "x'My'",
+    "aNy",
+    "a'Ny",
+    "aNy'",
+    "a'Ny'",
+    "xMx'",
+    "aNa'"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C08.OT8.E59.b": {
+   "kind": "multi_part",
+   "parts": {
+    "nhom60": {
+     "kind": "choice",
+     "values": [
+      "xMy",
+      "aNy",
+      "x'My'",
+      "a'Ny'"
+     ],
+     "options": [
+      "xMy",
+      "x'My",
+      "xMy'",
+      "x'My'",
+      "aNy",
+      "a'Ny",
+      "aNy'",
+      "a'Ny'"
+     ],
+     "multi": true,
+     "title": "Nhóm các góc 60°:"
+    },
+    "nhom120": {
+     "kind": "choice",
+     "values": [
+      "x'My",
+      "xMy'",
+      "a'Ny",
+      "aNy'"
+     ],
+     "options": [
+      "xMy",
+      "x'My",
+      "xMy'",
+      "x'My'",
+      "aNy",
+      "a'Ny",
+      "aNy'",
+      "a'Ny'"
+     ],
+     "multi": true,
+     "title": "Nhóm các góc 120°:"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  }
+ },
+ "testCases": {
+  "T6.V2.C08.L32.E01": [
+   {
+    "answer": {
+     "values": [
+      "d",
+      "d₁"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "d₂"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "d"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.L32.E02": [
+   {
+    "answer": {
+     "value": "d"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "d₁"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L32.E03": [
+   {
+    "answer": {
+     "parts": {
+      "catDuong": {
+       "values": [
+        "d₁",
+        "d₂"
+       ]
+      },
+      "giaoD1": {
+       "values": [
+        "A"
+       ]
+      },
+      "giaoD2": {
+       "values": [
+        "B"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "giaoD1": {
+       "values": [
+        "A"
+       ]
+      },
+      "giaoD2": {
+       "values": [
+        "B"
+       ]
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L32.E04": [
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L32.E05": [
+   {
+    "answer": {
+     "points": {
+      "A": [
+       4,
+       3
+      ],
+      "B": [
+       6,
+       1
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "d",
+       "p": [
+        1,
+        3
+       ],
+       "q": [
+        10,
+        3
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   },
+   {
+    "answer": {
+     "points": {
+      "A": [
+       4,
+       3
+      ],
+      "B": [
+       6,
+       3
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "d",
+       "p": [
+        1,
+        3
+       ],
+       "q": [
+        10,
+        3
+       ]
+      }
+     ]
+    },
+    "expect": 0.5,
+    "why": "B nằm trên d"
+   }
+  ],
+  "T6.V2.C08.L32.E06": [
+   {
+    "answer": {
+     "points": {
+      "M": [
+       5,
+       4
+      ],
+      "N": [
+       8,
+       7
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "a",
+       "p": [
+        1,
+        4
+       ],
+       "q": [
+        11,
+        4
+       ]
+      },
+      {
+       "type": "line",
+       "name": "b",
+       "p": [
+        2,
+        1
+       ],
+       "q": [
+        8,
+        7
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   }
+  ],
+  "T6.V2.C08.L32.E07": [
+   {
+    "answer": {
+     "points": {
+      "S": [
+       4.25,
+       4.25
+      ],
+      "A": [
+       7.2459,
+       5.9797
+      ],
+      "B": [
+       6.9,
+       4.25
+      ],
+      "C": [
+       6.3112,
+       1.3062
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "a",
+       "p": [
+        4.25,
+        4.25
+       ],
+       "q": [
+        7.2459,
+        5.9797
+       ]
+      },
+      {
+       "type": "line",
+       "name": "b",
+       "p": [
+        4.25,
+        4.25
+       ],
+       "q": [
+        6.9,
+        4.25
+       ]
+      },
+      {
+       "type": "line",
+       "name": "c",
+       "p": [
+        4.25,
+        4.25
+       ],
+       "q": [
+        6.3112,
+        1.3062
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   }
+  ],
+  "T6.V2.C08.L32.E08": [
+   {
+    "answer": {
+     "points": {
+      "A": [
+       3.455,
+       1.83
+      ],
+      "B": [
+       6.905,
+       1.53
+      ],
+      "C": [
+       9.55,
+       1.3
+      ],
+      "D": [
+       2.65,
+       4.1375
+      ],
+      "E": [
+       6.33,
+       4.5775
+      ],
+      "F": [
+       10.24,
+       5.045
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "AE",
+       "p": [
+        3.455,
+        1.83
+       ],
+       "q": [
+        6.33,
+        4.5775
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BD",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        2.65,
+        4.1375
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BF",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        10.24,
+        5.045
+       ]
+      },
+      {
+       "type": "line",
+       "name": "EC",
+       "p": [
+        6.33,
+        4.5775
+       ],
+       "q": [
+        9.55,
+        1.3
+       ]
+      },
+      {
+       "type": "line",
+       "name": "AF",
+       "p": [
+        3.455,
+        1.83
+       ],
+       "q": [
+        10.24,
+        5.045
+       ]
+      },
+      {
+       "type": "line",
+       "name": "DC",
+       "p": [
+        2.65,
+        4.1375
+       ],
+       "q": [
+        9.55,
+        1.3
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   },
+   {
+    "answer": {
+     "points": {
+      "A": [
+       3.455,
+       1.83
+      ],
+      "B": [
+       6.905,
+       1.53
+      ],
+      "C": [
+       9.55,
+       1.3
+      ],
+      "D": [
+       2.65,
+       4.1375
+      ],
+      "E": [
+       6.33,
+       4.5775
+      ],
+      "F": [
+       10.24,
+       5.045
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "AE",
+       "p": [
+        3.455,
+        1.83
+       ],
+       "q": [
+        6.33,
+        4.5775
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BD",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        2.65,
+        4.1375
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BF",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        10.24,
+        5.045
+       ]
+      }
+     ]
+    },
+    "expect": 0.5,
+    "why": "mới vẽ 3/6 đường"
+   }
+  ],
+  "T6.V2.C08.L32.E09": [
+   {
+    "answer": {
+     "points": {
+      "A": [
+       3.455,
+       1.83
+      ],
+      "B": [
+       6.905,
+       1.53
+      ],
+      "C": [
+       9.55,
+       1.3
+      ],
+      "D": [
+       2.65,
+       4.1375
+      ],
+      "E": [
+       6.33,
+       4.5775
+      ],
+      "F": [
+       10.24,
+       5.045
+      ],
+      "I": [
+       4.6117,
+       2.9354
+      ],
+      "J": [
+       8.0934,
+       2.7826
+      ],
+      "K": [
+       5.6881,
+       2.8881
+      ]
+     },
+     "objects": [
+      {
+       "type": "line",
+       "name": "AE",
+       "p": [
+        3.455,
+        1.83
+       ],
+       "q": [
+        6.33,
+        4.5775
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BD",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        2.65,
+        4.1375
+       ]
+      },
+      {
+       "type": "line",
+       "name": "BF",
+       "p": [
+        6.905,
+        1.53
+       ],
+       "q": [
+        10.24,
+        5.045
+       ]
+      },
+      {
+       "type": "line",
+       "name": "EC",
+       "p": [
+        6.33,
+        4.5775
+       ],
+       "q": [
+        9.55,
+        1.3
+       ]
+      },
+      {
+       "type": "line",
+       "name": "AF",
+       "p": [
+        3.455,
+        1.83
+       ],
+       "q": [
+        10.24,
+        5.045
+       ]
+      },
+      {
+       "type": "line",
+       "name": "DC",
+       "p": [
+        2.65,
+        4.1375
+       ],
+       "q": [
+        9.55,
+        1.3
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   }
+  ],
+  "T6.V2.C08.L32.E10": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L32.E11.a": [
+   {
+    "answer": {
+     "parts": {
+      "ABvaCD": {
+       "values": [
+        "Có"
+       ]
+      },
+      "ADvaBC": {
+       "values": [
+        "Có"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "ADvaBC": {
+       "values": [
+        "Có"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L32.E11.b": [
+   {
+    "answer": {
+     "value": "AC và BD"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "AB và CD"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L32.E12": [
+   {
+    "answer": {
+     "value": "3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L32.E13": [
+   {
+    "answer": {
+     "value": "6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L32.E14": [
+   {
+    "answer": {
+     "value": "10",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-10",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "11",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L32.E15": [
+   {
+    "answer": {
+     "value": "Khi đường thẳng AB song song với m hoặc với n"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Khi A và B nằm khác phía đối với m"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L33.E16": [
+   {
+    "answer": {
+     "values": [
+      "AB",
+      "Ax",
+      "Ay",
+      "BA",
+      "Bx",
+      "By"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "xA"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "AB",
+      "Ax",
+      "Ay",
+      "BA",
+      "Bx"
+     ]
+    },
+    "expect": 0.8333333333333334,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.L33.E17": [
+   {
+    "answer": {
+     "values": [
+      "Ax và Ay",
+      "Bx và By"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Ax và By"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Ax và Ay"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.L33.E18": [
+   {
+    "answer": {
+     "value": "By"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Bx"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L33.E19": [
+   {
+    "answer": {
+     "value": "6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L33.E20": [
+   {
+    "answer": {
+     "value": "A"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "B"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L33.E21": [
+   {
+    "answer": {
+     "values": [
+      "AB",
+      "AC"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "BA"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "AB"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.L33.E22": [
+   {
+    "answer": {
+     "value": "O"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "M"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L33.E23": [
+   {
+    "answer": {
+     "values": [
+      "b"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "a"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.L33.E24": [
+   {
+    "answer": {
+     "value": "Tia PQ"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Tia đối của tia PQ"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L33.E25": [
+   {
+    "answer": {
+     "value": "Tia đối của tia PQ"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Tia PQ"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L34.E26": [
+   {
+    "answer": {
+     "parts": {
+      "ABvaCD": {
+       "values": [
+        "Bằng nhau"
+       ]
+      },
+      "ADvaBC": {
+       "values": [
+        "Bằng nhau"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "ADvaBC": {
+       "values": [
+        "Bằng nhau"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L34.E27": [
+   {
+    "answer": {
+     "value": "IA = IC và IB = ID"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "IA = IB = IC = ID"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L34.E28": [
+   {
+    "answer": {
+     "value": "4",
+     "unit": "đơn vị"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-4",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E29.a": [
+   {
+    "answer": {
+     "value": "4",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-4",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "4"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E29.b": [
+   {
+    "answer": {
+     "value": "10",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-10",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "11",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "10"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E30": [
+   {
+    "answer": {
+     "value": "8",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "9",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "8"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E31": [
+   {
+    "answer": {
+     "value": "="
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C08.L34.E32": [
+   {
+    "answer": {
+     "value": "3",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E33": [
+   {
+    "answer": {
+     "value": "8.5",
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8.5",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "8.6",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "8.5"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "8,5",
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "850",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L34.E34": [
+   {
+    "answer": {
+     "value": "A"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "B"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L34.E35": [
+   {
+    "answer": {
+     "value": "A"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "B"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L35.E36": [
+   {
+    "answer": {
+     "value": "16",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-16",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "17",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "16"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L35.E37": [
+   {
+    "answer": {
+     "value": "19",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-19",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "20",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "19"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L35.E38": [
+   {
+    "answer": {
+     "value": "600",
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-600",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "601",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "600"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "0.6",
+     "unit": "km"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L35.E39.a": [
+   {
+    "answer": {
+     "points": {
+      "A": [
+       5.5556,
+       0.8889
+      ],
+      "B": [
+       3.3333,
+       4.0
+      ],
+      "C": [
+       7.3333,
+       4.0
+      ],
+      "D": [
+       2.6667,
+       4.9333
+      ],
+      "I": [
+       5.3333,
+       4.0
+      ]
+     },
+     "objects": [
+      {
+       "type": "segment",
+       "name": "BC",
+       "p": [
+        3.3333,
+        4.0
+       ],
+       "q": [
+        7.3333,
+        4.0
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "AB",
+       "p": [
+        5.5556,
+        0.8889
+       ],
+       "q": [
+        3.3333,
+        4.0
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   }
+  ],
+  "T6.V2.C08.L35.E39.b": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L35.E40": [
+   {
+    "answer": {
+     "value": "Không đúng"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Đúng"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E41": [
+   {
+    "answer": {
+     "parts": {
+      "cacGoc": {
+       "values": [
+        "aOx",
+        "aOy",
+        "xOy"
+       ]
+      },
+      "gocBet": {
+       "values": [
+        "xOy"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "gocBet": {
+       "values": [
+        "xOy"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L36.E42": [
+   {
+    "answer": {
+     "value": "Chung cạnh Oa, còn hai cạnh Ox và Oy là hai tia đối nhau"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không có cạnh chung"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E43": [
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E44.a": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E44.b": [
+   {
+    "answer": {
+     "parts": {
+      "cho1": {
+       "values": [
+        "điểm trong"
+       ]
+      },
+      "cho2": {
+       "values": [
+        "điểm trong"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "cho2": {
+       "values": [
+        "điểm trong"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L36.E45": [
+   {
+    "answer": {
+     "value": "M"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "A"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E46": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L36.E47": [
+   {
+    "answer": {
+     "value": "Hai khái niệm liên quan: M là điểm trong của góc xOy thì M nằm giữa A và B (A ∈ Ox, B ∈ Oy, A, M, B thẳng hàng); ngược lại, M nằm giữa A và B thì M là điểm trong của góc"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Mọi điểm nằm giữa hai điểm bất kì đều là điểm trong của góc xOy"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C08.L37.E48": [
+   {
+    "answer": {
+     "points": {
+      "M": [
+       5,
+       4
+      ]
+     },
+     "objects": [
+      {
+       "type": "ray",
+       "name": "Mx",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        9,
+        4
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "My",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        7.82842712474619,
+        1.1715728752538102
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "Mx'",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        1,
+        4
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "My'",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        2.17157287525381,
+        6.82842712474619
+       ]
+      }
+     ]
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   },
+   {
+    "answer": {
+     "points": {
+      "M": [
+       5,
+       4
+      ]
+     },
+     "objects": [
+      {
+       "type": "ray",
+       "name": "Mx",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        9,
+        4
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "My",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        5,
+        0
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "Mx'",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        1,
+        4
+       ]
+      },
+      {
+       "type": "ray",
+       "name": "My'",
+       "p": [
+        5,
+        4
+       ],
+       "q": [
+        5,
+        8
+       ]
+      }
+     ]
+    },
+    "expect": 0.6667,
+    "why": "vẽ góc 90° thay vì 45°"
+   }
+  ],
+  "T6.V2.C08.L37.E49": [
+   {
+    "answer": {
+     "values": [
+      "xMy",
+      "xMy'",
+      "x'My",
+      "x'My'"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "xMx'"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "xMy",
+      "xMy'",
+      "x'My"
+     ]
+    },
+    "expect": 0.75,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.L37.E50": [
+   {
+    "answer": {
+     "parts": {
+      "nhon": {
+       "values": [
+        "xMy",
+        "x'My'"
+       ]
+      },
+      "tu": {
+       "values": [
+        "xMy'",
+        "x'My"
+       ]
+      },
+      "soDo": {
+       "values": {
+        "nhon": "45",
+        "tu": "135"
+       },
+       "unit": "°"
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "tu": {
+       "values": [
+        "xMy'",
+        "x'My"
+       ]
+      },
+      "soDo": {
+       "values": {
+        "nhon": "45",
+        "tu": "135"
+       },
+       "unit": "°"
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L37.E51": [
+   {
+    "answer": {
+     "parts": {
+      "soDo": {
+       "values": {
+        "BAC": "75",
+        "ACB": "60",
+        "ABC": "45"
+       },
+       "unit": "°"
+      },
+      "thuTu": {
+       "values": [
+        "BAC > ACB > ABC"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "thuTu": {
+       "values": [
+        "BAC > ACB > ABC"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.L37.E52": [
+   {
+    "answer": {
+     "value": "180",
+     "unit": "°"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-180",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "181",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.L37.E53": [
+   {
+    "answer": {
+     "value": "70",
+     "unit": "°"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-70",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "71",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "°"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.OT8.TN1": [
+   {
+    "answer": {
+     "values": [
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.TN2": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.TN3": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.TN4": [
+   {
+    "answer": {
+     "values": [
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.TN5": [
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.TN6": [
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C08.OT8.E54": [
+   {
+    "answer": {
+     "parts": {
+      "duongNgang": {
+       "values": [
+        "a"
+       ]
+      },
+      "duongXien": {
+       "values": [
+        "c"
+       ]
+      },
+      "diemTrai": {
+       "values": [
+        "C"
+       ]
+      },
+      "diemPhai": {
+       "values": [
+        "B"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "duongXien": {
+       "values": [
+        "c"
+       ]
+      },
+      "diemTrai": {
+       "values": [
+        "C"
+       ]
+      },
+      "diemPhai": {
+       "values": [
+        "B"
+       ]
+      }
+     }
+    },
+    "expect": 0.75,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C08.OT8.E55": [
+   {
+    "answer": {
+     "points": {
+      "C1": [
+       3.75,
+       0.625
+      ],
+      "C2": [
+       1.0437,
+       5.3125
+      ],
+      "C3": [
+       6.4563,
+       5.3125
+      ],
+      "C4": [
+       3.75,
+       6.875
+      ],
+      "C5": [
+       6.4563,
+       2.1875
+      ],
+      "C6": [
+       1.0437,
+       2.1875
+      ],
+      "C7": [
+       2.8479,
+       2.1875
+      ],
+      "C8": [
+       1.9458,
+       3.75
+      ],
+      "C9": [
+       4.6521,
+       5.3125
+      ],
+      "C10": [
+       2.8479,
+       5.3125
+      ],
+      "C11": [
+       5.5542,
+       3.75
+      ],
+      "C12": [
+       4.6521,
+       2.1875
+      ]
+     },
+     "objects": []
+    },
+    "expect": 1.0,
+    "why": "hình mẫu"
+   },
+   {
+    "answer": {
+     "points": {},
+     "objects": []
+    },
+    "expect": 0.0,
+    "why": "chưa vẽ"
+   },
+   {
+    "answer": {
+     "points": {
+      "C0": [
+       0,
+       0
+      ],
+      "C1": [
+       2,
+       0
+      ],
+      "C2": [
+       4,
+       0
+      ],
+      "C3": [
+       6,
+       0
+      ],
+      "C4": [
+       0,
+       2
+      ],
+      "C5": [
+       2,
+       2
+      ],
+      "C6": [
+       4,
+       2
+      ],
+      "C7": [
+       6,
+       2
+      ],
+      "C8": [
+       0,
+       4
+      ],
+      "C9": [
+       2,
+       4
+      ],
+      "C10": [
+       4,
+       4
+      ],
+      "C11": [
+       6,
+       4
+      ]
+     },
+     "objects": []
+    },
+    "expect": 0.5,
+    "why": "lưới 3x4 chỉ có 3 hàng 4 cây"
+   }
+  ],
+  "T6.V2.C08.OT8.E56": [
+   {
+    "answer": {
+     "value": "2.5",
+     "unit": "đơn vị"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2.5",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "2.6",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "2,5",
+     "unit": "đơn vị"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "đơn vị"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.OT8.E57.a": [
+   {
+    "answer": {
+     "value": "11",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-11",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "12",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "11"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.OT8.E57.b": [
+   {
+    "answer": {
+     "values": [
+      2,
+      8
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      2
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      2,
+      8,
+      9
+     ]
+    },
+    "expect": 0.5,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C08.OT8.E58": [
+   {
+    "answer": {
+     "value": "2",
+     "unit": "tia"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2",
+     "unit": "tia"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3",
+     "unit": "tia"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "tia"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C08.OT8.E59.a": [
+   {
+    "answer": {
+     "values": [
+      "xMy",
+      "x'My",
+      "xMy'",
+      "x'My'",
+      "aNy",
+      "a'Ny",
+      "aNy'",
+      "a'Ny'"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "xMx'"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "xMy",
+      "x'My",
+      "xMy'",
+      "x'My'",
+      "aNy",
+      "a'Ny",
+      "aNy'"
+     ]
+    },
+    "expect": 0.875,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C08.OT8.E59.b": [
+   {
+    "answer": {
+     "parts": {
+      "nhom60": {
+       "values": [
+        "xMy",
+        "aNy",
+        "x'My'",
+        "a'Ny'"
+       ]
+      },
+      "nhom120": {
+       "values": [
+        "x'My",
+        "xMy'",
+        "a'Ny",
+        "aNy'"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "nhom120": {
+       "values": [
+        "x'My",
+        "xMy'",
+        "a'Ny",
+        "aNy'"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ]
+ }
+}

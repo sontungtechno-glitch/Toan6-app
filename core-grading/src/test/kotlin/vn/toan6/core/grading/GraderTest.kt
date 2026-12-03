@@ -8,6 +8,8 @@ import kotlin.test.assertTrue
 class GraderTest {
     @Test fun chapter6() = run("C06", 355)
     @Test fun chapter7() = run("C07", null)
+    @Test fun chapter8() = run("C08", null)
+    @Test fun chapter9() = run("C09", null)
 
     private fun run(ch: String, expectTotal: Int?) {
         val txt = javaClass.getResource("/grading-rules-$ch.json")!!.readText()

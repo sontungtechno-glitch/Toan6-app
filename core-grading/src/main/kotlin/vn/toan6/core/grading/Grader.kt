@@ -118,6 +118,7 @@ object Grader {
                 val n = parts.size
                 r(tot / n, if (tot == n.toDouble()) "correct" else if (tot > 0) "partial" else "wrong", if (tot == n.toDouble()) "Đúng." else "Đúng một phần.")
             }
+            in InteractiveGrader.KINDS -> InteractiveGrader.grade(kind, rule, answer)
             else -> error("Loại đáp án chưa hỗ trợ: $kind")
         }
     }

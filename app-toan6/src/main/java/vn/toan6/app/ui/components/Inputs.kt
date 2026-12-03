@@ -163,6 +163,11 @@ fun ItemInput(item: Item, vm: ExerciseViewModel, spec: InputSpec = item.input, p
                 }
             }
         }
+        "bar_chart" -> BarChartInput(spec, barValues(spec, st.answer), { v -> vm.update(item.id) { it.copy(answer = barJson(v)) } }, tag = "bar:${item.id}")
+        "pictogram" -> PictogramInput(spec, st.answer, { a -> vm.update(item.id) { it.copy(answer = a) } }, item.id)
+        "experiment" -> ExperimentInput(item, vm) { key, mod -> slot(key, mod) }
+        "geo" -> GeoBoard(spec, st.answer, { a -> vm.update(item.id) { it.copy(answer = a) } }, tag = "geo:${item.id}")
+        "notebook" -> NotebookCard(spec)
         "multi" -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             spec.parts!!.forEach { p ->
                 Text(p.title, style = MaterialTheme.typography.titleMedium)

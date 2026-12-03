@@ -19,7 +19,8 @@ import vn.toan6.core.grading.Grader
 
 @Serializable
 data class ItemResult(val itemId: String, val answerText: String, val state: ItemState, val answer: JsonObject,
-                      val score: Double, val code: String, val feedback: String, val needsParent: Boolean)
+                      val score: Double, val code: String, val feedback: String, val needsParent: Boolean,
+                      val max: Double = 1.0)
 
 @Serializable
 data class SubmissionResults(val exerciseId: String, val items: List<ItemResult>)
@@ -83,7 +84,8 @@ class ExerciseViewModel(private val app: Toan6App, val exerciseId: String) : Vie
         st.copy(selected = others + newMine)
     }
 
-    fun unanswered(): Int = exercise.items.count { state(it.id).let { s -> s.slots.values.all { v -> v.isBlank() } && s.selected.isEmpty() } }
+    fun unanswered(): Int = exercise.items.count { !AnswerMapper.answered(it, state(it.id)) }
+    fun gradedCount(): Int = exercise.items.count { !it.isNotebook() }
 
     suspend fun submit(): Long {
         focus.value = null
@@ -91,13 +93,15 @@ class ExerciseViewModel(private val app: Toan6App, val exerciseId: String) : Vie
             val st = state(item.id)
             val ans = AnswerMapper.toJson(item, st)
             val g = runCatching { Grader.grade(item.rule, ans) }.getOrElse { vn.toan6.core.grading.GradeResult(0.0, "unreadable", "Chưa đọc được đáp án.") }
-            ItemResult(item.id, AnswerMapper.describe(item, st), st, ans, g.score, g.code, g.feedback, item.workArea && (st.work.isNotBlank() || st.ink.isNotEmpty()))
+            val mx = item.maxScore()
+            ItemResult(item.id, AnswerMapper.describe(item, st), st, ans, g.score * mx, g.code, g.feedback,
+                mx > 0 && item.workArea && (st.work.isNotBlank() || st.ink.isNotEmpty()), mx)
         }
         val res = SubmissionResults(exerciseId, results)
         val now = System.currentTimeMillis()
         return withContext(Dispatchers.IO) {
             val id = dao.insertSubmission(SubmissionEntity(exerciseId = exerciseId, submittedAt = now, durationMillis = now - startedAt,
-                score = results.sumOf { it.score }, maxScore = results.size.toDouble(), resultsJson = json.encodeToString(res)))
+                score = results.sumOf { it.score }, maxScore = results.sumOf { it.max }, resultsJson = json.encodeToString(res)))
             dao.clearDrafts(exerciseId); dao.clearSession(exerciseId)
             id
         }

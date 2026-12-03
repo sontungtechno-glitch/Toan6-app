@@ -1,0 +1,6185 @@
+{
+ "packageId": "T6.V2.C09",
+ "schemaVersion": 1,
+ "generated": "2026-12-03",
+ "mathMarkup": "Văn bản dùng $...$ cho công thức (LaTeX rút gọn: \\frac, \\cdot, \\left/\\right, ^). Số thập phân viết dấu phẩy.",
+ "scoring": {
+  "maxPerItem": 1,
+  "notSimplified": 0.5,
+  "missingUnit": "x0.75",
+  "notLCD": 0.75,
+  "notCommonDen": 0.25,
+  "cells": "tỉ lệ ô đúng",
+  "choiceSet": "(đúng − sai)/số đáp án đúng, không âm",
+  "steps": "parent_review: lời giải từng bước lưu lại để phụ huynh xem, điểm tự động chỉ chấm đáp số"
+ },
+ "rules": {
+  "T6.V2.C09.L38.E01": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E02": {
+   "kind": "notebook",
+   "mode": "notebook",
+   "note": "Làm vào vở; học sinh và phụ huynh kiểm tra trên vở thật (người dùng duyệt 2026-12-03). App hiện đề và lời giải mẫu, không chấm.",
+   "method": "notebook",
+   "stepGrading": "none",
+   "maxScore": 0
+  },
+  "T6.V2.C09.L38.E03.a": {
+   "kind": "choice",
+   "values": [
+    "Làm thí nghiệm"
+   ],
+   "options": [
+    "Quan sát",
+    "Làm thí nghiệm",
+    "Lập bảng hỏi"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E03.b": {
+   "kind": "number",
+   "value": "105",
+   "unit": "°C",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E04.a": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E04.b": {
+   "kind": "number",
+   "value": "300",
+   "unit": "kg/m³",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E05": {
+   "kind": "choice_set",
+   "values": [
+    "(1)",
+    "(3)"
+   ],
+   "options": [
+    "(1)",
+    "(2)",
+    "(3)"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E06.a": {
+   "kind": "choice",
+   "values": [
+    "Thầy bói xem voi"
+   ],
+   "options": [
+    "Sọ Dừa",
+    "Thạch Sanh",
+    "Ông lão đánh cá và con cá vàng",
+    "Thầy bói xem voi"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E06.b": {
+   "kind": "choice",
+   "values": [
+    "đậu tương"
+   ],
+   "options": [
+    "xoan",
+    "xà cừ",
+    "bạch đàn",
+    "đậu tương",
+    "phi lao"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E07.a": {
+   "kind": "choice",
+   "values": [
+    "Quan sát"
+   ],
+   "options": [
+    "Quan sát",
+    "Làm thí nghiệm",
+    "Lập bảng hỏi",
+    "Thu thập từ nguồn có sẵn (Internet, sách báo)"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E07.b": {
+   "kind": "choice",
+   "values": [
+    "Làm thí nghiệm"
+   ],
+   "options": [
+    "Quan sát",
+    "Làm thí nghiệm",
+    "Lập bảng hỏi",
+    "Thu thập từ nguồn có sẵn (Internet, sách báo)"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E07.c": {
+   "kind": "choice",
+   "values": [
+    "Thu thập từ nguồn có sẵn (Internet, sách báo)"
+   ],
+   "options": [
+    "Quan sát",
+    "Làm thí nghiệm",
+    "Lập bảng hỏi",
+    "Thu thập từ nguồn có sẵn (Internet, sách báo)"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E08": {
+   "kind": "multi_part",
+   "parts": {
+    "vu": {
+     "kind": "number",
+     "value": "1326",
+     "title": "Số vụ tai nạn"
+    },
+    "tuVong": {
+     "kind": "number",
+     "value": "558",
+     "title": "Số người tử vong"
+    },
+    "biThuong": {
+     "kind": "number",
+     "value": "1075",
+     "title": "Số người bị thương"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E09": {
+   "kind": "fraction_list",
+   "values": [
+    "10",
+    "5",
+    "7",
+    "9",
+    "7",
+    "8",
+    "7",
+    "9",
+    "10",
+    "15"
+   ],
+   "ordered": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L38.E10": {
+   "kind": "choice",
+   "values": [
+    "Đọc sách, Xem ti vi, Xem ti vi, Chơi thể thao, Đọc sách, Hoạt động khác, Chơi thể thao, Chơi thể thao"
+   ],
+   "options": [
+    "Đọc sách, Xem ti vi, Xem ti vi, Chơi thể thao, Đọc sách, Hoạt động khác, Chơi thể thao, Chơi thể thao",
+    "Đọc sách, Xem ti vi, Chơi thể thao, Hoạt động khác",
+    "Đọc sách: 2, Xem ti vi: 2, Chơi thể thao: 3, Hoạt động khác: 1"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E11": {
+   "kind": "table",
+   "cells": {
+    "v,0": "1",
+    "v,1": "2",
+    "v,2": "1",
+    "v,3": "2",
+    "v,4": "4",
+    "v,5": "2",
+    "v,6": "2"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Thời gian (phút)",
+      "cells": [
+       {
+        "text": "4"
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "6"
+       },
+       {
+        "text": "7"
+       },
+       {
+        "text": "8"
+       },
+       {
+        "text": "9"
+       },
+       {
+        "text": "10"
+       }
+      ]
+     },
+     {
+      "label": "Số học sinh",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       },
+       {
+        "slot": "v,4"
+       },
+       {
+        "slot": "v,5"
+       },
+       {
+        "slot": "v,6"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E12.a": {
+   "kind": "table",
+   "cells": {
+    "v,0": "7",
+    "v,1": "10",
+    "v,2": "5"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Tên",
+      "cells": [
+       {
+        "text": "Nam"
+       },
+       {
+        "text": "Bình"
+       },
+       {
+        "text": "An"
+       }
+      ]
+     },
+     {
+      "label": "Số lần trúng",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E12.b": {
+   "kind": "multi_part",
+   "parts": {
+    "nhieu": {
+     "kind": "choice",
+     "values": [
+      "Bình"
+     ],
+     "options": [
+      "Nam",
+      "Bình",
+      "An"
+     ],
+     "title": "Nhiều nhất:",
+     "multi": false
+    },
+    "it": {
+     "kind": "choice",
+     "values": [
+      "An"
+     ],
+     "options": [
+      "Nam",
+      "Bình",
+      "An"
+     ],
+     "title": "Ít nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E13.a": {
+   "kind": "choice",
+   "values": [
+    "nghìn người"
+   ],
+   "options": [
+    "người",
+    "nghìn người",
+    "triệu người"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E13.b": {
+   "kind": "multi_part",
+   "parts": {
+    "dong": {
+     "kind": "choice",
+     "values": [
+      "Hà Nội"
+     ],
+     "options": [
+      "Hà Nội",
+      "Hải Phòng",
+      "Hưng Yên",
+      "Hà Giang"
+     ],
+     "title": "Đông dân nhất:",
+     "multi": false
+    },
+    "it": {
+     "kind": "choice",
+     "values": [
+      "Hà Giang"
+     ],
+     "options": [
+      "Hà Nội",
+      "Hải Phòng",
+      "Hưng Yên",
+      "Hà Giang"
+     ],
+     "title": "Ít dân nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E14.a": {
+   "kind": "multi_part",
+   "parts": {
+    "nhieu": {
+     "kind": "choice",
+     "values": [
+      "Toán"
+     ],
+     "options": [
+      "Toán",
+      "Ngữ văn",
+      "Tin học",
+      "Lịch sử và Địa lí",
+      "Khoa học tự nhiên"
+     ],
+     "title": "Bán nhiều nhất:",
+     "multi": false
+    },
+    "it": {
+     "kind": "choice",
+     "values": [
+      "Tin học",
+      "Lịch sử và Địa lí"
+     ],
+     "options": [
+      "Toán",
+      "Ngữ văn",
+      "Tin học",
+      "Lịch sử và Địa lí",
+      "Khoa học tự nhiên"
+     ],
+     "title": "Bán ít nhất:",
+     "multi": true
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E14.b": {
+   "kind": "number",
+   "value": "189",
+   "unit": "cuốn",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E15.a": {
+   "kind": "table",
+   "cells": {
+    "v,0": "35",
+    "v,1": "5",
+    "v,2": "20",
+    "v,3": "7"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Phương tiện",
+      "cells": [
+       {
+        "text": "Xe buýt"
+       },
+       {
+        "text": "Xe đạp"
+       },
+       {
+        "text": "Xe máy"
+       },
+       {
+        "text": "Ô tô cá nhân"
+       }
+      ]
+     },
+     {
+      "label": "Số nhân viên",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E15.b": {
+   "kind": "number",
+   "value": "67",
+   "unit": "người",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E15.c": {
+   "kind": "choice",
+   "values": [
+    "Xe buýt"
+   ],
+   "options": [
+    "Xe buýt",
+    "Xe đạp",
+    "Xe máy",
+    "Ô tô cá nhân"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E16": {
+   "kind": "multi_part",
+   "parts": {
+    "tong": {
+     "kind": "number",
+     "value": "110",
+     "title": "Tổng số cuộc gọi"
+    },
+    "ngay": {
+     "kind": "choice",
+     "values": [
+      "Thứ Hai",
+      "Thứ Tư"
+     ],
+     "options": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm",
+      "Thứ Sáu"
+     ],
+     "title": "Ngày nhận nhiều hơn 24 cuộc gọi:",
+     "multi": true
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E17.a": {
+   "kind": "multi_part",
+   "parts": {
+    "chieuCao": {
+     "kind": "choice",
+     "values": [
+      "cm"
+     ],
+     "options": [
+      "mm",
+      "cm",
+      "m"
+     ],
+     "title": "Đơn vị chiều cao:",
+     "multi": false
+    },
+    "canNang": {
+     "kind": "choice",
+     "values": [
+      "kg"
+     ],
+     "options": [
+      "g",
+      "kg",
+      "tấn"
+     ],
+     "title": "Đơn vị cân nặng:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E17.b": {
+   "kind": "notebook",
+   "mode": "notebook",
+   "note": "Làm vào vở; học sinh và phụ huynh kiểm tra trên vở thật (người dùng duyệt 2026-12-03). App hiện đề và lời giải mẫu, không chấm.",
+   "method": "notebook",
+   "stepGrading": "parent_review",
+   "maxScore": 0
+  },
+  "T6.V2.C09.L39.E18.a": {
+   "kind": "pictogram",
+   "categories": [
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Sáu"
+   ],
+   "values": [
+    24,
+    32,
+    8,
+    16,
+    40
+   ],
+   "iconValueOptions": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "icon": "student",
+   "mode": "in_app",
+   "note": "Chấp nhận mọi giá trị biểu tượng chia hết các số liệu (1, 2, 4, 8); hợp lí nhất là 8.",
+   "method": "icon_count",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L39.E18.b": {
+   "kind": "multi_part",
+   "parts": {
+    "nhieu": {
+     "kind": "choice",
+     "values": [
+      "Thứ Sáu"
+     ],
+     "options": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm",
+      "Thứ Sáu"
+     ],
+     "title": "Nhiều nhất:",
+     "multi": false
+    },
+    "it": {
+     "kind": "choice",
+     "values": [
+      "Thứ Tư"
+     ],
+     "options": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm",
+      "Thứ Sáu"
+     ],
+     "title": "Ít nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E19.a": {
+   "kind": "multi_part",
+   "parts": {
+    "cao": {
+     "kind": "choice",
+     "values": [
+      "Đà Nẵng"
+     ],
+     "options": [
+      "Hà Nội",
+      "Huế",
+      "Đà Nẵng",
+      "Đà Lạt"
+     ],
+     "title": "Cao nhất:",
+     "multi": false
+    },
+    "thap": {
+     "kind": "choice",
+     "values": [
+      "Đà Lạt"
+     ],
+     "options": [
+      "Hà Nội",
+      "Huế",
+      "Đà Nẵng",
+      "Đà Lạt"
+     ],
+     "title": "Thấp nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E19.b": {
+   "kind": "table",
+   "cells": {
+    "v,0": "26",
+    "v,1": "26.5",
+    "v,2": "27.3",
+    "v,3": "18.5"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Địa phương",
+      "cells": [
+       {
+        "text": "Hà Nội"
+       },
+       {
+        "text": "Huế"
+       },
+       {
+        "text": "Đà Nẵng"
+       },
+       {
+        "text": "Đà Lạt"
+       }
+      ]
+     },
+     {
+      "label": "Nhiệt độ (°C)",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E20.a": {
+   "kind": "number",
+   "value": "40",
+   "unit": "học sinh",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E20.b": {
+   "kind": "bar_chart",
+   "categories": [
+    "Cướp cờ",
+    "Nhảy bao bố",
+    "Đua thuyền",
+    "Bịt mắt bắt dê",
+    "Kéo co"
+   ],
+   "series": [
+    {
+     "name": "Số bạn chọn",
+     "values": [
+      5,
+      12,
+      6,
+      8,
+      9
+     ]
+    }
+   ],
+   "axis": {
+    "max": 14,
+    "step": 2,
+    "snap": 1
+   },
+   "title": "Trò chơi dân gian lớp 6A đề xuất",
+   "xLabel": "Trò chơi",
+   "yLabel": "Số bạn chọn",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E21.a": {
+   "kind": "choice",
+   "values": [
+    "Tổng lượng mưa của Hà Nội các năm 2015–2019"
+   ],
+   "options": [
+    "Tổng lượng mưa của Hà Nội các năm 2015–2019",
+    "Nhiệt độ của Hà Nội các năm 2015–2019",
+    "Tổng lượng mưa của cả nước năm 2019"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E21.b": {
+   "kind": "choice",
+   "values": [
+    "mm"
+   ],
+   "options": [
+    "mm",
+    "cm",
+    "m",
+    "lít"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E21.c": {
+   "kind": "table",
+   "cells": {
+    "v,0": "1520",
+    "v,1": "1631",
+    "v,2": "1858",
+    "v,3": "1695",
+    "v,4": "1311"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Năm",
+      "cells": [
+       {
+        "text": "2015"
+       },
+       {
+        "text": "2016"
+       },
+       {
+        "text": "2017"
+       },
+       {
+        "text": "2018"
+       },
+       {
+        "text": "2019"
+       }
+      ]
+     },
+     {
+      "label": "Lượng mưa (mm)",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       },
+       {
+        "slot": "v,4"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E22.a": {
+   "kind": "number",
+   "value": "1475",
+   "unit": "triệu lượt",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E22.b": {
+   "kind": "table",
+   "cells": {
+    "v,0": "540",
+    "v,1": "1448",
+    "v,2": "1475",
+    "v,3": "324"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Nhóm nhạc",
+      "cells": [
+       {
+        "text": "A"
+       },
+       {
+        "text": "B"
+       },
+       {
+        "text": "C"
+       },
+       {
+        "text": "D"
+       }
+      ]
+     },
+     {
+      "label": "Số lượt xem (triệu lượt)",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E23.a": {
+   "kind": "table",
+   "cells": {
+    "v,0": "500",
+    "v,1": "600",
+    "v,2": "300",
+    "v,3": "500"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Năm",
+      "cells": [
+       {
+        "text": "2016"
+       },
+       {
+        "text": "2017"
+       },
+       {
+        "text": "2018"
+       },
+       {
+        "text": "2019"
+       }
+      ]
+     },
+     {
+      "label": "Số đôi giày",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E23.b": {
+   "kind": "bar_chart",
+   "categories": [
+    "2016",
+    "2017",
+    "2018",
+    "2019"
+   ],
+   "series": [
+    {
+     "name": "Số đôi giày",
+     "values": [
+      500,
+      600,
+      300,
+      500
+     ]
+    }
+   ],
+   "axis": {
+    "max": 700,
+    "step": 100,
+    "snap": 100
+   },
+   "title": "Số đôi giày thể thao bán được",
+   "xLabel": "Năm",
+   "yLabel": "Số đôi giày",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E24.a": {
+   "kind": "choice_set",
+   "values": [
+    "Xanh da trời",
+    "Da cam",
+    "Hồng"
+   ],
+   "options": [
+    "Đỏ",
+    "Xanh da trời",
+    "Xanh lá cây",
+    "Vàng",
+    "Da cam",
+    "Hồng"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E24.b": {
+   "kind": "table",
+   "cells": {
+    "v,0": "2",
+    "v,1": "6",
+    "v,2": "1",
+    "v,3": "2",
+    "v,4": "5",
+    "v,5": "4"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Màu",
+      "cells": [
+       {
+        "text": "Đỏ"
+       },
+       {
+        "text": "Xanh da trời"
+       },
+       {
+        "text": "Xanh lá cây"
+       },
+       {
+        "text": "Vàng"
+       },
+       {
+        "text": "Da cam"
+       },
+       {
+        "text": "Hồng"
+       }
+      ]
+     },
+     {
+      "label": "Số bạn",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       },
+       {
+        "slot": "v,4"
+       },
+       {
+        "slot": "v,5"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E25": {
+   "kind": "bar_chart",
+   "categories": [
+    "Ngủ",
+    "Chơi thể thao",
+    "Học",
+    "Xem ti vi",
+    "Ăn"
+   ],
+   "series": [
+    {
+     "name": "Thời gian (giờ)",
+     "values": [
+      "8.5",
+      2,
+      8,
+      2,
+      3
+     ]
+    }
+   ],
+   "axis": {
+    "max": 10,
+    "step": 1,
+    "snap": 0.5
+   },
+   "title": "Thời gian An dành cho các hoạt động",
+   "xLabel": "Hoạt động",
+   "yLabel": "Thời gian (giờ)",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E26": {
+   "kind": "table",
+   "cells": {
+    "v,0": "9",
+    "v,1": "21",
+    "v,2": "15",
+    "v,3": "6"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Không gian",
+      "cells": [
+       {
+        "text": "Phòng bếp"
+       },
+       {
+        "text": "Phòng khách"
+       },
+       {
+        "text": "Phòng ngủ"
+       },
+       {
+        "text": "Không gian khác"
+       }
+      ]
+     },
+     {
+      "label": "Số bạn",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E27.a": {
+   "kind": "number",
+   "value": "1700",
+   "unit": "vé",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E27.b": {
+   "kind": "number",
+   "value": "355000000",
+   "unit": "đồng",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E27.c": {
+   "kind": "number",
+   "value": "85",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E28.a": {
+   "kind": "bar_chart",
+   "categories": [
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Sáu"
+   ],
+   "series": [
+    {
+     "name": "Truyện tranh thiếu nhi",
+     "values": [
+      25,
+      18,
+      12,
+      20,
+      35
+     ]
+    },
+    {
+     "name": "Truyện đọc thiếu nhi",
+     "values": [
+      15,
+      10,
+      5,
+      5,
+      15
+     ]
+    }
+   ],
+   "axis": {
+    "max": 40,
+    "step": 5,
+    "snap": 1
+   },
+   "title": "Số truyện bán được trong tuần",
+   "xLabel": "Ngày",
+   "yLabel": "Số cuốn truyện",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E28.b": {
+   "kind": "choice",
+   "values": [
+    "Truyện tranh thiếu nhi"
+   ],
+   "options": [
+    "Truyện tranh thiếu nhi",
+    "Truyện đọc thiếu nhi"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E29.a": {
+   "kind": "choice",
+   "values": [
+    "2015"
+   ],
+   "options": [
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E29.b": {
+   "kind": "choice_set",
+   "values": [
+    "2014",
+    "2015"
+   ],
+   "options": [
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E29.c": {
+   "kind": "choice_set",
+   "values": [
+    "2012",
+    "2013"
+   ],
+   "options": [
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E30.a": {
+   "kind": "multi_part",
+   "parts": {
+    "tong": {
+     "kind": "number",
+     "value": "8093000",
+     "title": "Dân số Hà Nội (người)"
+    },
+    "thanhThi": {
+     "kind": "number",
+     "value": "4000000",
+     "title": "Thành thị (người)"
+    },
+    "nongThon": {
+     "kind": "number",
+     "value": "4093000",
+     "title": "Nông thôn (người)"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E30.b": {
+   "kind": "multi_part",
+   "parts": {
+    "soLuong": {
+     "kind": "number",
+     "value": "5",
+     "title": "Số tỉnh, thành phố"
+    },
+    "ten": {
+     "kind": "choice",
+     "values": [
+      "Hà Nội",
+      "Hải Phòng",
+      "Hưng Yên",
+      "Hà Giang",
+      "Bắc Kạn"
+     ],
+     "options": [
+      "Hà Nội",
+      "Hải Phòng",
+      "Hưng Yên",
+      "Hà Giang",
+      "Bắc Kạn",
+      "Đà Nẵng"
+     ],
+     "title": "Đó là:",
+     "multi": true
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E30.c": {
+   "kind": "table",
+   "cells": {
+    "v,0": "8093",
+    "v,1": "2033",
+    "v,2": "1256",
+    "v,3": "858",
+    "v,4": "315",
+    "v,5": "1142"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Tỉnh, thành phố",
+      "cells": [
+       {
+        "text": "Hà Nội"
+       },
+       {
+        "text": "Hải Phòng"
+       },
+       {
+        "text": "Hưng Yên"
+       },
+       {
+        "text": "Hà Giang"
+       },
+       {
+        "text": "Bắc Kạn"
+       },
+       {
+        "text": "Đà Nẵng"
+       }
+      ]
+     },
+     {
+      "label": "Số dân (nghìn người)",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       },
+       {
+        "slot": "v,3"
+       },
+       {
+        "slot": "v,4"
+       },
+       {
+        "slot": "v,5"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E31.a": {
+   "kind": "choice_set",
+   "values": [
+    "Philippines",
+    "Việt Nam",
+    "Thái Lan"
+   ],
+   "options": [
+    "Philippines",
+    "Việt Nam",
+    "Thái Lan",
+    "Indonesia",
+    "Malaysia",
+    "Singapore",
+    "Myanmar",
+    "Campuchia",
+    "Brunei",
+    "Lào",
+    "Timor - Leste"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E31.b": {
+   "kind": "ordering",
+   "values": [
+    "385",
+    "316",
+    "286",
+    "266",
+    "184",
+    "168",
+    "73",
+    "46",
+    "33",
+    "13",
+    "6"
+   ],
+   "note": "Học sinh điền tổng số huy chương theo thứ tự giảm dần; tên quốc gia xem ở lời giải.",
+   "method": "ordered_list",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E31.c": {
+   "kind": "number",
+   "value": "2",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E31.d": {
+   "kind": "number",
+   "value": "3",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E32.a": {
+   "kind": "multi_part",
+   "parts": {
+    "ngang": {
+     "kind": "choice",
+     "values": [
+      "Quốc gia"
+     ],
+     "options": [
+      "Quốc gia",
+      "Cân nặng (kg)",
+      "Nam, nữ"
+     ],
+     "title": "Trục ngang:",
+     "multi": false
+    },
+    "dung": {
+     "kind": "choice",
+     "values": [
+      "Cân nặng (kg)"
+     ],
+     "options": [
+      "Quốc gia",
+      "Cân nặng (kg)",
+      "Nam, nữ"
+     ],
+     "title": "Trục đứng:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L41.E32.b": {
+   "kind": "multi_part",
+   "parts": {
+    "gt": {
+     "kind": "named_numbers",
+     "values": {
+      "A": "61.2",
+      "B": "63.3",
+      "C": "64.4",
+      "D": "61.4"
+     },
+     "title": "Giá trị:",
+     "labels": {
+      "A": "A =",
+      "B": "B =",
+      "C": "C =",
+      "D": "D ="
+     }
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E33.a": {
+   "kind": "choice_set",
+   "values": [
+    "Bút chì",
+    "Bút bi xanh",
+    "Bút bi đen"
+   ],
+   "options": [
+    "Bút chì",
+    "Bút bi xanh",
+    "Bút bi đen",
+    "Bút bi đỏ"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E33.b": {
+   "kind": "choice",
+   "values": [
+    "Không"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E34.a": {
+   "kind": "choice",
+   "values": [
+    "Không"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E34.b": {
+   "kind": "choice_set",
+   "values": [
+    "Tổ 1",
+    "Tổ 2",
+    "Tổ 3"
+   ],
+   "options": [
+    "Tổ 1",
+    "Tổ 2",
+    "Tổ 3",
+    "Tổ 4"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E34.c": {
+   "kind": "choice",
+   "values": [
+    "Chưa chắc đúng"
+   ],
+   "options": [
+    "Đúng",
+    "Chưa chắc đúng"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E34.d": {
+   "kind": "choice_set",
+   "values": [
+    "Hoà",
+    "Bình",
+    "Chi"
+   ],
+   "options": [
+    "An",
+    "Hoà",
+    "Bình",
+    "Chi"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E35.a": {
+   "kind": "choice",
+   "values": [
+    "Không"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E35.b": {
+   "kind": "notebook",
+   "mode": "notebook",
+   "note": "Làm vào vở; học sinh và phụ huynh kiểm tra trên vở thật (người dùng duyệt 2026-12-03). App hiện đề và lời giải mẫu, không chấm.",
+   "method": "notebook",
+   "stepGrading": "parent_review",
+   "maxScore": 0
+  },
+  "T6.V2.C09.L42.E36.a": {
+   "kind": "number_set",
+   "values": [
+    2,
+    3,
+    5
+   ],
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E36.b": {
+   "kind": "number_set",
+   "values": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E37.a": {
+   "kind": "choice_set",
+   "values": [
+    "Truyện cười",
+    "Sách kĩ năng sống",
+    "Hộp bút"
+   ],
+   "options": [
+    "Truyện cười",
+    "Sách kĩ năng sống",
+    "Hộp bút",
+    "Đồ chơi"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E37.b": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E37.c": {
+   "kind": "choice_set",
+   "values": [
+    "Sách kĩ năng sống",
+    "Hộp bút"
+   ],
+   "options": [
+    "Truyện cười",
+    "Sách kĩ năng sống",
+    "Hộp bút",
+    "Đồ chơi"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E38": {
+   "kind": "number",
+   "value": "6",
+   "unit": "cặp",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E39": {
+   "kind": "number",
+   "value": "6",
+   "unit": "đoạn",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E40.a": {
+   "kind": "number_set",
+   "values": [
+    2,
+    3,
+    4
+   ],
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L42.E40.b": {
+   "kind": "number",
+   "value": "8",
+   "unit": "ô",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E41.a": {
+   "kind": "named_numbers",
+   "values": {
+    "Buffon": "11/20",
+    "Pearson": "1/2"
+   },
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "named_values",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E41.b": {
+   "kind": "multi_part",
+   "parts": {
+    "tung": {
+     "kind": "number",
+     "value": "280000",
+     "title": "Tổng số lần tung"
+    },
+    "sap": {
+     "kind": "number",
+     "value": "142000",
+     "title": "Số lần mặt sấp"
+    },
+    "xs": {
+     "kind": "number",
+     "value": "71/140",
+     "title": "Xác suất thực nghiệm",
+     "approx": {
+      "accept": [
+       "0.507",
+       "0.51"
+      ],
+      "note": "≈ 50,7%"
+     }
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E42": {
+   "kind": "number",
+   "value": "37/50",
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E43": {
+   "kind": "fraction_list",
+   "values": [
+    "4/25",
+    "1/5",
+    "4/25",
+    "3/25"
+   ],
+   "ordered": true,
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E44": {
+   "kind": "number",
+   "value": "3/10",
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L43.E45": {
+   "kind": "number",
+   "value": "17/30",
+   "approx": {
+    "accept": [
+     "0.567",
+     "0.57"
+    ],
+    "note": "≈ 56,7%"
+   },
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN1": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN2": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN3": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN4": {
+   "kind": "choice_set",
+   "values": [
+    "D"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN5": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.TN6": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "options": [
+    "A",
+    "B"
+   ],
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E46.a": {
+   "kind": "number",
+   "value": "2007.8",
+   "unit": "mm",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E46.b": {
+   "kind": "multi_part",
+   "parts": {
+    "thang": {
+     "kind": "choice",
+     "values": [
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10"
+     ],
+     "options": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12"
+     ],
+     "title": "Các tháng mùa mưa:",
+     "multi": true
+    },
+    "tong": {
+     "kind": "number",
+     "value": "1791.6",
+     "title": "Tổng lượng mưa (mm)"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E46.c": {
+   "kind": "multi_part",
+   "parts": {
+    "thang": {
+     "kind": "choice",
+     "values": [
+      "T11",
+      "T12",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+     ],
+     "options": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12"
+     ],
+     "title": "Các tháng mùa khô:",
+     "multi": true
+    },
+    "tong": {
+     "kind": "number",
+     "value": "216.2",
+     "title": "Tổng lượng mưa (mm)"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E47.a": {
+   "kind": "multi_part",
+   "parts": {
+    "dung": {
+     "kind": "choice",
+     "values": [
+      "Ổi",
+      "Nhãn",
+      "Bưởi",
+      "Đa",
+      "Dừa",
+      "Cỏ mần trầu"
+     ],
+     "options": [
+      "Ổi",
+      "Nhãn",
+      "Bưởi",
+      "Bí ngô",
+      "Mướp",
+      "Rau má",
+      "Đậu ván",
+      "Đa",
+      "Dừa",
+      "Cỏ mần trầu",
+      "Đậu Hà Lan",
+      "Trầu không"
+     ],
+     "title": "Thân đứng:",
+     "multi": true
+    },
+    "leo": {
+     "kind": "choice",
+     "values": [
+      "Mướp",
+      "Đậu ván",
+      "Đậu Hà Lan",
+      "Trầu không"
+     ],
+     "options": [
+      "Ổi",
+      "Nhãn",
+      "Bưởi",
+      "Bí ngô",
+      "Mướp",
+      "Rau má",
+      "Đậu ván",
+      "Đa",
+      "Dừa",
+      "Cỏ mần trầu",
+      "Đậu Hà Lan",
+      "Trầu không"
+     ],
+     "title": "Thân leo:",
+     "multi": true
+    },
+    "bo": {
+     "kind": "choice",
+     "values": [
+      "Bí ngô",
+      "Rau má"
+     ],
+     "options": [
+      "Ổi",
+      "Nhãn",
+      "Bưởi",
+      "Bí ngô",
+      "Mướp",
+      "Rau má",
+      "Đậu ván",
+      "Đa",
+      "Dừa",
+      "Cỏ mần trầu",
+      "Đậu Hà Lan",
+      "Trầu không"
+     ],
+     "title": "Thân bò:",
+     "multi": true
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E47.b": {
+   "kind": "table",
+   "cells": {
+    "v,0": "6",
+    "v,1": "4",
+    "v,2": "2"
+   },
+   "input": {
+    "type": "table",
+    "rows": [
+     {
+      "label": "Loại thân",
+      "cells": [
+       {
+        "text": "Thân đứng"
+       },
+       {
+        "text": "Thân leo"
+       },
+       {
+        "text": "Thân bò"
+       }
+      ]
+     },
+     {
+      "label": "Số lượng cây",
+      "cells": [
+       {
+        "slot": "v,0"
+       },
+       {
+        "slot": "v,1"
+       },
+       {
+        "slot": "v,2"
+       }
+      ]
+     }
+    ]
+   },
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E48.a": {
+   "kind": "bar_chart",
+   "categories": [
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "series": [
+    {
+     "name": "Thành công",
+     "values": [
+      89,
+      121
+     ]
+    },
+    {
+     "name": "Thất bại",
+     "values": [
+      26,
+      22
+     ]
+    }
+   ],
+   "axis": {
+    "max": 140,
+    "step": 20,
+    "snap": 1
+   },
+   "title": "Số lần đá phạt đền",
+   "xLabel": "Cầu thủ",
+   "yLabel": "Số lần",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E48.b": {
+   "kind": "multi_part",
+   "parts": {
+    "tiLe": {
+     "kind": "named_numbers",
+     "values": {
+      "Messi": "77.4",
+      "Ronaldo": "84.6"
+     },
+     "unit": "%",
+     "unitOptional": true,
+     "title": "Tỉ lệ thành công (%), làm tròn hàng phần mười:",
+     "labels": {
+      "Messi": "Messi",
+      "Ronaldo": "Ronaldo"
+     }
+    },
+    "soSanh": {
+     "kind": "choice",
+     "values": [
+      "Cả hai đều cao hơn mức chung"
+     ],
+     "options": [
+      "Cả hai đều cao hơn mức chung",
+      "Cả hai đều thấp hơn mức chung",
+      "Messi thấp hơn, Ronaldo cao hơn"
+     ],
+     "title": "So với 75,57%:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E49.a": {
+   "kind": "multi_part",
+   "parts": {
+    "mac": {
+     "kind": "number",
+     "value": "324",
+     "title": "Số người mắc"
+    },
+    "khoi": {
+     "kind": "number",
+     "value": "263",
+     "title": "Số người khỏi"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E49.b": {
+   "kind": "multi_part",
+   "parts": {
+    "nuoc": {
+     "kind": "choice",
+     "values": [
+      "Singapore"
+     ],
+     "options": [
+      "Việt Nam",
+      "Singapore",
+      "Malaysia",
+      "Indonesia",
+      "Philippines",
+      "Thái Lan"
+     ],
+     "title": "Nước:",
+     "multi": false
+    },
+    "so": {
+     "kind": "number",
+     "value": "28794",
+     "title": "Số ca mắc"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E49.c": {
+   "kind": "multi_part",
+   "parts": {
+    "cao": {
+     "kind": "choice",
+     "values": [
+      "Thái Lan"
+     ],
+     "options": [
+      "Việt Nam",
+      "Singapore",
+      "Malaysia",
+      "Indonesia",
+      "Philippines",
+      "Thái Lan"
+     ],
+     "title": "Tỉ lệ khỏi cao nhất:",
+     "multi": false
+    },
+    "thap": {
+     "kind": "choice",
+     "values": [
+      "Philippines"
+     ],
+     "options": [
+      "Việt Nam",
+      "Singapore",
+      "Malaysia",
+      "Indonesia",
+      "Philippines",
+      "Thái Lan"
+     ],
+     "title": "Tỉ lệ khỏi thấp nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E50.a": {
+   "kind": "choice",
+   "values": [
+    "Biểu đồ cột"
+   ],
+   "options": [
+    "Biểu đồ tranh",
+    "Biểu đồ cột",
+    "Biểu đồ cột kép"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E50.b": {
+   "kind": "choice",
+   "values": [
+    "Phòng học"
+   ],
+   "options": [
+    "Phòng khách",
+    "Phòng học",
+    "Phòng ngủ",
+    "Địa điểm khác"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E51.a": {
+   "kind": "notebook",
+   "mode": "notebook",
+   "note": "Làm vào vở; học sinh và phụ huynh kiểm tra trên vở thật (người dùng duyệt 2026-12-03). App hiện đề và lời giải mẫu, không chấm.",
+   "method": "notebook",
+   "stepGrading": "parent_review",
+   "maxScore": 0
+  },
+  "T6.V2.C09.OT9.E51.b": {
+   "kind": "choice",
+   "values": [
+    "Biểu đồ cột kép"
+   ],
+   "options": [
+    "Biểu đồ tranh",
+    "Biểu đồ cột",
+    "Biểu đồ cột kép"
+   ],
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E51.c": {
+   "kind": "multi_part",
+   "parts": {
+    "chung": {
+     "kind": "choice",
+     "values": [
+      "Cam"
+     ],
+     "options": [
+      "Táo",
+      "Cam",
+      "Bưởi",
+      "Nho",
+      "Loại khác"
+     ],
+     "title": "Cả lớp thích nhất:",
+     "multi": false
+    },
+    "nam": {
+     "kind": "choice",
+     "values": [
+      "Nho"
+     ],
+     "options": [
+      "Táo",
+      "Cam",
+      "Bưởi",
+      "Nho",
+      "Loại khác"
+     ],
+     "title": "Nam thích nhất:",
+     "multi": false
+    },
+    "nu": {
+     "kind": "choice",
+     "values": [
+      "Táo"
+     ],
+     "options": [
+      "Táo",
+      "Cam",
+      "Bưởi",
+      "Nho",
+      "Loại khác"
+     ],
+     "title": "Nữ thích nhất:",
+     "multi": false
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E52.a": {
+   "kind": "choice",
+   "values": [
+    "Thu thập từ Internet, sách báo"
+   ],
+   "options": [
+    "Thu thập từ Internet, sách báo",
+    "Phỏng vấn (lập bảng hỏi)",
+    "Quan sát",
+    "Làm thí nghiệm"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E52.b": {
+   "kind": "choice",
+   "values": [
+    "Phỏng vấn (lập bảng hỏi)"
+   ],
+   "options": [
+    "Thu thập từ Internet, sách báo",
+    "Phỏng vấn (lập bảng hỏi)",
+    "Quan sát",
+    "Làm thí nghiệm"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E52.c": {
+   "kind": "choice",
+   "values": [
+    "Quan sát"
+   ],
+   "options": [
+    "Thu thập từ Internet, sách báo",
+    "Phỏng vấn (lập bảng hỏi)",
+    "Quan sát",
+    "Làm thí nghiệm"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E53.a": {
+   "kind": "choice_set",
+   "values": [
+    "Xanh",
+    "Vàng",
+    "Đỏ"
+   ],
+   "options": [
+    "Xanh",
+    "Vàng",
+    "Đỏ",
+    "Trắng"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E53.b": {
+   "kind": "experiment",
+   "bag": {
+    "Xanh": 2,
+    "Vàng": 4,
+    "Đỏ": 1
+   },
+   "draws": 20,
+   "replace": true,
+   "tasks": [
+    "table",
+    "chart",
+    "mostLeast",
+    "prob"
+   ],
+   "mode": "in_app",
+   "note": "App mô phỏng túi bóng: học sinh bấm lấy 20 lần (có trả lại). Câu b–e chấm theo chính kết quả học sinh rút được.",
+   "method": "own_data",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E54": {
+   "kind": "notebook",
+   "mode": "notebook",
+   "note": "Làm vào vở; học sinh và phụ huynh kiểm tra trên vở thật (người dùng duyệt 2026-12-03). App hiện đề và lời giải mẫu, không chấm.",
+   "method": "notebook",
+   "stepGrading": "none",
+   "maxScore": 0
+  },
+  "T6.V2.C09.OT9.E55.a": {
+   "kind": "named_numbers",
+   "values": {
+    "Ha": "17/30",
+    "Hoa": "13/30"
+   },
+   "note": "Nhập phân số hoặc số thập phân (ví dụ 11/20 hoặc 0,55).",
+   "method": "named_values",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E55.b": {
+   "kind": "bar_chart",
+   "categories": [
+    "Hà",
+    "Hoà"
+   ],
+   "series": [
+    {
+     "name": "Số ván thắng",
+     "values": [
+      17,
+      13
+     ]
+    }
+   ],
+   "axis": {
+    "max": 20,
+    "step": 2,
+    "snap": 1
+   },
+   "title": "Số ván thắng",
+   "xLabel": "Người chơi",
+   "yLabel": "Số ván thắng",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.L40.E26.bd": {
+   "kind": "bar_chart",
+   "categories": [
+    "Phòng bếp",
+    "Phòng khách",
+    "Phòng ngủ",
+    "Không gian khác"
+   ],
+   "series": [
+    {
+     "name": "Số bạn",
+     "values": [
+      9,
+      21,
+      15,
+      6
+     ]
+    }
+   ],
+   "axis": {
+    "max": 24,
+    "step": 3,
+    "snap": 1
+   },
+   "title": "Chỗ yêu thích nhất trong nhà",
+   "xLabel": "Không gian",
+   "yLabel": "Số bạn",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E47.c": {
+   "kind": "bar_chart",
+   "categories": [
+    "Thân đứng",
+    "Thân leo",
+    "Thân bò"
+   ],
+   "series": [
+    {
+     "name": "Số lượng cây",
+     "values": [
+      6,
+      4,
+      2
+     ]
+    }
+   ],
+   "axis": {
+    "max": 7,
+    "step": 1,
+    "snap": 1
+   },
+   "title": "Số cây theo loại thân",
+   "xLabel": "Loại thân",
+   "yLabel": "Số lượng cây",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E50.bd": {
+   "kind": "bar_chart",
+   "categories": [
+    "Phòng khách",
+    "Phòng học",
+    "Phòng ngủ",
+    "Địa điểm khác"
+   ],
+   "series": [
+    {
+     "name": "Số học sinh",
+     "values": [
+      9,
+      21,
+      14,
+      6
+     ]
+    }
+   ],
+   "axis": {
+    "max": 24,
+    "step": 3,
+    "snap": 1
+   },
+   "title": "Địa điểm làm bài tập ở nhà",
+   "xLabel": "Địa điểm",
+   "yLabel": "Số học sinh",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C09.OT9.E51.bd": {
+   "kind": "bar_chart",
+   "categories": [
+    "Táo",
+    "Cam",
+    "Bưởi",
+    "Nho",
+    "Loại khác"
+   ],
+   "series": [
+    {
+     "name": "Nam",
+     "values": [
+      3,
+      6,
+      1,
+      7,
+      2
+     ]
+    },
+    {
+     "name": "Nữ",
+     "values": [
+      6,
+      5,
+      2,
+      3,
+      2
+     ]
+    }
+   ],
+   "axis": {
+    "max": 8,
+    "step": 1,
+    "snap": 1
+   },
+   "title": "Loại quả yêu thích của các bạn trong lớp",
+   "xLabel": "Loại quả",
+   "yLabel": "Số học sinh",
+   "mode": "in_app",
+   "method": "bar_heights",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  }
+ },
+ "testCases": {
+  "T6.V2.C09.L38.E01": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E02": [],
+  "T6.V2.C09.L38.E03.a": [
+   {
+    "answer": {
+     "value": "Làm thí nghiệm"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Quan sát"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E03.b": [
+   {
+    "answer": {
+     "value": "105",
+     "unit": "°C"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-105",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "106",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L38.E04.a": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E04.b": [
+   {
+    "answer": {
+     "value": "300",
+     "unit": "kg/m³"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-300",
+     "unit": "kg/m³"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "301",
+     "unit": "kg/m³"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "kg/m³"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L38.E05": [
+   {
+    "answer": {
+     "values": [
+      "(1)",
+      "(3)"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "(2)"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "(1)"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L38.E06.a": [
+   {
+    "answer": {
+     "value": "Thầy bói xem voi"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Sọ Dừa"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E06.b": [
+   {
+    "answer": {
+     "value": "đậu tương"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "xoan"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E07.a": [
+   {
+    "answer": {
+     "value": "Quan sát"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Làm thí nghiệm"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E07.b": [
+   {
+    "answer": {
+     "value": "Làm thí nghiệm"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Quan sát"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E07.c": [
+   {
+    "answer": {
+     "value": "Thu thập từ nguồn có sẵn (Internet, sách báo)"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Quan sát"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L38.E08": [
+   {
+    "answer": {
+     "parts": {
+      "vu": {
+       "value": "1326",
+       "unit": null
+      },
+      "tuVong": {
+       "value": "558",
+       "unit": null
+      },
+      "biThuong": {
+       "value": "1075",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "tuVong": {
+       "value": "558",
+       "unit": null
+      },
+      "biThuong": {
+       "value": "1075",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L38.E09": [
+   {
+    "answer": {
+     "values": [
+      "10",
+      "5",
+      "7",
+      "9",
+      "7",
+      "8",
+      "7",
+      "9",
+      "10",
+      "15"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "11",
+      "5",
+      "7",
+      "9",
+      "7",
+      "8",
+      "7",
+      "9",
+      "10",
+      "15"
+     ],
+     "unit": null
+    },
+    "expect": 0.9,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C09.L38.E10": [
+   {
+    "answer": {
+     "value": "Đọc sách, Xem ti vi, Xem ti vi, Chơi thể thao, Đọc sách, Hoạt động khác, Chơi thể thao, Chơi thể thao"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Đọc sách, Xem ti vi, Chơi thể thao, Hoạt động khác"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L39.E11": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "1",
+      "v,1": "2",
+      "v,2": "1",
+      "v,3": "2",
+      "v,4": "4",
+      "v,5": "2",
+      "v,6": "2"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "2",
+      "v,2": "1",
+      "v,3": "2",
+      "v,4": "4",
+      "v,5": "2",
+      "v,6": "2"
+     }
+    },
+    "expect": 0.8571428571428571,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L39.E12.a": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "7",
+      "v,1": "10",
+      "v,2": "5"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "10",
+      "v,2": "5"
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L39.E12.b": [
+   {
+    "answer": {
+     "parts": {
+      "nhieu": {
+       "values": [
+        "Bình"
+       ]
+      },
+      "it": {
+       "values": [
+        "An"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "it": {
+       "values": [
+        "An"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L39.E13.a": [
+   {
+    "answer": {
+     "value": "nghìn người"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "người"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L39.E13.b": [
+   {
+    "answer": {
+     "parts": {
+      "dong": {
+       "values": [
+        "Hà Nội"
+       ]
+      },
+      "it": {
+       "values": [
+        "Hà Giang"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "it": {
+       "values": [
+        "Hà Giang"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L39.E14.a": [
+   {
+    "answer": {
+     "parts": {
+      "nhieu": {
+       "values": [
+        "Toán"
+       ]
+      },
+      "it": {
+       "values": [
+        "Tin học",
+        "Lịch sử và Địa lí"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "it": {
+       "values": [
+        "Tin học",
+        "Lịch sử và Địa lí"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L39.E14.b": [
+   {
+    "answer": {
+     "value": "189",
+     "unit": "cuốn"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-189",
+     "unit": "cuốn"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "190",
+     "unit": "cuốn"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cuốn"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L39.E15.a": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "35",
+      "v,1": "5",
+      "v,2": "20",
+      "v,3": "7"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "5",
+      "v,2": "20",
+      "v,3": "7"
+     }
+    },
+    "expect": 0.75,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L39.E15.b": [
+   {
+    "answer": {
+     "value": "67",
+     "unit": "người"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-67",
+     "unit": "người"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "68",
+     "unit": "người"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "người"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L39.E15.c": [
+   {
+    "answer": {
+     "value": "Xe buýt"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Xe đạp"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L39.E16": [
+   {
+    "answer": {
+     "parts": {
+      "tong": {
+       "value": "110",
+       "unit": null
+      },
+      "ngay": {
+       "values": [
+        "Thứ Hai",
+        "Thứ Tư"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "ngay": {
+       "values": [
+        "Thứ Hai",
+        "Thứ Tư"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L39.E17.a": [
+   {
+    "answer": {
+     "parts": {
+      "chieuCao": {
+       "values": [
+        "cm"
+       ]
+      },
+      "canNang": {
+       "values": [
+        "kg"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "canNang": {
+       "values": [
+        "kg"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L39.E17.b": [],
+  "T6.V2.C09.L39.E18.a": [
+   {
+    "answer": {
+     "iconValue": 1,
+     "counts": [
+      24,
+      32,
+      8,
+      16,
+      40
+     ]
+    },
+    "expect": 1.0,
+    "why": "mỗi biểu tượng 1"
+   },
+   {
+    "answer": {
+     "iconValue": 2,
+     "counts": [
+      12,
+      16,
+      4,
+      8,
+      20
+     ]
+    },
+    "expect": 1.0,
+    "why": "mỗi biểu tượng 2"
+   },
+   {
+    "answer": {
+     "iconValue": 4,
+     "counts": [
+      6,
+      8,
+      2,
+      4,
+      10
+     ]
+    },
+    "expect": 1.0,
+    "why": "mỗi biểu tượng 4"
+   },
+   {
+    "answer": {
+     "iconValue": 8,
+     "counts": [
+      3,
+      4,
+      1,
+      2,
+      5
+     ]
+    },
+    "expect": 1.0,
+    "why": "mỗi biểu tượng 8"
+   },
+   {
+    "answer": {
+     "iconValue": 8,
+     "counts": [
+      4,
+      4,
+      1,
+      2,
+      5
+     ]
+    },
+    "expect": 0.8,
+    "why": "sai một hàng"
+   },
+   {
+    "answer": {
+     "iconValue": 5,
+     "counts": [
+      4,
+      6,
+      1,
+      3,
+      8
+     ]
+    },
+    "expect": 0.0,
+    "why": "giá trị biểu tượng không có trong lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L39.E18.b": [
+   {
+    "answer": {
+     "parts": {
+      "nhieu": {
+       "values": [
+        "Thứ Sáu"
+       ]
+      },
+      "it": {
+       "values": [
+        "Thứ Tư"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "it": {
+       "values": [
+        "Thứ Tư"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L40.E19.a": [
+   {
+    "answer": {
+     "parts": {
+      "cao": {
+       "values": [
+        "Đà Nẵng"
+       ]
+      },
+      "thap": {
+       "values": [
+        "Đà Lạt"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "thap": {
+       "values": [
+        "Đà Lạt"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L40.E19.b": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "26",
+      "v,1": "26.5",
+      "v,2": "27.3",
+      "v,3": "18.5"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "26.5",
+      "v,2": "27.3",
+      "v,3": "18.5"
+     }
+    },
+    "expect": 0.75,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E20.a": [
+   {
+    "answer": {
+     "value": "40",
+     "unit": "học sinh"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-40",
+     "unit": "học sinh"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "41",
+     "unit": "học sinh"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "học sinh"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L40.E20.b": [
+   {
+    "answer": {
+     "series": [
+      [
+       "5",
+       "12",
+       "6",
+       "8",
+       "9"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "6",
+       "12",
+       "6",
+       "8",
+       "9"
+      ]
+     ]
+    },
+    "expect": 0.8,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.L40.E21.a": [
+   {
+    "answer": {
+     "value": "Tổng lượng mưa của Hà Nội các năm 2015–2019"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Nhiệt độ của Hà Nội các năm 2015–2019"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L40.E21.b": [
+   {
+    "answer": {
+     "value": "mm"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L40.E21.c": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "1520",
+      "v,1": "1631",
+      "v,2": "1858",
+      "v,3": "1695",
+      "v,4": "1311"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "1631",
+      "v,2": "1858",
+      "v,3": "1695",
+      "v,4": "1311"
+     }
+    },
+    "expect": 0.8,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E22.a": [
+   {
+    "answer": {
+     "value": "1475",
+     "unit": "triệu lượt"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1475",
+     "unit": "triệu lượt"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "1476",
+     "unit": "triệu lượt"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "triệu lượt"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L40.E22.b": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "540",
+      "v,1": "1448",
+      "v,2": "1475",
+      "v,3": "324"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "1448",
+      "v,2": "1475",
+      "v,3": "324"
+     }
+    },
+    "expect": 0.75,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E23.a": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "500",
+      "v,1": "600",
+      "v,2": "300",
+      "v,3": "500"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "600",
+      "v,2": "300",
+      "v,3": "500"
+     }
+    },
+    "expect": 0.75,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E23.b": [
+   {
+    "answer": {
+     "series": [
+      [
+       "500",
+       "600",
+       "300",
+       "500"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "600",
+       "600",
+       "300",
+       "500"
+      ]
+     ]
+    },
+    "expect": 0.75,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.L40.E24.a": [
+   {
+    "answer": {
+     "values": [
+      "Xanh da trời",
+      "Da cam",
+      "Hồng"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Đỏ"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Xanh da trời",
+      "Da cam"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L40.E24.b": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "2",
+      "v,1": "6",
+      "v,2": "1",
+      "v,3": "2",
+      "v,4": "5",
+      "v,5": "4"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "6",
+      "v,2": "1",
+      "v,3": "2",
+      "v,4": "5",
+      "v,5": "4"
+     }
+    },
+    "expect": 0.8333333333333334,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E25": [
+   {
+    "answer": {
+     "series": [
+      [
+       "8.5",
+       "2",
+       "8",
+       "2",
+       "3"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "9",
+       "2",
+       "8",
+       "2",
+       "3"
+      ]
+     ]
+    },
+    "expect": 0.8,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.L40.E26": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "9",
+      "v,1": "21",
+      "v,2": "15",
+      "v,3": "6"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "21",
+      "v,2": "15",
+      "v,3": "6"
+     }
+    },
+    "expect": 0.75,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L40.E27.a": [
+   {
+    "answer": {
+     "value": "1700",
+     "unit": "vé"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1700",
+     "unit": "vé"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "1701",
+     "unit": "vé"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "vé"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L40.E27.b": [
+   {
+    "answer": {
+     "value": "355000000",
+     "unit": "đồng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-355000000",
+     "unit": "đồng"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "355000001",
+     "unit": "đồng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "đồng"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L40.E27.c": [
+   {
+    "answer": {
+     "value": "85",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-85",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "86",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L41.E28.a": [
+   {
+    "answer": {
+     "series": [
+      [
+       "25",
+       "18",
+       "12",
+       "20",
+       "35"
+      ],
+      [
+       "15",
+       "10",
+       "5",
+       "5",
+       "15"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "26",
+       "18",
+       "12",
+       "20",
+       "35"
+      ],
+      [
+       "15",
+       "10",
+       "5",
+       "5",
+       "15"
+      ]
+     ]
+    },
+    "expect": 0.9,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.L41.E28.b": [
+   {
+    "answer": {
+     "value": "Truyện tranh thiếu nhi"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Truyện đọc thiếu nhi"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L41.E29.a": [
+   {
+    "answer": {
+     "value": "2015"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "2012"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L41.E29.b": [
+   {
+    "answer": {
+     "values": [
+      "2014",
+      "2015"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "2012"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "2014"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L41.E29.c": [
+   {
+    "answer": {
+     "values": [
+      "2012",
+      "2013"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "2014"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "2012"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L41.E30.a": [
+   {
+    "answer": {
+     "parts": {
+      "tong": {
+       "value": "8093000",
+       "unit": null
+      },
+      "thanhThi": {
+       "value": "4000000",
+       "unit": null
+      },
+      "nongThon": {
+       "value": "4093000",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "thanhThi": {
+       "value": "4000000",
+       "unit": null
+      },
+      "nongThon": {
+       "value": "4093000",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L41.E30.b": [
+   {
+    "answer": {
+     "parts": {
+      "soLuong": {
+       "value": "5",
+       "unit": null
+      },
+      "ten": {
+       "values": [
+        "Hà Nội",
+        "Hải Phòng",
+        "Hưng Yên",
+        "Hà Giang",
+        "Bắc Kạn"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "ten": {
+       "values": [
+        "Hà Nội",
+        "Hải Phòng",
+        "Hưng Yên",
+        "Hà Giang",
+        "Bắc Kạn"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L41.E30.c": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "8093",
+      "v,1": "2033",
+      "v,2": "1256",
+      "v,3": "858",
+      "v,4": "315",
+      "v,5": "1142"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "2033",
+      "v,2": "1256",
+      "v,3": "858",
+      "v,4": "315",
+      "v,5": "1142"
+     }
+    },
+    "expect": 0.8333333333333334,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.L41.E31.a": [
+   {
+    "answer": {
+     "values": [
+      "Philippines",
+      "Việt Nam",
+      "Thái Lan"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Indonesia"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Philippines",
+      "Việt Nam"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L41.E31.b": [
+   {
+    "answer": {
+     "values": [
+      "385",
+      "316",
+      "286",
+      "266",
+      "184",
+      "168",
+      "73",
+      "46",
+      "33",
+      "13",
+      "6"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng thứ tự"
+   },
+   {
+    "answer": {
+     "values": [
+      "6",
+      "13",
+      "33",
+      "46",
+      "73",
+      "168",
+      "184",
+      "266",
+      "286",
+      "316",
+      "385"
+     ]
+    },
+    "expect": 0.0,
+    "why": "thứ tự ngược"
+   }
+  ],
+  "T6.V2.C09.L41.E31.c": [
+   {
+    "answer": {
+     "value": "2",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L41.E31.d": [
+   {
+    "answer": {
+     "value": "3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L41.E32.a": [
+   {
+    "answer": {
+     "parts": {
+      "ngang": {
+       "values": [
+        "Quốc gia"
+       ]
+      },
+      "dung": {
+       "values": [
+        "Cân nặng (kg)"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "dung": {
+       "values": [
+        "Cân nặng (kg)"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L41.E32.b": [
+   {
+    "answer": {
+     "parts": {
+      "gt": {
+       "values": {
+        "A": "61.2",
+        "B": "63.3",
+        "C": "64.4",
+        "D": "61.4"
+       },
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {}
+    },
+    "expect": 0.0,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L42.E33.a": [
+   {
+    "answer": {
+     "values": [
+      "Bút chì",
+      "Bút bi xanh",
+      "Bút bi đen"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Bút bi đỏ"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Bút chì",
+      "Bút bi xanh"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L42.E33.b": [
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L42.E34.a": [
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L42.E34.b": [
+   {
+    "answer": {
+     "values": [
+      "Tổ 1",
+      "Tổ 2",
+      "Tổ 3"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Tổ 4"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Tổ 1",
+      "Tổ 2"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L42.E34.c": [
+   {
+    "answer": {
+     "value": "Chưa chắc đúng"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Đúng"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L42.E34.d": [
+   {
+    "answer": {
+     "values": [
+      "Hoà",
+      "Bình",
+      "Chi"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "An"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Hoà",
+      "Bình"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L42.E35.a": [
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L42.E35.b": [],
+  "T6.V2.C09.L42.E36.a": [
+   {
+    "answer": {
+     "values": [
+      2,
+      3,
+      5
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      2,
+      3
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C09.L42.E36.b": [
+   {
+    "answer": {
+     "values": [
+      1,
+      2,
+      4,
+      6
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      1,
+      2,
+      4
+     ]
+    },
+    "expect": 0.75,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      1,
+      2,
+      4,
+      6,
+      7
+     ]
+    },
+    "expect": 0.75,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C09.L42.E37.a": [
+   {
+    "answer": {
+     "values": [
+      "Truyện cười",
+      "Sách kĩ năng sống",
+      "Hộp bút"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Đồ chơi"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Truyện cười",
+      "Sách kĩ năng sống"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L42.E37.b": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.L42.E37.c": [
+   {
+    "answer": {
+     "values": [
+      "Sách kĩ năng sống",
+      "Hộp bút"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Truyện cười"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Sách kĩ năng sống"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.L42.E38": [
+   {
+    "answer": {
+     "value": "6",
+     "unit": "cặp"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-6",
+     "unit": "cặp"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7",
+     "unit": "cặp"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cặp"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L42.E39": [
+   {
+    "answer": {
+     "value": "6",
+     "unit": "đoạn"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-6",
+     "unit": "đoạn"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7",
+     "unit": "đoạn"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "đoạn"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L42.E40.a": [
+   {
+    "answer": {
+     "values": [
+      2,
+      3,
+      4
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      2,
+      3
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C09.L42.E40.b": [
+   {
+    "answer": {
+     "value": "8",
+     "unit": "ô"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8",
+     "unit": "ô"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "9",
+     "unit": "ô"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "ô"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L43.E41.a": [
+   {
+    "answer": {
+     "values": {
+      "Buffon": "11/20",
+      "Pearson": "1/2"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "Buffon": "0.65",
+      "Pearson": "1/2"
+     },
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C09.L43.E41.b": [
+   {
+    "answer": {
+     "parts": {
+      "tung": {
+       "value": "280000",
+       "unit": null
+      },
+      "sap": {
+       "value": "142000",
+       "unit": null
+      },
+      "xs": {
+       "value": "71/140",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "sap": {
+       "value": "142000",
+       "unit": null
+      },
+      "xs": {
+       "value": "71/140",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.L43.E42": [
+   {
+    "answer": {
+     "value": "37/50",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-0.74",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0.84",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L43.E43": [
+   {
+    "answer": {
+     "values": [
+      "4/25",
+      "1/5",
+      "4/25",
+      "3/25"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "0.26",
+      "1/5",
+      "4/25",
+      "3/25"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C09.L43.E44": [
+   {
+    "answer": {
+     "value": "3/10",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-0.3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0.4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.L43.E45": [
+   {
+    "answer": {
+     "value": "17/30",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-0.5666666666666666666666666666666666666667",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0.6666666666666666666666666666666666666667",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "0.567",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.57",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.OT9.TN1": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.TN2": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.TN3": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.TN4": [
+   {
+    "answer": {
+     "values": [
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.TN5": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.TN6": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E46.a": [
+   {
+    "answer": {
+     "value": "2007.8",
+     "unit": "mm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2007.8",
+     "unit": "mm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "2007.9",
+     "unit": "mm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "2007,8",
+     "unit": "mm"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "mm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C09.OT9.E46.b": [
+   {
+    "answer": {
+     "parts": {
+      "thang": {
+       "values": [
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10"
+       ]
+      },
+      "tong": {
+       "value": "1791.6",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "tong": {
+       "value": "1791.6",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E46.c": [
+   {
+    "answer": {
+     "parts": {
+      "thang": {
+       "values": [
+        "T11",
+        "T12",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+       ]
+      },
+      "tong": {
+       "value": "216.2",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "tong": {
+       "value": "216.2",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E47.a": [
+   {
+    "answer": {
+     "parts": {
+      "dung": {
+       "values": [
+        "Ổi",
+        "Nhãn",
+        "Bưởi",
+        "Đa",
+        "Dừa",
+        "Cỏ mần trầu"
+       ]
+      },
+      "leo": {
+       "values": [
+        "Mướp",
+        "Đậu ván",
+        "Đậu Hà Lan",
+        "Trầu không"
+       ]
+      },
+      "bo": {
+       "values": [
+        "Bí ngô",
+        "Rau má"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "leo": {
+       "values": [
+        "Mướp",
+        "Đậu ván",
+        "Đậu Hà Lan",
+        "Trầu không"
+       ]
+      },
+      "bo": {
+       "values": [
+        "Bí ngô",
+        "Rau má"
+       ]
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E47.b": [
+   {
+    "answer": {
+     "cells": {
+      "v,0": "6",
+      "v,1": "4",
+      "v,2": "2"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "v,1": "4",
+      "v,2": "2"
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C09.OT9.E48.a": [
+   {
+    "answer": {
+     "series": [
+      [
+       "89",
+       "121"
+      ],
+      [
+       "26",
+       "22"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "90",
+       "121"
+      ],
+      [
+       "26",
+       "22"
+      ]
+     ]
+    },
+    "expect": 0.75,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.OT9.E48.b": [
+   {
+    "answer": {
+     "parts": {
+      "tiLe": {
+       "values": {
+        "Messi": "77.4",
+        "Ronaldo": "84.6"
+       },
+       "unit": "%"
+      },
+      "soSanh": {
+       "values": [
+        "Cả hai đều cao hơn mức chung"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "soSanh": {
+       "values": [
+        "Cả hai đều cao hơn mức chung"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E49.a": [
+   {
+    "answer": {
+     "parts": {
+      "mac": {
+       "value": "324",
+       "unit": null
+      },
+      "khoi": {
+       "value": "263",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "khoi": {
+       "value": "263",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E49.b": [
+   {
+    "answer": {
+     "parts": {
+      "nuoc": {
+       "values": [
+        "Singapore"
+       ]
+      },
+      "so": {
+       "value": "28794",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "so": {
+       "value": "28794",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E49.c": [
+   {
+    "answer": {
+     "parts": {
+      "cao": {
+       "values": [
+        "Thái Lan"
+       ]
+      },
+      "thap": {
+       "values": [
+        "Philippines"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "thap": {
+       "values": [
+        "Philippines"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E50.a": [
+   {
+    "answer": {
+     "value": "Biểu đồ cột"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Biểu đồ tranh"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E50.b": [
+   {
+    "answer": {
+     "value": "Phòng học"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Phòng khách"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E51.a": [],
+  "T6.V2.C09.OT9.E51.b": [
+   {
+    "answer": {
+     "value": "Biểu đồ cột kép"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Biểu đồ tranh"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E51.c": [
+   {
+    "answer": {
+     "parts": {
+      "chung": {
+       "values": [
+        "Cam"
+       ]
+      },
+      "nam": {
+       "values": [
+        "Nho"
+       ]
+      },
+      "nu": {
+       "values": [
+        "Táo"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "nam": {
+       "values": [
+        "Nho"
+       ]
+      },
+      "nu": {
+       "values": [
+        "Táo"
+       ]
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C09.OT9.E52.a": [
+   {
+    "answer": {
+     "value": "Thu thập từ Internet, sách báo"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Phỏng vấn (lập bảng hỏi)"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E52.b": [
+   {
+    "answer": {
+     "value": "Phỏng vấn (lập bảng hỏi)"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Thu thập từ Internet, sách báo"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E52.c": [
+   {
+    "answer": {
+     "value": "Quan sát"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Thu thập từ Internet, sách báo"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C09.OT9.E53.a": [
+   {
+    "answer": {
+     "values": [
+      "Xanh",
+      "Vàng",
+      "Đỏ"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "Trắng"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "Xanh",
+      "Vàng"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C09.OT9.E53.b": [
+   {
+    "answer": {
+     "draws": [
+      "Xanh",
+      "Vàng",
+      "Đỏ",
+      "Đỏ",
+      "Đỏ",
+      "Xanh",
+      "Vàng",
+      "Xanh",
+      "Vàng",
+      "Đỏ",
+      "Vàng",
+      "Vàng",
+      "Vàng",
+      "Vàng",
+      "Đỏ",
+      "Xanh",
+      "Xanh",
+      "Vàng",
+      "Xanh",
+      "Đỏ"
+     ],
+     "table": {
+      "Xanh": "6",
+      "Vàng": "8",
+      "Đỏ": "6"
+     },
+     "chart": [
+      "6",
+      "8",
+      "6"
+     ],
+     "most": [
+      "Vàng"
+     ],
+     "least": [
+      "Xanh",
+      "Đỏ"
+     ],
+     "prob": {
+      "Xanh": "6/20",
+      "Vàng": "8/20",
+      "Đỏ": "6/20"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng theo dữ liệu tự rút"
+   },
+   {
+    "answer": {
+     "draws": [
+      "Xanh",
+      "Vàng",
+      "Đỏ",
+      "Đỏ",
+      "Đỏ",
+      "Xanh",
+      "Vàng",
+      "Xanh",
+      "Vàng",
+      "Đỏ",
+      "Vàng",
+      "Vàng",
+      "Vàng",
+      "Vàng",
+      "Đỏ",
+      "Xanh",
+      "Xanh",
+      "Vàng",
+      "Xanh",
+      "Đỏ"
+     ],
+     "table": {
+      "Xanh": "6",
+      "Vàng": "8",
+      "Đỏ": "6"
+     },
+     "chart": [
+      "6",
+      "8",
+      "6"
+     ],
+     "most": [
+      "Vàng"
+     ],
+     "least": [
+      "Xanh",
+      "Đỏ"
+     ],
+     "prob": {
+      "Xanh": "1/3",
+      "Vàng": "1/3",
+      "Đỏ": "1/3"
+     }
+    },
+    "expect": 0.75,
+    "why": "sai xác suất"
+   },
+   {
+    "answer": {
+     "draws": [
+      "Xanh",
+      "Vàng",
+      "Đỏ",
+      "Đỏ",
+      "Đỏ"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chưa rút đủ"
+   }
+  ],
+  "T6.V2.C09.OT9.E54": [],
+  "T6.V2.C09.OT9.E55.a": [
+   {
+    "answer": {
+     "values": {
+      "Ha": "17/30",
+      "Hoa": "13/30"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "Ha": "0.6666666666666666666666666666666666666667",
+      "Hoa": "13/30"
+     },
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C09.OT9.E55.b": [
+   {
+    "answer": {
+     "series": [
+      [
+       "17",
+       "13"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "18",
+       "13"
+      ]
+     ]
+    },
+    "expect": 0.5,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.L40.E26.bd": [
+   {
+    "answer": {
+     "series": [
+      [
+       "9",
+       "21",
+       "15",
+       "6"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "10",
+       "21",
+       "15",
+       "6"
+      ]
+     ]
+    },
+    "expect": 0.75,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.OT9.E47.c": [
+   {
+    "answer": {
+     "series": [
+      [
+       "6",
+       "4",
+       "2"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "7",
+       "4",
+       "2"
+      ]
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.OT9.E50.bd": [
+   {
+    "answer": {
+     "series": [
+      [
+       "9",
+       "21",
+       "14",
+       "6"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "10",
+       "21",
+       "14",
+       "6"
+      ]
+     ]
+    },
+    "expect": 0.75,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ],
+  "T6.V2.C09.OT9.E51.bd": [
+   {
+    "answer": {
+     "series": [
+      [
+       "3",
+       "6",
+       "1",
+       "7",
+       "2"
+      ],
+      [
+       "6",
+       "5",
+       "2",
+       "3",
+       "2"
+      ]
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng mọi cột"
+   },
+   {
+    "answer": {
+     "series": [
+      [
+       "4",
+       "6",
+       "1",
+       "7",
+       "2"
+      ],
+      [
+       "6",
+       "5",
+       "2",
+       "3",
+       "2"
+      ]
+     ]
+    },
+    "expect": 0.9,
+    "why": "sai một cột"
+   },
+   {
+    "answer": {
+     "series": []
+    },
+    "expect": 0.0,
+    "why": "chưa kéo cột"
+   }
+  ]
+ }
+}

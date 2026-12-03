@@ -23,6 +23,11 @@ import kotlinx.serialization.json.jsonPrimitive
 @Serializable data class EqLine(val key: String, val left: String)
 @Serializable data class MultiPart(val key: String, val title: String, val input: InputSpec)
 
+@Serializable data class Axis(val max: Int, val step: Int = 1, val snap: Int = 1)
+@Serializable data class GeoCanvas(val cols: Int = 14, val rows: Int = 9, val unit: String = "cm", val snapToGrid: Boolean = true, val snapToIntersections: Boolean = true)
+@Serializable data class GeoObject(val type: String, val name: String? = null, val p: List<Double>, val q: List<Double>)
+@Serializable data class GeoGiven(val points: Map<String, List<Double>> = emptyMap(), val objects: List<GeoObject> = emptyList(), val locked: Boolean = true)
+
 /** Gợi ý giao diện nhập cho một câu (do công cụ đóng gói nội dung sinh ra). */
 @Serializable data class InputSpec(
     val type: String,                       // value | values | named | compare | choice | table | pyramid | equations | multi
@@ -41,6 +46,15 @@ import kotlinx.serialization.json.jsonPrimitive
     val rowsBottomUp: List<List<Cell>>? = null,
     val lines: List<EqLine>? = null,
     val parts: List<MultiPart>? = null,
+    // ---- Bài làm trực tiếp trên app (Chương VIII–IX) ----
+    val categories: List<String>? = null,      // bar_chart, pictogram
+    val series: List<String>? = null,          // bar_chart: tên chú giải (2 tên = cột kép)
+    val axis: Axis? = null,
+    val title: String? = null, val xLabel: String? = null, val yLabel: String? = null,
+    val iconValueOptions: List<Int>? = null, val icon: String? = null,   // pictogram
+    val bag: Map<String, Int>? = null, val draws: Int = 0, val replace: Boolean = true, val tasks: List<String>? = null, // experiment
+    val canvas: GeoCanvas? = null, val tools: List<String>? = null, val given: GeoGiven? = null,                  // geo
+    val note: String? = null,                  // notebook
 ) {
     fun labelList(): List<String>? = (labels as? kotlinx.serialization.json.JsonArray)?.map { it.jsonPrimitive.content }
     fun labelMap(): Map<String, String>? = (labels as? JsonObject)?.mapValues { it.value.jsonPrimitive.content }
