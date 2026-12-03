@@ -1,0 +1,4250 @@
+{
+ "packageId": "T6.V2.C07",
+ "schemaVersion": 1,
+ "generated": "2026-12-03",
+ "mathMarkup": "Văn bản dùng $...$ cho công thức (LaTeX rút gọn: \\frac, \\cdot, \\left/\\right, ^). Số thập phân viết dấu phẩy.",
+ "scoring": {
+  "maxPerItem": 1,
+  "notSimplified": 0.5,
+  "missingUnit": "x0.75",
+  "notLCD": 0.75,
+  "notCommonDen": 0.25,
+  "cells": "tỉ lệ ô đúng",
+  "choiceSet": "(đúng − sai)/số đáp án đúng, không âm",
+  "steps": "parent_review: lời giải từng bước lưu lại để phụ huynh xem, điểm tự động chỉ chấm đáp số"
+ },
+ "rules": {
+  "T6.V2.C07.L28.E01.a": {
+   "kind": "fraction_list",
+   "values": [
+    "0.035",
+    "-17.5",
+    "-2.71",
+    "192.89"
+   ],
+   "ordered": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E01.b": {
+   "kind": "fraction_list",
+   "values": [
+    "-0.035",
+    "17.5",
+    "2.71",
+    "-192.89"
+   ],
+   "ordered": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E02.a": {
+   "kind": "fraction_list",
+   "values": [
+    "215/100",
+    "-8965/1000",
+    "-1205/100",
+    "25/1000"
+   ],
+   "ordered": true,
+   "note": "Chấm theo giá trị; dạng phân số thập phân xem ở lời giải.",
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E02.b": {
+   "kind": "fraction_list",
+   "values": [
+    "3.75",
+    "-0.125",
+    "-0.225",
+    "-0.136"
+   ],
+   "ordered": true,
+   "note": "Học sinh điền số thập phân; phân số thập phân xem ở lời giải.",
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E03.a": {
+   "kind": "compare",
+   "value": ">",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E03.b": {
+   "kind": "compare",
+   "value": "<",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E03.c": {
+   "kind": "compare",
+   "value": "<",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E04": {
+   "kind": "number_set",
+   "values": [
+    255,
+    256,
+    257,
+    258,
+    259
+   ],
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E05.a": {
+   "kind": "fraction_list",
+   "values": [
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6"
+   ],
+   "ordered": true,
+   "note": "Điền theo thứ tự tăng dần.",
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E05.b": {
+   "kind": "fraction_list",
+   "values": [
+    "-5.8",
+    "-5.7",
+    "-5.6",
+    "-5.5"
+   ],
+   "ordered": true,
+   "note": "Điền theo thứ tự tăng dần.",
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E06": {
+   "kind": "ordering",
+   "values": [
+    "29.1",
+    "-3.7",
+    "-6.0",
+    "-12.8",
+    "-13.0",
+    "-13.9",
+    "-14.5",
+    "-15.8",
+    "-20.6",
+    "-20.8",
+    "-21.5"
+   ],
+   "note": "Học sinh điền các mức tăng trưởng (%) theo thứ tự từ cao đến thấp; tên quốc gia xem ở lời giải.",
+   "method": "ordered_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L28.E07": {
+   "kind": "number_set",
+   "values": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "note": "Mỗi cặp (a; b) nhập thành số có hai chữ số ab, ví dụ cặp (3; 0) nhập là 30.",
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.a": {
+   "kind": "number",
+   "value": "-44.18",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.b": {
+   "kind": "number",
+   "value": "-15.95",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.c": {
+   "kind": "number",
+   "value": "5.38",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.d": {
+   "kind": "number",
+   "value": "-98.7",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.e": {
+   "kind": "number",
+   "value": "24.59",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E08.f": {
+   "kind": "number",
+   "value": "-94.69",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.a": {
+   "kind": "number",
+   "value": "-144.73",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.b": {
+   "kind": "number",
+   "value": "-15.66",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.c": {
+   "kind": "number",
+   "value": "0.6825",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.d": {
+   "kind": "number",
+   "value": "-2.37",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.e": {
+   "kind": "number",
+   "value": "3.15",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E09.f": {
+   "kind": "number",
+   "value": "-18.7",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E10.a": {
+   "kind": "number",
+   "value": "-0.325",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E10.b": {
+   "kind": "number",
+   "value": "4512",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E10.c": {
+   "kind": "number",
+   "value": "-23.78",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E10.d": {
+   "kind": "number",
+   "value": "-1.2503",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E11.a": {
+   "kind": "number",
+   "value": "5.6",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E11.b": {
+   "kind": "number",
+   "value": "5.63",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E12.a": {
+   "kind": "number",
+   "value": "10000",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E12.b": {
+   "kind": "number",
+   "value": "25",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E13.a": {
+   "kind": "number",
+   "value": "35.1",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E13.b": {
+   "kind": "number",
+   "value": "3.78",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E13.c": {
+   "kind": "number",
+   "value": "12.6",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E14": {
+   "kind": "number",
+   "value": "37.123",
+   "unit": "triệu thùng",
+   "acceptUnits": {
+    "thùng": "0.000001"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E15": {
+   "kind": "number",
+   "value": "175",
+   "unit": "túi",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E16.a": {
+   "kind": "number",
+   "value": "15",
+   "unit": "°C",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E16.b": {
+   "kind": "named_numbers",
+   "values": {
+    "cao": "17",
+    "thap": "7"
+   },
+   "unit": "°C",
+   "method": "named_values",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L29.E17": {
+   "kind": "named_numbers",
+   "values": {
+    "o1": "3",
+    "o2": "5",
+    "o3": "2"
+   },
+   "note": "o1: ô phần nguyên số hạng thứ nhất; o2: ô hàng phần trăm số hạng thứ nhất; o3: ô hàng phần mười của tổng.",
+   "method": "named_values",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E18.a": {
+   "kind": "number",
+   "value": "127.6",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E18.b": {
+   "kind": "number",
+   "value": "5123.76",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E18.c": {
+   "kind": "number",
+   "value": "21.6",
+   "note": "Sách ghi 21,600 (giữ đủ ba chữ số thập phân); 21,6 cùng giá trị.",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E18.d": {
+   "kind": "number",
+   "value": "5130",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E19": {
+   "kind": "multi_part",
+   "parts": {
+    "danhGia": {
+     "kind": "choice",
+     "values": [
+      "Sai"
+     ],
+     "options": [
+      "Đúng",
+      "Sai"
+     ]
+    },
+    "ketQua": {
+     "kind": "number",
+     "value": "41.2596"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E20": {
+   "kind": "named_numbers",
+   "values": {
+    "go": "17600",
+    "dien": "32000000",
+    "nuoc": "320000000",
+    "dau": "4800000"
+   },
+   "method": "named_values",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E21": {
+   "kind": "number",
+   "value": "58.214",
+   "unit": "ha",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E22": {
+   "kind": "number",
+   "value": "337",
+   "unit": "tỉ USD",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L30.E23": {
+   "kind": "number",
+   "value": "7701831",
+   "unit": "ha",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E24.a": {
+   "kind": "number",
+   "value": "125",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E24.b": {
+   "kind": "number",
+   "value": "85",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E24.c": {
+   "kind": "number",
+   "value": "1325",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E25.a": {
+   "kind": "number",
+   "value": "135",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E25.b": {
+   "kind": "number",
+   "value": "3.885",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E25.c": {
+   "kind": "number",
+   "value": "-1.4",
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E26": {
+   "kind": "number",
+   "value": "7.6989",
+   "unit": "triệu đồng",
+   "acceptUnits": {
+    "đồng": "0.000001"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E27": {
+   "kind": "number",
+   "value": "40",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E28": {
+   "kind": "number",
+   "value": "472.5",
+   "unit": "nghìn đồng",
+   "acceptUnits": {
+    "đồng": "0.001"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E29": {
+   "kind": "number",
+   "value": "35",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E30": {
+   "kind": "number",
+   "value": "299.75",
+   "unit": "cm³",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E31": {
+   "kind": "number",
+   "value": "2.325",
+   "unit": "kg",
+   "acceptUnits": {
+    "g": "0.001"
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E32": {
+   "kind": "number",
+   "value": "4.6552",
+   "unit": "m",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E33": {
+   "kind": "multi_part",
+   "parts": {
+    "cach": {
+     "kind": "choice",
+     "values": [
+      "Trả góp"
+     ],
+     "options": [
+      "Trả hết một lần",
+      "Trả góp"
+     ]
+    },
+    "tongTraGop": {
+     "kind": "number",
+     "value": "3344400",
+     "unit": "đồng"
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.L31.E34": {
+   "kind": "number",
+   "value": "21.25",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN1": {
+   "kind": "choice_set",
+   "values": [
+    "C"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN2": {
+   "kind": "choice_set",
+   "values": [
+    "C"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN3": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN4": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN5": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.TN6": {
+   "kind": "choice_set",
+   "values": [
+    "D"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E35.a": {
+   "kind": "ordering",
+   "values": [
+    "17.86",
+    "17.76",
+    "17.58",
+    "17.13",
+    "17.09",
+    "17.03",
+    "16.9",
+    "16.68",
+    "16.56",
+    "16.54"
+   ],
+   "note": "Học sinh điền thành tích (m) từ cao xuống thấp.",
+   "method": "ordered_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E35.b": {
+   "kind": "multi_part",
+   "parts": {
+    "vang": {
+     "kind": "choice",
+     "values": [
+      "Christian TAYLOR"
+     ],
+     "options": [
+      "Christian TAYLOR",
+      "Will CLAYE",
+      "Bin DONG",
+      "Shuo CAO",
+      "John MURILLO",
+      "Nelson EVORA",
+      "Troy DORIS",
+      "Lazaro MARTINEZ",
+      "Alberto ALVAREZ",
+      "Benjamin COMPAORE"
+     ]
+    },
+    "bac": {
+     "kind": "choice",
+     "values": [
+      "Will CLAYE"
+     ],
+     "options": [
+      "Christian TAYLOR",
+      "Will CLAYE",
+      "Bin DONG",
+      "Shuo CAO",
+      "John MURILLO",
+      "Nelson EVORA",
+      "Troy DORIS",
+      "Lazaro MARTINEZ",
+      "Alberto ALVAREZ",
+      "Benjamin COMPAORE"
+     ]
+    },
+    "dong": {
+     "kind": "choice",
+     "values": [
+      "Bin DONG"
+     ],
+     "options": [
+      "Christian TAYLOR",
+      "Will CLAYE",
+      "Bin DONG",
+      "Shuo CAO",
+      "John MURILLO",
+      "Nelson EVORA",
+      "Troy DORIS",
+      "Lazaro MARTINEZ",
+      "Alberto ALVAREZ",
+      "Benjamin COMPAORE"
+     ]
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E36.a": {
+   "kind": "compare",
+   "value": "<",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E36.b": {
+   "kind": "number",
+   "value": "0.291",
+   "approx": {
+    "accept": [
+     "0.291",
+     "0.292",
+     "0.293",
+     "0.294",
+     "0.295",
+     "0.296",
+     "0.297",
+     "0.298",
+     "0.299",
+     "0.2901",
+     "0.2905",
+     "0.2999"
+    ],
+    "note": "Có vô số đáp án đúng. App chấp nhận các số có ba chữ số thập phân 0,291–0,299 (và vài số bốn chữ số thường gặp); số khác cần phụ huynh xem."
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E36.c": {
+   "kind": "choice",
+   "values": [
+    "Có"
+   ],
+   "options": [
+    "Có",
+    "Không"
+   ],
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E37.a": {
+   "kind": "number",
+   "value": "73.54",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E37.b": {
+   "kind": "number",
+   "value": "15.35",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E37.c": {
+   "kind": "number",
+   "value": "3.79",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E37.d": {
+   "kind": "number",
+   "value": "-47.67",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E38.a": {
+   "kind": "number",
+   "value": "208.845",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E38.b": {
+   "kind": "number",
+   "value": "9.43",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E39.a": {
+   "kind": "number",
+   "value": "264.19",
+   "unit": "tỉ USD",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E39.b": {
+   "kind": "number",
+   "value": "58.04",
+   "unit": "tỉ USD",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E40.a": {
+   "kind": "number",
+   "value": "243.2",
+   "unit": "%",
+   "unitOptional": true,
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E40.b": {
+   "kind": "number",
+   "value": "214.9",
+   "unit": "tỉ USD",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E41": {
+   "kind": "named_numbers",
+   "values": {
+    "so2018": "4.1",
+    "so2017": "9.5"
+   },
+   "unit": "%",
+   "unitOptional": true,
+   "method": "named_values",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C07.OT7.E42": {
+   "kind": "named_numbers",
+   "values": {
+    "a": "2",
+    "b": "6",
+    "c": "1",
+    "d": "9"
+   },
+   "method": "named_values",
+   "stepGrading": "none",
+   "maxScore": 1
+  }
+ },
+ "testCases": {
+  "T6.V2.C07.L28.E01.a": [
+   {
+    "answer": {
+     "values": [
+      "0.035",
+      "-17.5",
+      "-2.71",
+      "192.89"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "0.135",
+      "-17.5",
+      "-2.71",
+      "192.89"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E01.b": [
+   {
+    "answer": {
+     "values": [
+      "-0.035",
+      "17.5",
+      "2.71",
+      "-192.89"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "0.065",
+      "17.5",
+      "2.71",
+      "-192.89"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E02.a": [
+   {
+    "answer": {
+     "values": [
+      "215/100",
+      "-8965/1000",
+      "-1205/100",
+      "25/1000"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "2.25",
+      "-8965/1000",
+      "-1205/100",
+      "25/1000"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E02.b": [
+   {
+    "answer": {
+     "values": [
+      "3.75",
+      "-0.125",
+      "-0.225",
+      "-0.136"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "3.85",
+      "-0.125",
+      "-0.225",
+      "-0.136"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E03.a": [
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C07.L28.E03.b": [
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C07.L28.E03.c": [
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C07.L28.E04": [
+   {
+    "answer": {
+     "values": [
+      255,
+      256,
+      257,
+      258,
+      259
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      255,
+      256,
+      257,
+      258
+     ]
+    },
+    "expect": 0.8,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      255,
+      256,
+      257,
+      258,
+      259,
+      260
+     ]
+    },
+    "expect": 0.8,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C07.L28.E05.a": [
+   {
+    "answer": {
+     "values": [
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "3.4",
+      "3.4",
+      "3.5",
+      "3.6"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E05.b": [
+   {
+    "answer": {
+     "values": [
+      "-5.8",
+      "-5.7",
+      "-5.6",
+      "-5.5"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "-5.7",
+      "-5.7",
+      "-5.6",
+      "-5.5"
+     ],
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một ý"
+   }
+  ],
+  "T6.V2.C07.L28.E06": [
+   {
+    "answer": {
+     "values": [
+      "29.1",
+      "-3.7",
+      "-6.0",
+      "-12.8",
+      "-13.0",
+      "-13.9",
+      "-14.5",
+      "-15.8",
+      "-20.6",
+      "-20.8",
+      "-21.5"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng thứ tự"
+   },
+   {
+    "answer": {
+     "values": [
+      "-21.5",
+      "-20.8",
+      "-20.6",
+      "-15.8",
+      "-14.5",
+      "-13.9",
+      "-13.0",
+      "-12.8",
+      "-6.0",
+      "-3.7",
+      "29.1"
+     ]
+    },
+    "expect": 0.0,
+    "why": "thứ tự ngược"
+   }
+  ],
+  "T6.V2.C07.L28.E07": [
+   {
+    "answer": {
+     "values": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    },
+    "expect": 0.9166666666666666,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    "expect": 0.9166666666666666,
+    "why": "thừa một số sai"
+   }
+  ],
+  "T6.V2.C07.L29.E08.a": [
+   {
+    "answer": {
+     "value": "-44.18",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "44.18",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-44.08",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-44,18",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E08.b": [
+   {
+    "answer": {
+     "value": "-15.95",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "15.95",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-15.85",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-15,95",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E08.c": [
+   {
+    "answer": {
+     "value": "5.38",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5.38",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5.48",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "5,38",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E08.d": [
+   {
+    "answer": {
+     "value": "-98.7",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "98.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-98.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-98,7",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E08.e": [
+   {
+    "answer": {
+     "value": "24.59",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-24.59",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "24.69",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "24,59",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E08.f": [
+   {
+    "answer": {
+     "value": "-94.69",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "94.69",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-94.59",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-94,69",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.a": [
+   {
+    "answer": {
+     "value": "-144.73",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "144.73",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-144.63",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-144,73",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.b": [
+   {
+    "answer": {
+     "value": "-15.66",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "15.66",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-15.56",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-15,66",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.c": [
+   {
+    "answer": {
+     "value": "0.6825",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-0.6825",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0.7825",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "0,6825",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.d": [
+   {
+    "answer": {
+     "value": "-2.37",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "2.37",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-2.27",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-2,37",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.e": [
+   {
+    "answer": {
+     "value": "3.15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3.15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3.25",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3,15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E09.f": [
+   {
+    "answer": {
+     "value": "-18.7",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "18.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-18.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-18,7",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E10.a": [
+   {
+    "answer": {
+     "value": "-0.325",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "0.325",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-0.225",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-0,325",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E10.b": [
+   {
+    "answer": {
+     "value": "4512",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-4512",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4513",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E10.c": [
+   {
+    "answer": {
+     "value": "-23.78",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "23.78",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-23.68",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-23,78",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E10.d": [
+   {
+    "answer": {
+     "value": "-1.2503",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "1.2503",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-1.1503",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-1,2503",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E11.a": [
+   {
+    "answer": {
+     "value": "5.6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "5,6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E11.b": [
+   {
+    "answer": {
+     "value": "5.63",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5.63",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5.73",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "5,63",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E12.a": [
+   {
+    "answer": {
+     "value": "10000",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-10000",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "10001",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E12.b": [
+   {
+    "answer": {
+     "value": "25",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-25",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "26",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E13.a": [
+   {
+    "answer": {
+     "value": "35.1",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-35.1",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "35.2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "35,1",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E13.b": [
+   {
+    "answer": {
+     "value": "3.78",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3.78",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3.88",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3,78",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E13.c": [
+   {
+    "answer": {
+     "value": "12.6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-12.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "12.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "12,6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E14": [
+   {
+    "answer": {
+     "value": "37.123",
+     "unit": "triệu thùng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-37.123",
+     "unit": "triệu thùng"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "37.223",
+     "unit": "triệu thùng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "37.123"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "37,123",
+     "unit": "triệu thùng"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "37123000",
+     "unit": "thùng"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "triệu thùng"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E15": [
+   {
+    "answer": {
+     "value": "175",
+     "unit": "túi"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-175",
+     "unit": "túi"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "176",
+     "unit": "túi"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "175"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "túi"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E16.a": [
+   {
+    "answer": {
+     "value": "15",
+     "unit": "°C"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-15",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "16",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "°C"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L29.E16.b": [
+   {
+    "answer": {
+     "values": {
+      "cao": "17",
+      "thap": "7"
+     },
+     "unit": "°C"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "cao": "18",
+      "thap": "7"
+     },
+     "unit": "°C"
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   },
+   {
+    "answer": {
+     "values": {
+      "cao": "17",
+      "thap": "7"
+     }
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C07.L29.E17": [
+   {
+    "answer": {
+     "values": {
+      "o1": "3",
+      "o2": "5",
+      "o3": "2"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "o1": "4",
+      "o2": "5",
+      "o3": "2"
+     },
+     "unit": null
+    },
+    "expect": 0.6666666666666666,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C07.L30.E18.a": [
+   {
+    "answer": {
+     "value": "127.6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-127.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "127.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "127,6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E18.b": [
+   {
+    "answer": {
+     "value": "5123.76",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5123.76",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5123.86",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "5123,76",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E18.c": [
+   {
+    "answer": {
+     "value": "21.6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-21.6",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "21.7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21,6",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E18.d": [
+   {
+    "answer": {
+     "value": "5130",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5130",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5131",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E19": [
+   {
+    "answer": {
+     "parts": {
+      "danhGia": {
+       "values": [
+        "Sai"
+       ]
+      },
+      "ketQua": {
+       "value": "41.2596",
+       "unit": null
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "ketQua": {
+       "value": "41.2596",
+       "unit": null
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C07.L30.E20": [
+   {
+    "answer": {
+     "values": {
+      "go": "17600",
+      "dien": "32000000",
+      "nuoc": "320000000",
+      "dau": "4800000"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "go": "17601",
+      "dien": "32000000",
+      "nuoc": "320000000",
+      "dau": "4800000"
+     },
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C07.L30.E21": [
+   {
+    "answer": {
+     "value": "58.214",
+     "unit": "ha"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-58.214",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "58.314",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "58.214"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "58,214",
+     "unit": "ha"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E22": [
+   {
+    "answer": {
+     "value": "337",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-337",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "338",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "337"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L30.E23": [
+   {
+    "answer": {
+     "value": "7701831",
+     "unit": "ha"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7701831",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7701832",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "7701831"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "ha"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E24.a": [
+   {
+    "answer": {
+     "value": "125",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-125",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "126",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E24.b": [
+   {
+    "answer": {
+     "value": "85",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-85",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "86",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E24.c": [
+   {
+    "answer": {
+     "value": "1325",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1325",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "1326",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E25.a": [
+   {
+    "answer": {
+     "value": "135",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-135",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "136",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E25.b": [
+   {
+    "answer": {
+     "value": "3.885",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3.885",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3.985",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3,885",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E25.c": [
+   {
+    "answer": {
+     "value": "-1.4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "1.4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-1.3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-1,4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E26": [
+   {
+    "answer": {
+     "value": "7.6989",
+     "unit": "triệu đồng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7.6989",
+     "unit": "triệu đồng"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7.7989",
+     "unit": "triệu đồng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "7.6989"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "7,6989",
+     "unit": "triệu đồng"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "7698900",
+     "unit": "đồng"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "triệu đồng"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E27": [
+   {
+    "answer": {
+     "value": "40",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-40",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "41",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E28": [
+   {
+    "answer": {
+     "value": "472.5",
+     "unit": "nghìn đồng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-472.5",
+     "unit": "nghìn đồng"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "472.6",
+     "unit": "nghìn đồng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "472.5"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "472,5",
+     "unit": "nghìn đồng"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "472500",
+     "unit": "đồng"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "nghìn đồng"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E29": [
+   {
+    "answer": {
+     "value": "35",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-35",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "36",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E30": [
+   {
+    "answer": {
+     "value": "299.75",
+     "unit": "cm³"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-299.75",
+     "unit": "cm³"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "299.85",
+     "unit": "cm³"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "299.75"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "299,75",
+     "unit": "cm³"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm³"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E31": [
+   {
+    "answer": {
+     "value": "2.325",
+     "unit": "kg"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2.325",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "2.425",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "2.325"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "2,325",
+     "unit": "kg"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "2325",
+     "unit": "g"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E32": [
+   {
+    "answer": {
+     "value": "4.6552",
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-4.6552",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4.7552",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "4.6552"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "4,6552",
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "m"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.L31.E33": [
+   {
+    "answer": {
+     "parts": {
+      "cach": {
+       "values": [
+        "Trả góp"
+       ]
+      },
+      "tongTraGop": {
+       "value": "3344400",
+       "unit": "đồng"
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "tongTraGop": {
+       "value": "3344400",
+       "unit": "đồng"
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C07.L31.E34": [
+   {
+    "answer": {
+     "value": "21.25",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-21.25",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "21.35",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21,25",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.TN1": [
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.TN2": [
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.TN3": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.TN4": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.TN5": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.TN6": [
+   {
+    "answer": {
+     "values": [
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C07.OT7.E35.a": [
+   {
+    "answer": {
+     "values": [
+      "17.86",
+      "17.76",
+      "17.58",
+      "17.13",
+      "17.09",
+      "17.03",
+      "16.9",
+      "16.68",
+      "16.56",
+      "16.54"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng thứ tự"
+   },
+   {
+    "answer": {
+     "values": [
+      "16.54",
+      "16.56",
+      "16.68",
+      "16.9",
+      "17.03",
+      "17.09",
+      "17.13",
+      "17.58",
+      "17.76",
+      "17.86"
+     ]
+    },
+    "expect": 0.0,
+    "why": "thứ tự ngược"
+   }
+  ],
+  "T6.V2.C07.OT7.E35.b": [
+   {
+    "answer": {
+     "parts": {
+      "vang": {
+       "values": [
+        "Christian TAYLOR"
+       ]
+      },
+      "bac": {
+       "values": [
+        "Will CLAYE"
+       ]
+      },
+      "dong": {
+       "values": [
+        "Bin DONG"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "bac": {
+       "values": [
+        "Will CLAYE"
+       ]
+      },
+      "dong": {
+       "values": [
+        "Bin DONG"
+       ]
+      }
+     }
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C07.OT7.E36.a": [
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C07.OT7.E36.b": [
+   {
+    "answer": {
+     "value": "0.291",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-0.291",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0.391",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "0,291",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "0.291",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.292",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.293",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.294",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.295",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.296",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.297",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.298",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.299",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.2901",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.2905",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "0.2999",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "giá trị chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E36.c": [
+   {
+    "answer": {
+     "value": "Có"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Không"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C07.OT7.E37.a": [
+   {
+    "answer": {
+     "value": "73.54",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-73.54",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "73.64",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "73,54",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E37.b": [
+   {
+    "answer": {
+     "value": "15.35",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-15.35",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "15.45",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15,35",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E37.c": [
+   {
+    "answer": {
+     "value": "3.79",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3.79",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3.89",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3,79",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E37.d": [
+   {
+    "answer": {
+     "value": "-47.67",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "47.67",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-47.57",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-47,67",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E38.a": [
+   {
+    "answer": {
+     "value": "208.845",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-208.845",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "208.945",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "208,845",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E38.b": [
+   {
+    "answer": {
+     "value": "9.43",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-9.43",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "9.53",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "9,43",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E39.a": [
+   {
+    "answer": {
+     "value": "264.19",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-264.19",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "264.29",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "264.19"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "264,19",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E39.b": [
+   {
+    "answer": {
+     "value": "58.04",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-58.04",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "58.14",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "58.04"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "58,04",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E40.a": [
+   {
+    "answer": {
+     "value": "243.2",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-243.2",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "243.3",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "243,2",
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "%"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E40.b": [
+   {
+    "answer": {
+     "value": "214.9",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-214.9",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "215",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "214.9"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "214,9",
+     "unit": "tỉ USD"
+    },
+    "expect": 1.0,
+    "why": "viết dấu phẩy thập phân"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "tỉ USD"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C07.OT7.E41": [
+   {
+    "answer": {
+     "values": {
+      "so2018": "4.1",
+      "so2017": "9.5"
+     },
+     "unit": "%"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "so2018": "4.2",
+      "so2017": "9.5"
+     },
+     "unit": "%"
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C07.OT7.E42": [
+   {
+    "answer": {
+     "values": {
+      "a": "2",
+      "b": "6",
+      "c": "1",
+      "d": "9"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "a": "3",
+      "b": "6",
+      "c": "1",
+      "d": "9"
+     },
+     "unit": null
+    },
+    "expect": 0.75,
+    "why": "sai một giá trị"
+   }
+  ]
+ }
+}

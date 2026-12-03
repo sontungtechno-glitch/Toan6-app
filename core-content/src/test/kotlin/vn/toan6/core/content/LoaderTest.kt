@@ -12,4 +12,9 @@ class LoaderTest {
         assertEquals(87, p.lessons.sumOf { l -> l.exercises.sumOf { it.items.size } })
         p.lessons.flatMap { it.exercises }.flatMap { it.items }.forEach { assert(it.solution.cacBuoc.isNotEmpty()) }
     }
+    @Test fun loadsChapter7() {
+        val p = ContentLoader.parse(File("../app-toan6/src/main/assets/content/C07.json").readText())
+        assertEquals(87, p.lessons.sumOf { l -> l.exercises.sumOf { it.items.size } })
+        p.lessons.flatMap { it.exercises }.flatMap { it.items }.forEach { assert(it.solution.cacBuoc.isNotEmpty()) }
+    }
 }
