@@ -162,7 +162,8 @@ object GeoPainter {
         val grid = Paint().apply { color = Palette.GRID; strokeWidth = max(1f, u * 0.7f) }
         for (i in 0..cv.cols) c.drawLine(i * cell, 0f, i * cell, h, grid)
         for (j in 0..cv.rows) c.drawLine(0f, j * cell, w, j * cell, grid)
-        fun X(p: GP) = (p.x * cell).toFloat(); fun Y(p: GP) = (p.y * cell).toFloat()
+        fun X(p: GP) = (p.x * cell).toFloat()
+        fun Y(p: GP) = (p.y * cell).toFloat()
         val nameP = tp(u * 12f, Palette.INK, tf, true)
         (objects + listOfNotNull(preview)).forEach { o ->
             val (a, b) = visible(o, cv.cols, cv.rows)
