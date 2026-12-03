@@ -186,5 +186,81 @@ class ScreenshotTour {
         rule.onNodeWithTag("exportAll").performScrollTo().performClick()
         waitTag("pdfReady", 30_000)
         renderPdf("23_pdf_tong_hop", maxPages = 6)
+        rule.onNodeWithTag("pdfClose").performClick()
+        back()
+        waitTag("home")
+
+        // Chương IX: kéo cột (9.20b)
+        openExercise("T6.V2.C09.L40", "9.20")
+        val bar = "bar:T6.V2.C09.L40.E20.b"
+        rule.onNodeWithTag(bar).performScrollTo().performTouchInput {
+            val d = density; val w = width.toFloat(); val h = height.toFloat()
+            val left = 34 * d; val right = w - 10 * d; val top = (26 + 14) * d; val bottom = h - 44 * d
+            val gw = (right - left) / 5
+            listOf(5, 12, 6, 8, 9).forEachIndexed { k, v ->
+                val x = left + gw * k + gw * 0.5f; val y = bottom - (bottom - top) * v / 14f
+                down(Offset(x, bottom - 4)); moveTo(Offset(x, (bottom + y) / 2)); moveTo(Offset(x, y)); up()
+            }
+        }
+        shot("30_keo_cot_9_20")
+        submitAndShot("31_ket_qua_keo_cot")
+        home()
+
+        // Biểu đồ tranh (9.18a)
+        openExercise("T6.V2.C09.L39", "9.18")
+        val pid = "T6.V2.C09.L39.E18.a"
+        waitTag("picto:iv:8:$pid")
+        rule.onNodeWithTag("picto:iv:8:$pid").performScrollTo().performClick()
+        listOf(3, 4, 1, 2, 5).forEachIndexed { i, n -> repeat(n) { rule.onNodeWithTag("picto:+:$i:$pid").performScrollTo().performClick() } }
+        shot("32_bieu_do_tranh_9_18")
+        home()
+
+        // Túi bóng ảo (9.53)
+        openExercise("T6.V2.C09.OT9", "9.53")
+        val eid = "T6.V2.C09.OT9.E53.b"
+        repeat(20) { rule.onNodeWithTag("draw:$eid").performScrollTo().performClick() }
+        rule.onNodeWithTag("draw:$eid").performScrollTo()
+        shot("33_tui_bong_9_53")
+        home()
+
+        // Làm vào vở (9.2): chỉ có đề và lời giải mẫu
+        openExercise("T6.V2.C09.L38", "9.2")
+        shot("34_lam_vao_vo_9_2")
+        rule.onNodeWithTag("submit").performClick()
+        waitTag("solutionScreen")
+        shot("35_loi_giai_mau_9_2")
+        home()
+
+        // Bảng vẽ hình (8.8): vẽ đường thẳng AE
+        openExercise("T6.V2.C08.L32", "8.8")
+        val gid = "geo:T6.V2.C08.L32.E08"
+        rule.onNodeWithTag(gid).performScrollTo().performTouchInput {
+            val c = width / 14f
+            fun p(x: Float, y: Float) = Offset(x * c, y * c)
+            down(p(3.455f, 1.83f)); moveTo(p(4.5f, 3f)); moveTo(p(6.33f, 4.5775f)); up()
+            down(p(6.905f, 1.53f)); moveTo(p(4f, 3f)); moveTo(p(2.65f, 4.1375f)); up()
+        }
+        shot("36_bang_ve_8_8")
+    }
+
+    private fun home() {
+        repeat(5) { if (rule.onAllNodesWithTag("home").fetchSemanticsNodes().isEmpty()) back() }
+        waitTag("home")
+    }
+
+    private fun openExercise(lesson: String, no: String) {
+        waitTag("home")
+        rule.onNodeWithTag("home").performScrollToNode(hasTestTag("lesson:$lesson")); rule.onNodeWithTag("lesson:$lesson").performClick()
+        waitTag("lesson")
+        rule.onNodeWithTag("lesson").performScrollToNode(hasTestTag("ex:$no")); rule.onNodeWithTag("ex:$no").performClick()
+        waitTag("exercise"); Thread.sleep(1000)
+    }
+
+    private fun submitAndShot(name: String) {
+        rule.onNodeWithTag("submit").performClick()
+        rule.onNodeWithTag("confirm").performClick()
+        waitTag("result")
+        rule.onAllNodes(tagPrefix("result")).onFirst().performTouchInput { swipeUp() }
+        shot(name)
     }
 }

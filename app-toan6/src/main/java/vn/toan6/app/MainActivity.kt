@@ -57,7 +57,8 @@ fun AppNav(app: Toan6App) {
         composable("exercise/{id}") { b ->
             val id = b.arguments!!.getString("id")!!
             val vm: ExerciseViewModel = viewModel(key = id, factory = viewModelFactory { initializer { ExerciseViewModel(app, id) } })
-            ExerciseScreen(vm, onBack = { nav.popBackStack() }, onSubmitted = { sid -> nav.navigate("result/$sid") { popUpTo("exercise/{id}") { inclusive = true } } })
+            ExerciseScreen(vm, onBack = { nav.popBackStack() }, onSubmitted = { sid -> nav.navigate("result/$sid") { popUpTo("exercise/{id}") { inclusive = true } } },
+                onModel = { nav.navigate("model/$it") })
         }
         composable("result/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             ResultScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() }, onSolution = { nav.navigate("solution/$it") },
@@ -66,6 +67,7 @@ fun AppNav(app: Toan6App) {
         composable("solution/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             SolutionScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() })
         }
+        composable("model/{id}") { b -> ModelSolutionScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() }) }
         composable("parent") {
             ParentGuard(app, onBack = { nav.popBackStack() }) {
                 ParentHomeScreen(app, onBack = { nav.popBackStack() }, onReview = { nav.navigate("review/$it") }, onProfile = { nav.navigate("profile") })

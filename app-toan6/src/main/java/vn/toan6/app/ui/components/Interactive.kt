@@ -43,23 +43,23 @@ import kotlin.math.roundToInt
 fun rememberTypeface(): Typeface? { val ctx = LocalContext.current; return remember { runCatching { ResourcesCompat.getFont(ctx, R.font.be_vietnam_pro_regular) }.getOrNull() } }
 
 // ============================================================ Biểu đồ cột
-fun barValues(spec: InputSpec, a: JsonObject?): List<List<Int?>> {
+fun barValues(spec: InputSpec, a: JsonObject?): List<List<Double?>> {
     val nS = spec.series?.size ?: 1; val nC = spec.categories?.size ?: 0
     val ser = a?.get("series") as? JsonArray
-    return List(nS) { i -> List(nC) { j -> ((ser?.getOrNull(i) as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.toIntOrNull() } }
+    return List(nS) { i -> List(nC) { j -> ((ser?.getOrNull(i) as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.replace(',', '.')?.toDoubleOrNull() } }
 }
-fun barJson(v: List<List<Int?>>): JsonObject = buildJsonObject { putJsonArray("series") { v.forEach { s -> addJsonArray { s.forEach { add(it?.toString() ?: "") } } } } }
+fun barJson(v: List<List<Double?>>): JsonObject = buildJsonObject { putJsonArray("series") { v.forEach { s -> addJsonArray { s.forEach { add(it?.let { v -> numText(v) } ?: "") } } } } }
 
-private fun setAt(v: List<List<Int?>>, s: Int, k: Int, x: Int?) = v.mapIndexed { i, row -> if (i != s) row else row.mapIndexed { j, y -> if (j == k) x else y } }
+private fun setAt(v: List<List<Double?>>, s: Int, k: Int, x: Double?) = v.mapIndexed { i, row -> if (i != s) row else row.mapIndexed { j, y -> if (j == k) x else y } }
 
 /** Kéo (hoặc chạm) để đặt chiều cao từng cột; chiều cao bắt theo bước snap. Có nút −/+ để chỉnh chính xác. */
 @Composable
-fun BarChartInput(spec: InputSpec, values: List<List<Int?>>, onChange: (List<List<Int?>>) -> Unit, tag: String, height: Dp = 300.dp) {
+fun BarChartInput(spec: InputSpec, values: List<List<Double?>>, onChange: (List<List<Double?>>) -> Unit, tag: String, height: Dp = 300.dp) {
     val tf = rememberTypeface()
     val acc = remember { arrayOf(values) }; acc[0] = values
-    var live by remember { mutableStateOf<List<List<Int?>>?>(null) }
+    var live by remember { mutableStateOf<List<List<Double?>>?>(null) }
     var sel by remember { mutableStateOf<Pair<Int, Int>?>(null) }
-    val ax = spec.axis!!; val snap = maxOf(1, ax.snap)
+    val ax = spec.axis!!; val snap = if (ax.snap > 0) ax.snap else 1.0
     val shown = live ?: values
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text("Kéo từng cột lên hoặc xuống cho đúng số liệu. Chạm vào cột rồi dùng nút − / + để chỉnh từng đơn vị.", style = MaterialTheme.typography.bodySmall, color = InkSoft)
@@ -69,7 +69,7 @@ fun BarChartInput(spec: InputSpec, values: List<List<Int?>>, onChange: (List<Lis
                     val down = awaitFirstDown(); down.consume()
                     val g = BarPainter.geo(spec, size.width.toFloat(), size.height.toFloat(), density)
                     val (s, k) = BarPainter.hit(g, down.position.x); sel = s to k
-                    fun value(y: Float) = ((g.valueAt(y) / snap).roundToInt() * snap).coerceIn(0, ax.max)
+                    fun value(y: Float): Double = (Math.round(g.valueAt(y) / snap) * snap).coerceIn(0.0, ax.max)
                     var cur = acc[0]; var changed = false
                     if (down.position.y <= g.bottom + 2f) { cur = setAt(cur, s, k, value(down.position.y)); live = cur; changed = true }
                     while (true) {
@@ -88,9 +88,9 @@ fun BarChartInput(spec: InputSpec, values: List<List<Int?>>, onChange: (List<Lis
             val v = shown.getOrNull(s)?.getOrNull(k)
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 val nm = spec.series?.takeIf { it.size > 1 }?.getOrNull(s)?.let { " · $it" } ?: ""
-                Text("${spec.categories!![k]}$nm: ${v ?: "chưa có"}", style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
-                RoundBtn(Icons.Filled.Remove, "Bớt", Modifier.testTag("$tag:-")) { onChange(setAt(values, s, k, ((v ?: 0) - snap).coerceIn(0, ax.max))) }
-                RoundBtn(Icons.Filled.Add, "Thêm", Modifier.testTag("$tag:+")) { onChange(setAt(values, s, k, ((v ?: 0) + snap).coerceIn(0, ax.max))) }
+                Text("${spec.categories!![k]}$nm: ${v?.let { numText(it) } ?: "chưa có"}", style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+                RoundBtn(Icons.Filled.Remove, "Bớt", Modifier.testTag("$tag:-")) { onChange(setAt(values, s, k, ((v ?: 0.0) - snap).coerceIn(0.0, ax.max))) }
+                RoundBtn(Icons.Filled.Add, "Thêm", Modifier.testTag("$tag:+")) { onChange(setAt(values, s, k, ((v ?: 0.0) + snap).coerceIn(0.0, ax.max))) }
             }
         }
     }
@@ -105,7 +105,7 @@ private fun RoundBtn(icon: androidx.compose.ui.graphics.vector.ImageVector, desc
 
 /** Xem lại biểu đồ cột (chỉ đọc). */
 @Composable
-fun BarChartView(spec: InputSpec, values: List<List<Int?>>, height: Dp = 260.dp) {
+fun BarChartView(spec: InputSpec, values: List<List<Double?>>, height: Dp = 260.dp) {
     val tf = rememberTypeface()
     Canvas(Modifier.fillMaxWidth().height(height).clip(RoundedCornerShape(14.dp)).border(1.dp, Line, RoundedCornerShape(14.dp))) {
         drawIntoCanvas { BarPainter.draw(it.nativeCanvas, spec, size.width, size.height, density, values, tf) }
@@ -165,10 +165,10 @@ fun draws(a: JsonObject?): List<String> = (a?.get("draws") as? JsonArray)?.map {
 fun ExperimentInput(item: Item, vm: ExerciseViewModel, slot: @Composable (String, Modifier) -> Unit) {
     val spec = item.input; val bag = spec.bag!!; val cols = bag.keys.toList(); val need = spec.draws
     val st = vm.state(item.id); val d = draws(st.answer)
-    fun setAnswer(draws: List<String>, chart: List<Int?>?) = vm.update(item.id) { s ->
+    fun setAnswer(draws: List<String>, chart: List<Double?>?) = vm.update(item.id) { s ->
         s.copy(answer = buildJsonObject {
             putJsonArray("draws") { draws.forEach { add(it) } }
-            chart?.let { c -> putJsonArray("chart") { c.forEach { add(it?.toString() ?: "") } } } ?: s.answer?.get("chart")?.let { put("chart", it) }
+            chart?.let { c -> putJsonArray("chart") { c.forEach { add(it?.let { v -> numText(v) } ?: "") } } } ?: s.answer?.get("chart")?.let { put("chart", it) }
         })
     }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -207,8 +207,8 @@ fun ExperimentInput(item: Item, vm: ExerciseViewModel, slot: @Composable (String
             if ("chart" in tasks) {
                 Text("Vẽ biểu đồ cột số lần mỗi màu:", style = MaterialTheme.typography.labelLarge, color = TealDeep)
                 val chartSpec = InputSpec(type = "bar_chart", categories = cols, series = listOf("Số lần"),
-                    axis = vn.toan6.core.content.Axis(need, if (need > 10) 2 else 1, 1), xLabel = "Màu bóng", yLabel = "Số lần")
-                val cv = List(cols.size) { j -> ((st.answer?.get("chart") as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.toIntOrNull() }
+                    axis = vn.toan6.core.content.Axis(need.toDouble(), if (need > 10) 2.0 else 1.0, 1.0), xLabel = "Màu bóng", yLabel = "Số lần")
+                val cv = List(cols.size) { j -> ((st.answer?.get("chart") as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.toDoubleOrNull() }
                 BarChartInput(chartSpec, listOf(cv), { v -> setAnswer(d, v[0]) }, tag = "bar:${item.id}", height = 240.dp)
             }
             if ("mostLeast" in tasks) {
@@ -257,9 +257,9 @@ fun AnswerVisual(item: Item, st: ItemState) {
                     d.forEach { c -> Box(Modifier.size(16.dp).clip(CircleShape).background(Color(Palette.ball(c)))) }
                 }
                 val cols = item.input.bag!!.keys.toList()
-                val cv = List(cols.size) { j -> ((a?.get("chart") as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.toIntOrNull() }
+                val cv = List(cols.size) { j -> ((a?.get("chart") as? JsonArray)?.getOrNull(j))?.jsonPrimitive?.content?.toDoubleOrNull() }
                 if (cv.any { it != null }) BarChartView(InputSpec(type = "bar_chart", categories = cols, series = listOf("Số lần"),
-                    axis = vn.toan6.core.content.Axis(item.input.draws, if (item.input.draws > 10) 2 else 1, 1), xLabel = "Màu bóng", yLabel = "Số lần"), listOf(cv), 200.dp)
+                    axis = vn.toan6.core.content.Axis(item.input.draws.toDouble(), if (item.input.draws > 10) 2.0 else 1.0, 1.0), xLabel = "Màu bóng", yLabel = "Số lần"), listOf(cv), 200.dp)
             }
         }
     }

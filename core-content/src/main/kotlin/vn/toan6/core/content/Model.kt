@@ -23,7 +23,7 @@ import kotlinx.serialization.json.jsonPrimitive
 @Serializable data class EqLine(val key: String, val left: String)
 @Serializable data class MultiPart(val key: String, val title: String, val input: InputSpec)
 
-@Serializable data class Axis(val max: Int, val step: Int = 1, val snap: Int = 1)
+@Serializable data class Axis(val max: Double, val step: Double = 1.0, val snap: Double = 1.0)
 @Serializable data class GeoCanvas(val cols: Int = 14, val rows: Int = 9, val unit: String = "cm", val snapToGrid: Boolean = true, val snapToIntersections: Boolean = true)
 @Serializable data class GeoObject(val type: String, val name: String? = null, val p: List<Double>, val q: List<Double>)
 @Serializable data class GeoGiven(val points: Map<String, List<Double>> = emptyMap(), val objects: List<GeoObject> = emptyList(), val locked: Boolean = true)

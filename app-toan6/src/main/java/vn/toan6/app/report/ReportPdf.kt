@@ -149,6 +149,38 @@ object ReportPdf {
         BoxPiece(h + 8f) { c, x, y -> svg.renderToCanvas(c, RectF(x + (width - w) / 2, y + 4f, x + (width + w) / 2, y + 4f + h)) }
     }.getOrNull()
 
+    /** Bài làm trực tiếp trên app, vẽ lại bằng chính bộ vẽ của màn hình. */
+    private fun visualPiece(item: vn.toan6.core.content.Item, a: kotlinx.serialization.json.JsonObject?, width: Float): Piece? {
+        if (a == null) return null
+        val u = 0.72f
+        return when (item.input.type) {
+            "bar_chart" -> { val h = width * 0.72f; BoxPiece(h + 6f) { c, x, y -> c.save(); c.translate(x, y + 3f); vn.toan6.app.draw.BarPainter.draw(c, item.input, width, h, u, barValues(item.input, a), regular); c.restore() } }
+            "pictogram" -> { val h = vn.toan6.app.draw.PictoPainter.height(item.input.categories!!.size, u); BoxPiece(h + 6f) { c, x, y -> c.save(); c.translate(x, y + 3f)
+                vn.toan6.app.draw.PictoPainter.draw(c, item.input.categories!!, pictoCounts(item.input, a), pictoValue(a), width, u, regular); c.restore() } }
+            "geo" -> {
+                val cv = item.input.canvas ?: vn.toan6.core.content.GeoCanvas(); val h = width * cv.rows / cv.cols
+                val st = GeoState.of(item.input, a); val avail = item.input.tools ?: emptyList()
+                BoxPiece(h + 6f) { c, x, y -> c.save(); c.translate(x, y + 3f)
+                    vn.toan6.app.draw.GeoPainter.draw(c, cv, width, u, st.points, item.input.given?.points?.keys ?: emptySet(), st.objects, null,
+                        "ruler" in avail || "segment" in avail, "protractor" in avail, regular); c.restore() }
+            }
+            "experiment" -> {
+                val d = draws(a); if (d.isEmpty()) return null
+                val cols = item.input.bag!!.keys.toList()
+                val cv = List(cols.size) { j -> ((a["chart"] as? kotlinx.serialization.json.JsonArray)?.getOrNull(j))?.let { (it as kotlinx.serialization.json.JsonPrimitive).content.toDoubleOrNull() } }
+                val spec = vn.toan6.core.content.InputSpec(type = "bar_chart", categories = cols, series = listOf("Số lần"),
+                    axis = vn.toan6.core.content.Axis(item.input.draws.toDouble(), if (item.input.draws > 10) 2.0 else 1.0, 1.0), xLabel = "Màu bóng", yLabel = "Số lần")
+                val h = width * 0.55f
+                BoxPiece(h + 26f) { c, x, y ->
+                    val r = 4.2f
+                    d.forEachIndexed { k, col -> c.drawCircle(x + r + k * (r * 2 + 2f), y + 8f, r, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = vn.toan6.app.draw.Palette.ball(col) }) }
+                    if (cv.any { it != null }) { c.save(); c.translate(x, y + 20f); vn.toan6.app.draw.BarPainter.draw(c, spec, width, h, u, listOf(cv), regular); c.restore() }
+                }
+            }
+            else -> null
+        }
+    }
+
     // ---------- Trang ----------
     private class Pager(val ctx: Context, val profile: ProfileEntity?, val created: String) {
         val doc = PdfDocument(); var page: PdfDocument.Page? = null; var n = 0; var y = TOP
@@ -215,7 +247,7 @@ object ReportPdf {
         pg.full(text("Báo cáo học tập", fullW, 20f, bold, INK, 0f), text(profile?.let { "Học sinh: ${it.name}   ·   Lớp: ${it.className}" } ?: "", fullW, 11f, regular, INK_SOFT, 2f))
         val n = data.size
         val avg = if (n == 0) 0.0 else data.sumOf { it.first.score / it.first.maxScore * 10 } / n
-        val items = data.flatMap { (_, r, rv) -> r.items.map { it.finalScore(rv) } }
+        val items = data.flatMap { (_, r, rv) -> r.items.filter { it.max > 0 }.map { it.finalScore(rv) } }
         val dur = data.sumOf { it.first.durationMillis }
         val tiles = listOf("Số bài" to "$n", "Điểm trung bình" to "${fmt(avg)}/10", "Câu đúng" to "${items.count { it >= 0.999 }}/${items.size}",
             "Thời gian làm" to duration(dur))
@@ -303,6 +335,10 @@ object ReportPdf {
                 left += labeled("Bài làm: ", res.answerText, COL, INK)
                 if (res.state.ink.isNotEmpty()) { left += text("Bài làm viết tay:", COL, 8.2f, bold, INK); left += inkPiece(res.state.ink, COL) }
                 if (res.state.work.isNotBlank()) left += labeled("Trình bày: ", res.state.work, COL, INK)
+                visualPiece(item, res.state.answer, COL)?.let { left += it }
+                if (res.max == 0.0) {
+                    left += chip("Làm vào vở · phụ huynh kiểm tra trên vở", WARN_SOFT, WARN, COL)
+                } else {
                 val fin = res.finalScore(rv)
                 val (bg, fg) = when { fin >= 0.999 -> GOOD_SOFT to GOOD; fin > 0 -> WARN_SOFT to WARN; else -> BAD_SOFT to BAD }
                 val word = when { fin >= 0.999 -> "Đúng"; fin > 0 -> "Đúng một phần"; else -> "Chưa đúng" }
@@ -310,8 +346,13 @@ object ReportPdf {
                 val pr = rv?.items?.get(item.id)
                 if (pr != null) left += text("Phụ huynh chấm ${fmt(pr.score)}/1 (máy chấm đáp số: ${fmt(res.score)}/1)", COL, 7.8f, regular, INK_SOFT, 2f)
                 else if (res.needsParent) left += text("Câu có phần trình bày, chờ phụ huynh chấm (máy chấm đáp số: ${fmt(res.score)}/1)", COL, 7.8f, regular, INK_SOFT, 2f)
+                }
             }
             val sol = item.solution
+            if (i == 0 && runCatching { app.assets.list("diagrams")!!.contains("${ex.id}.sol.svg") }.getOrDefault(false)) {
+                right += text("Hình mẫu:", COL, 8.6f, bold, TEAL_DEEP, 2f)
+                diagramPiece(app, "${ex.id}.sol", COL)?.let { right += it }
+            }
             right += labeled("Đáp án: ", PlainMath.of(sol.dapAn), COL, GOOD, padTop = 2f)
             right += labeled("Phương pháp: ", PlainMath.of(sol.phuongPhap), COL)
             right += text("Các bước:", COL, 8.6f, bold, TEAL_DEEP, 5f)
@@ -319,10 +360,11 @@ object ReportPdf {
                 right += text("${k + 1}. ${PlainMath.of(st.buoc)}", COL - 6f, padTop = 2f)
                 if (st.lyDo.isNotBlank()) right += text("   Vì sao: ${PlainMath.of(st.lyDo)}", COL - 6f, 7.8f, regular, INK_SOFT, 1f)
             }
-            if (res != null) right += labeled("Giải thích: ", PlainMath.of(res.feedback), COL)
+            if (res != null && res.max > 0) right += labeled("Giải thích: ", PlainMath.of(res.feedback), COL)
             val cm = rv?.items?.get(item.id)?.comment.orEmpty()
             val remark = when {
                 cm.isNotBlank() -> cm
+                res != null && res.max == 0.0 -> "Bài làm vào vở: đối chiếu bài trong vở với lời giải mẫu."
                 res != null && res.finalScore(rv) >= 0.999 -> "Em làm đúng. Hãy giữ thói quen kiểm tra lại: ${PlainMath.of(sol.kiemTra)}"
                 else -> "Lưu ý lỗi hay gặp: " + sol.loiSai.joinToString("; ") { PlainMath.of(it).trim().trimEnd('.') } + "."
             }

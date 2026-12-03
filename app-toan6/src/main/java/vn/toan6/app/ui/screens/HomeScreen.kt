@@ -26,6 +26,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import vn.toan6.app.Toan6App
 import vn.toan6.app.ui.pendingReview
+import vn.toan6.app.data.notebookOnly
 import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
 
@@ -35,7 +36,7 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) 
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
     val doneIds = subs.map { it.exerciseId }.toSet()
     val chapters = app.content.chapters
-    val lessons = chapters.flatMap { it.lessons }
+    val lessons = chapters.flatMap { it.lessons }.map { l -> l.copy(exercises = l.exercises.filterNot { it.notebookOnly() }) }
     val total = lessons.sumOf { it.exercises.size }
     val done = lessons.sumOf { l -> l.exercises.count { it.id in doneIds } }
     val next = lessons.firstOrNull { l -> l.exercises.any { it.id !in doneIds } }
@@ -103,7 +104,7 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) 
         }
         chapters.forEach { ch ->
             item { Text(ch.chapter, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) }
-            items(ch.lessons) { l ->
+            items(ch.lessons.map { l -> l.copy(exercises = l.exercises.filterNot { it.notebookOnly() }) }) { l ->
                 val n = l.exercises.size; val d = l.exercises.count { it.id in doneIds }
                 Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 5.dp).clip(CardShape).background(Color.White)
                     .clickable { onLesson(l.id) }.testTag("lesson:${l.id}").padding(14.dp), verticalAlignment = Alignment.CenterVertically) {

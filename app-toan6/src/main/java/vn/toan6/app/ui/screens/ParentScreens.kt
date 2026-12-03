@@ -233,6 +233,8 @@ fun ParentReviewScreen(app: Toan6App, sid: Long, onBack: () -> Unit) {
                         Row { Text("Đáp số em nhập: ", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold); MathText(slashToLatex(r.answerText), style = MaterialTheme.typography.bodyMedium) }
                         if (r.state.ink.isNotEmpty()) { Text("Bài viết tay của em:", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold); InkView(r.state.ink) }
                         if (r.state.work.isNotBlank()) Text("Em trình bày: " + r.state.work, style = MaterialTheme.typography.bodyMedium)
+                        AnswerVisual(item, r.state)
+                        if (r.max == 0.0) { NotebookCard(item.input); return@Column }
                         Column(Modifier.fillMaxWidth().background(bg, RoundedCornerShape(12.dp)).padding(10.dp)) {
                             Text("Máy chấm đáp số: ${fmt(r.score)}/1", color = fg, style = MaterialTheme.typography.labelLarge)
                             Text(r.feedback, color = fg, style = MaterialTheme.typography.bodySmall)

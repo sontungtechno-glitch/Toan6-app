@@ -33,15 +33,18 @@ private fun centered(c: Canvas, s: String, cx: Float, top: Float, width: Float, 
     c.save(); c.translate(cx - width / 2, top); lay.draw(c); c.restore()
 }
 
+/** 5.0 -> "5", 2.5 -> "2,5" */
+fun numText(v: Double): String = if (abs(v - v.roundToLong()) < 1e-9) v.roundToLong().toString() else String.format(java.util.Locale.US, "%.2f", v).trimEnd('0').trimEnd('.').replace('.', ',')
+
 // ---------------------------------------------------------------- Biểu đồ cột
 object BarPainter {
-    class Geo(val left: Float, val top: Float, val right: Float, val bottom: Float, val nCat: Int, val nSer: Int, val max: Int) {
+    class Geo(val left: Float, val top: Float, val right: Float, val bottom: Float, val nCat: Int, val nSer: Int, val max: Double) {
         val pw get() = right - left; val ph get() = bottom - top
         val gw get() = pw / nCat
         val bw get() = gw * 0.62f / nSer
         fun barLeft(cat: Int, ser: Int) = left + gw * cat + gw * 0.19f + bw * ser
-        fun yOf(v: Float) = bottom - ph * (v / max)
-        fun valueAt(y: Float) = (bottom - y) / ph * max
+        fun yOf(v: Double) = bottom - ph * (v / max).toFloat()
+        fun valueAt(y: Float): Double = ((bottom - y) / ph).toDouble() * max
     }
     fun geo(spec: InputSpec, w: Float, h: Float, u: Float): Geo {
         val nSer = spec.series?.size ?: 1
@@ -55,7 +58,7 @@ object BarPainter {
         val ser = (within / g.bw).toInt().coerceIn(0, g.nSer - 1)
         return ser to cat
     }
-    fun draw(c: Canvas, spec: InputSpec, w: Float, h: Float, u: Float, values: List<List<Int?>>, tf: Typeface? = null, selected: Pair<Int, Int>? = null) {
+    fun draw(c: Canvas, spec: InputSpec, w: Float, h: Float, u: Float, values: List<List<Double?>>, tf: Typeface? = null, selected: Pair<Int, Int>? = null) {
         val g = geo(spec, w, h, u); val ax = spec.axis!!
         val bg = Paint().apply { color = Color.WHITE }; c.drawRect(0f, 0f, w, h, bg)
         var y0 = u * 4f
@@ -72,8 +75,8 @@ object BarPainter {
         spec.yLabel?.let { c.drawText(it, u * 4f, g.top - u * 6f, tp(u * 10f, Palette.INK_SOFT, tf)) }
         val grid = Paint().apply { color = Palette.GRID; strokeWidth = max(1f, u * 0.8f) }
         val lab = tp(u * 9.5f, Palette.INK_SOFT, tf).apply { textAlign = Paint.Align.RIGHT }
-        var v = 0
-        while (v <= ax.max) { val y = g.yOf(v.toFloat()); c.drawLine(g.left, y, g.right, y, grid); c.drawText("$v", g.left - u * 4f, y + u * 3.5f, lab); v += max(1, ax.step) }
+        var k = 0; val st = if (ax.step > 0) ax.step else 1.0
+        while (k * st <= ax.max + 1e-9) { val v = k * st; val y = g.yOf(v); c.drawLine(g.left, y, g.right, y, grid); c.drawText(numText(v), g.left - u * 4f, y + u * 3.5f, lab); k++ }
         val axisP = Paint().apply { color = Palette.INK; strokeWidth = max(1f, u * 1.2f) }
         c.drawLine(g.left, g.top - u * 4f, g.left, g.bottom, axisP); c.drawLine(g.left, g.bottom, g.right, g.bottom, axisP)
         val catP = tp(u * 9.5f, Palette.INK, tf)
@@ -91,10 +94,10 @@ object BarPainter {
                 continue
             }
             val p = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = if (s == 0) Palette.TEAL else Palette.CORAL }
-            val y = g.yOf(value.toFloat())
+            val y = g.yOf(value)
             c.drawRoundRect(RectF(x, y, x + g.bw - u * 1.5f, g.bottom), u * 2.5f, u * 2.5f, p)
             if (sel) c.drawRect(x - u, y - u, x + g.bw - u * 0.5f, g.bottom, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Palette.INK; style = Paint.Style.STROKE; strokeWidth = u * 1.5f })
-            c.drawText("$value", x + (g.bw - u * 1.5f) / 2, y - u * 3f, vp)
+            c.drawText(numText(value), x + (g.bw - u * 1.5f) / 2, y - u * 3f, vp)
         }
     }
 }

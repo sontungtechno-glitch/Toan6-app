@@ -24,12 +24,16 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.Dispatchers
 import vn.toan6.app.ui.ExerciseViewModel
+import vn.toan6.app.data.isNotebook
+import vn.toan6.app.data.isInteractive
+import vn.toan6.app.data.notebookOnly
 import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long) -> Unit) {
+fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long) -> Unit, onModel: (String) -> Unit = {}) {
+    val notebookOnly = vm.exercise.notebookOnly()
     val ex = vm.exercise
     var confirm by remember { mutableStateOf(false) }
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
@@ -45,8 +49,8 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                         Text(if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.headlineSmall, color = Color.White)
                         Text("${duration(now - vm.startedAt)} · tự động lưu", style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Light), color = Color.White)
                     }
-                    Button(onClick = { confirm = true }, modifier = Modifier.testTag("submit"), shape = PillShape,
-                        colors = ButtonDefaults.buttonColors(containerColor = Coral, contentColor = Color.White)) { Text("Nộp bài", style = MaterialTheme.typography.labelLarge) }
+                    Button(onClick = { if (notebookOnly) onModel(ex.id) else confirm = true }, modifier = Modifier.testTag("submit"), shape = PillShape,
+                        colors = ButtonDefaults.buttonColors(containerColor = Coral, contentColor = Color.White)) { Text(if (notebookOnly) "Lời giải mẫu" else "Nộp bài", style = MaterialTheme.typography.labelLarge) }
                 }
             }
         },
@@ -70,7 +74,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
                             item.prompt?.let { MathText(it) }
                         }
                         ItemInput(item, vm)
-                        WorkArea(vm, item)
+                        if (!item.isNotebook() && !item.isInteractive()) WorkArea(vm, item)
                     }
                 }
             }
@@ -81,7 +85,7 @@ fun ExerciseScreen(vm: ExerciseViewModel, onBack: () -> Unit, onSubmitted: (Long
         val missing = vm.unanswered()
         AlertDialog(onDismissRequest = { confirm = false },
             title = { Text("Nộp bài?") },
-            text = { Text(if (missing > 0) "Còn $missing/${ex.items.size} câu chưa làm. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết." else "Em đã làm đủ ${ex.items.size} câu. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết.") },
+            text = { Text(if (missing > 0) "Còn $missing/${vm.gradedCount()} câu chưa làm. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết." else "Em đã làm đủ ${vm.gradedCount()} câu. Sau khi nộp em sẽ xem được điểm và lời giải chi tiết.") },
             confirmButton = { Button(onClick = { confirm = false; scope.launch { val id = vm.submit(); withContext(Dispatchers.Main) { onSubmitted(id) } } }, modifier = Modifier.testTag("confirm")) { Text("Nộp bài") } },
             dismissButton = { TextButton(onClick = { confirm = false }) { Text("Làm tiếp") } })
     }

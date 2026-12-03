@@ -26,7 +26,18 @@ import vn.toan6.app.ui.theme.*
 fun SolutionScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit) {
     val d = rememberSubmission(app, submissionId) ?: return
     val (sub, res) = d
-    val ex = app.content.exercise(sub.exerciseId)!!
+    SolutionBody(app.content.exercise(sub.exerciseId)!!, res, onBack)
+}
+
+/** Lời giải mẫu cho bài làm vào vở (không có lần nộp). */
+@Composable
+fun ModelSolutionScreen(app: Toan6App, exerciseId: String, onBack: () -> Unit) = SolutionBody(app.content.exercise(exerciseId)!!, null, onBack)
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun SolutionBody(ex: vn.toan6.core.content.Exercise, res: vn.toan6.app.ui.SubmissionResults?, onBack: () -> Unit) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val solDiagram = remember(ex.id) { ctx.assets.list("diagrams")?.contains("${ex.id}.sol.svg") == true }
     Scaffold(topBar = {
         TopAppBar(title = { Text("Lời giải · " + if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium) },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Quay lại") } },
@@ -36,13 +47,15 @@ fun SolutionScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit) {
             Section("1. Đề bài") {
                 MathText(ex.stem); ex.math?.let { MathText(it) }; ex.diagram?.let { DiagramImage(it) }; ex.text?.let { MathText(it) }
             }
+            if (solDiagram) Section("Hình mẫu") { DiagramImage("${ex.id}.sol") }
             ex.items.forEach { item ->
-                val r = res.items.firstOrNull { it.itemId == item.id }
+                val r = res?.items?.firstOrNull { it.itemId == item.id }
                 val s = item.solution
                 if (item.label != null) Row(verticalAlignment = Alignment.CenterVertically) {
                     Text("Câu ${item.label}) ", style = MaterialTheme.typography.titleLarge, color = Blue); item.prompt?.let { MathText(it) }
                 }
-                if (r != null) {
+                if (item.input.type == "notebook") NotebookCard(item.input)
+                if (r != null && r.max > 0) {
                     val (bg, fg) = scoreColors(r.score)
                     Card(colors = CardDefaults.cardColors(containerColor = bg), shape = RoundedCornerShape(12.dp)) {
                         Column(Modifier.padding(12.dp)) {
@@ -50,6 +63,7 @@ fun SolutionScreen(app: Toan6App, submissionId: Long, onBack: () -> Unit) {
                             Text(r.feedback, color = fg, style = MaterialTheme.typography.bodyMedium)
                             if (r.state.work.isNotBlank()) Text("Lời giải em viết: " + r.state.work, style = MaterialTheme.typography.bodyMedium)
                             if (r.state.ink.isNotEmpty()) { Spacer(Modifier.height(6.dp)); InkView(r.state.ink) }
+                            item.takeIf { vn.toan6.app.data.INTERACTIVE_TYPES.contains(it.input.type) }?.let { Spacer(Modifier.height(6.dp)); AnswerVisual(it, r.state) }
                         }
                     }
                 }
