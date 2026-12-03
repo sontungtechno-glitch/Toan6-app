@@ -25,12 +25,21 @@ import java.util.Locale
 object PlainMath {
     private val supMap = mapOf('0' to '⁰', '1' to '¹', '2' to '²', '3' to '³', '4' to '⁴', '5' to '⁵', '6' to '⁶', '7' to '⁷', '8' to '⁸', '9' to '⁹', '−' to '⁻', '-' to '⁻')
     fun of(src: String): String = src.split('\n').joinToString("\n") { nodes(MathParser.parse(it)) }
-    private fun nodes(l: List<MNode>): String = l.joinToString("") {
-        when (it) {
-            is MText -> it.s
-            is MFrac -> wrap(nodes(it.num)) + "/" + wrap(nodes(it.den))
-            is MSup -> nodes(it.base) + nodes(it.exp).trim().let { e -> if (e.isNotEmpty() && e.all { c -> c in supMap }) e.map { c -> supMap[c] }.joinToString("") else "^($e)" }
+    private fun nodes(l: List<MNode>): String {
+        val out = StringBuilder()
+        l.forEach {
+            when (it) {
+                is MText -> out.append(it.s)
+                is MFrac -> {
+                    val f = wrap(nodes(it.num)) + "/" + wrap(nodes(it.den))
+                    // phân số âm đứng sau dấu phép tính thì đặt trong ngoặc: 1/2 + (−3/32)
+                    val neg = f.startsWith("-") || f.startsWith("−")
+                    if (neg && out.toString().trimEnd().lastOrNull()?.let { c -> c in "+-−×·:=" } == true) out.append("(").append(f).append(")") else out.append(f)
+                }
+                is MSup -> out.append(nodes(it.base)).append(nodes(it.exp).trim().let { e -> if (e.isNotEmpty() && e.all { c -> c in supMap }) e.map { c -> supMap[c] }.joinToString("") else "^($e)" })
+            }
         }
+        return out.toString()
     }
     private fun wrap(s: String): String { val t = s.trim(); return if (Regex("""^[−-]?[\p{L}\d,.]+$""").matches(t)) t else "($t)" }
 }
@@ -315,7 +324,7 @@ object ReportPdf {
             val remark = when {
                 cm.isNotBlank() -> cm
                 res != null && res.finalScore(rv) >= 0.999 -> "Em làm đúng. Hãy giữ thói quen kiểm tra lại: ${PlainMath.of(sol.kiemTra)}"
-                else -> "Lưu ý lỗi hay gặp: " + sol.loiSai.joinToString("; ") { PlainMath.of(it) }
+                else -> "Lưu ý lỗi hay gặp: " + sol.loiSai.joinToString("; ") { PlainMath.of(it).trim().trimEnd('.') } + "."
             }
             right += labeled(if (cm.isNotBlank()) "Nhận xét của phụ huynh: " else "Nhận xét: ", remark, COL, CORAL)
             pg.row(listOf(Triple(M, left, null), Triple(M + COL + GAP, right, PAPER)), listOf(COL, COL), minStart = 90f, gapAfter = 10f)
