@@ -1,0 +1,493 @@
+{
+  "chapter": "T6.V2.C06",
+  "lessons": [
+    {
+      "id": "T6.V2.C06.L23",
+      "tomTat": "Phân số $\\frac{a}{b}$ là thương của phép chia $a : b$. Nhân hoặc chia cả tử và mẫu cho cùng một số khác 0, ta được phân số bằng nó.",
+      "mucTieu": [
+        "Hiểu phân số $\\frac{a}{b}$ với $a, b$ là số nguyên, $b \\ne 0$.",
+        "Nhận biết hai phân số bằng nhau.",
+        "Dùng tính chất cơ bản để rút gọn phân số và đưa phân số về mẫu dương."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Phân số",
+          "noiDung": "Với $a, b$ là các số nguyên, $b \\ne 0$, ta gọi $\\frac{a}{b}$ là một phân số: $a$ là tử số (tử), $b$ là mẫu số (mẫu).",
+          "viDu": "$\\frac{-3}{4}$ có tử là $-3$, mẫu là $4$. Phép chia $5 : 7$ viết được thành $\\frac{5}{7}$."
+        },
+        {
+          "ten": "Số nguyên là phân số",
+          "noiDung": "Mọi số nguyên $a$ đều viết được dưới dạng phân số $\\frac{a}{1}$.",
+          "viDu": "$-6 = \\frac{-6}{1}$; $\\quad 0 = \\frac{0}{1}$."
+        },
+        {
+          "ten": "Phân số tối giản",
+          "noiDung": "Phân số tối giản là phân số mà tử và mẫu chỉ có ước chung là $1$ và $-1$.",
+          "viDu": "$\\frac{2}{3}$ là phân số tối giản; $\\frac{6}{9}$ chưa tối giản vì tử và mẫu cùng chia hết cho 3."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Hai phân số bằng nhau",
+          "noiDung": "Hai phân số $\\frac{a}{b}$ và $\\frac{c}{d}$ bằng nhau nếu tích chéo bằng nhau.",
+          "congThuc": "$\\frac{a}{b} = \\frac{c}{d}$ nếu $a \\cdot d = b \\cdot c$"
+        },
+        {
+          "ten": "Tính chất cơ bản (nhân)",
+          "noiDung": "Nhân cả tử và mẫu với cùng một số nguyên khác 0 thì được phân số bằng phân số đã cho.",
+          "congThuc": "$\\frac{a}{b} = \\frac{a \\cdot m}{b \\cdot m}$ với $m \\ne 0$"
+        },
+        {
+          "ten": "Tính chất cơ bản (chia)",
+          "noiDung": "Chia cả tử và mẫu cho cùng một ước chung $n$ của chúng thì được phân số bằng phân số đã cho.",
+          "congThuc": "$\\frac{a}{b} = \\frac{a : n}{b : n}$ với $n \\in$ ƯC$(a, b)$"
+        },
+        {
+          "ten": "Rút gọn phân số",
+          "noiDung": "Chia cả tử và mẫu cho một ước chung khác 1 và $-1$. Chia cho ƯCLN của tử và mẫu (bỏ dấu) thì được ngay phân số tối giản."
+        },
+        {
+          "ten": "Đưa về mẫu dương",
+          "noiDung": "Phân số có mẫu âm: nhân cả tử và mẫu với $-1$.",
+          "congThuc": "$\\frac{a}{-b} = \\frac{-a}{b}$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Hai phân số $\\frac{-3}{4}$ và $\\frac{6}{-8}$ có bằng nhau không?",
+          "cacBuoc": [
+            "Tính tích chéo: $(-3) \\cdot (-8) = 24$ và $4 \\cdot 6 = 24$.",
+            "Hai tích bằng nhau."
+          ],
+          "ketQua": "$\\frac{-3}{4} = \\frac{6}{-8}$."
+        },
+        {
+          "de": "Rút gọn phân số $\\frac{-18}{24}$ về phân số tối giản.",
+          "cacBuoc": [
+            "ƯCLN$(18, 24) = 6$.",
+            "Chia cả tử và mẫu cho 6: $\\frac{-18 : 6}{24 : 6} = \\frac{-3}{4}$."
+          ],
+          "ketQua": "$\\frac{-18}{24} = \\frac{-3}{4}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Rút gọn bằng cách “gạch” chữ số giống nhau: $\\frac{16}{64} = \\frac{1}{4}$ vì gạch hai chữ số 6.",
+          "dung": "Chỉ được chia cả tử và mẫu cho cùng một số: $\\frac{16}{64} = \\frac{16 : 16}{64 : 16} = \\frac{1}{4}$.",
+          "viSao": "Kết quả trùng là may mắn. Thử $\\frac{12}{24}$: gạch số 2 được $\\frac{1}{4}$, nhưng thật ra $\\frac{12}{24} = \\frac{1}{2}$."
+        },
+        {
+          "sai": "Chỉ chia tử mà quên chia mẫu: $\\frac{10}{15} = \\frac{2}{15}$.",
+          "dung": "Chia cả tử và mẫu cho 5: $\\frac{10}{15} = \\frac{2}{3}$.",
+          "viSao": "Tính chất cơ bản luôn làm cùng một phép với cả tử và mẫu."
+        },
+        {
+          "sai": "Viết phân số có mẫu bằng 0, ví dụ $\\frac{3}{0}$.",
+          "dung": "Mẫu luôn khác 0.",
+          "viSao": "Không có phép chia cho 0."
+        }
+      ],
+      "meoNho": [
+        "Tử và mẫu như hai bạn đi cùng nhau: nhân thì cùng nhân, chia thì cùng chia.",
+        "Muốn rút gọn nhanh: tìm ƯCLN rồi chia một lần là xong."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tìm $x$ biết $\\frac{x}{6} = \\frac{2}{3}$.", "dap": "$x \\cdot 3 = 6 \\cdot 2 = 12$, nên $x = 4$." },
+        { "hoi": "Viết $\\frac{5}{-9}$ thành phân số có mẫu dương.", "dap": "$\\frac{-5}{9}$." },
+        { "hoi": "Phân số $\\frac{21}{28}$ đã tối giản chưa?", "dap": "Chưa. ƯCLN$(21, 28) = 7$, rút gọn được $\\frac{3}{4}$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C06.L24",
+      "tomTat": "Muốn so sánh hai phân số, đưa chúng về cùng một mẫu dương rồi so sánh tử. Phân số dương lớn hơn 1 viết được thành hỗn số.",
+      "mucTieu": [
+        "Quy đồng mẫu nhiều phân số.",
+        "So sánh hai phân số cùng mẫu và khác mẫu.",
+        "Đổi qua lại giữa phân số lớn hơn 1 và hỗn số dương."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Quy đồng mẫu",
+          "noiDung": "Quy đồng mẫu nhiều phân số là biến đổi chúng thành các phân số bằng chúng và có cùng một mẫu (mẫu chung).",
+          "viDu": "Quy đồng $\\frac{1}{4}$ và $\\frac{5}{6}$ với mẫu chung 12: $\\frac{3}{12}$ và $\\frac{10}{12}$."
+        },
+        {
+          "ten": "Phân số dương, phân số âm",
+          "noiDung": "Phân số lớn hơn 0 là phân số dương. Phân số nhỏ hơn 0 là phân số âm.",
+          "viDu": "$\\frac{3}{5} > 0$; $\\quad \\frac{-2}{7} < 0$."
+        },
+        {
+          "ten": "Hỗn số dương",
+          "noiDung": "Hỗn số $a\\frac{b}{c}$ gồm phần nguyên $a$ và phần phân số $\\frac{b}{c}$ nhỏ hơn 1. Nó có nghĩa là $a + \\frac{b}{c}$.",
+          "viDu": "$2\\frac{1}{3} = 2 + \\frac{1}{3}$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Các bước quy đồng mẫu",
+          "noiDung": "Bước 1: Đưa các phân số về mẫu dương.\nBước 2: Tìm BCNN của các mẫu, đó là mẫu chung.\nBước 3: Tìm thừa số phụ của mỗi mẫu (mẫu chung chia cho mẫu riêng).\nBước 4: Nhân cả tử và mẫu của mỗi phân số với thừa số phụ tương ứng."
+        },
+        {
+          "ten": "So sánh hai phân số cùng mẫu dương",
+          "noiDung": "Phân số nào có tử lớn hơn thì lớn hơn.",
+          "congThuc": "$\\frac{a}{m} < \\frac{b}{m}$ nếu $a < b$ ($m > 0$)"
+        },
+        {
+          "ten": "So sánh hai phân số khác mẫu",
+          "noiDung": "Viết chúng về cùng một mẫu dương rồi so sánh tử."
+        },
+        {
+          "ten": "Đổi phân số sang hỗn số",
+          "noiDung": "Chia tử cho mẫu: thương là phần nguyên, số dư là tử của phần phân số, mẫu giữ nguyên.",
+          "congThuc": "$\\frac{7}{3} = 2\\frac{1}{3}$ vì $7 : 3 = 2$ dư $1$"
+        },
+        {
+          "ten": "Đổi hỗn số sang phân số",
+          "noiDung": "Lấy phần nguyên nhân mẫu rồi cộng tử, giữ nguyên mẫu.",
+          "congThuc": "$a\\frac{b}{c} = \\frac{a \\cdot c + b}{c}$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "So sánh $\\frac{3}{4}$ và $\\frac{5}{6}$.",
+          "cacBuoc": [
+            "BCNN$(4, 6) = 12$.",
+            "$\\frac{3}{4} = \\frac{9}{12}$; $\\quad \\frac{5}{6} = \\frac{10}{12}$.",
+            "Vì $9 < 10$ nên $\\frac{9}{12} < \\frac{10}{12}$."
+          ],
+          "ketQua": "$\\frac{3}{4} < \\frac{5}{6}$."
+        },
+        {
+          "de": "Viết $\\frac{17}{5}$ thành hỗn số và viết $3\\frac{2}{7}$ thành phân số.",
+          "cacBuoc": [
+            "$17 : 5 = 3$ dư $2$, nên $\\frac{17}{5} = 3\\frac{2}{5}$.",
+            "$3\\frac{2}{7} = \\frac{3 \\cdot 7 + 2}{7} = \\frac{23}{7}$."
+          ],
+          "ketQua": "$\\frac{17}{5} = 3\\frac{2}{5}$; $\\quad 3\\frac{2}{7} = \\frac{23}{7}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "So sánh $\\frac{2}{-5}$ và $\\frac{1}{5}$ bằng cách so sánh tử ngay: $2 > 1$ nên $\\frac{2}{-5} > \\frac{1}{5}$.",
+          "dung": "Đưa về mẫu dương trước: $\\frac{2}{-5} = \\frac{-2}{5} < \\frac{1}{5}$.",
+          "viSao": "Quy tắc “tử lớn hơn thì lớn hơn” chỉ đúng khi hai mẫu bằng nhau và dương."
+        },
+        {
+          "sai": "Đổi hỗn số: $2\\frac{1}{3} = \\frac{2 \\cdot 1 + 3}{3}$ hoặc $= \\frac{2}{3}$.",
+          "dung": "$2\\frac{1}{3} = \\frac{2 \\cdot 3 + 1}{3} = \\frac{7}{3}$.",
+          "viSao": "Phần nguyên 2 bằng $\\frac{6}{3}$, cộng thêm $\\frac{1}{3}$ là $\\frac{7}{3}$."
+        },
+        {
+          "sai": "Nghĩ rằng hai phân số cùng tử thì phân số có mẫu lớn hơn sẽ lớn hơn: $\\frac{1}{8} > \\frac{1}{4}$.",
+          "dung": "Với tử dương bằng nhau, mẫu (dương) càng lớn thì phân số càng nhỏ: $\\frac{1}{8} < \\frac{1}{4}$.",
+          "viSao": "Chia chiếc bánh thành 8 phần thì mỗi phần nhỏ hơn khi chia thành 4 phần."
+        }
+      ],
+      "meoNho": [
+        "So sánh phân số: “Cùng mẫu dương, nhìn tử”.",
+        "Hỗn số: “Nguyên nhân mẫu, cộng tử, giữ mẫu”."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Điền dấu $>$, $<$: $\\frac{-3}{7} \\ldots \\frac{-2}{7}$.", "dap": "$\\frac{-3}{7} < \\frac{-2}{7}$ vì $-3 < -2$." },
+        { "hoi": "Viết $\\frac{11}{4}$ dưới dạng hỗn số.", "dap": "$11 : 4 = 2$ dư $3$, nên $\\frac{11}{4} = 2\\frac{3}{4}$." },
+        { "hoi": "Mẫu chung nhỏ nhất của $\\frac{1}{6}$, $\\frac{3}{8}$ là bao nhiêu?", "dap": "BCNN$(6, 8) = 24$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C06.L25",
+      "tomTat": "Cộng, trừ phân số: cùng mẫu thì cộng (trừ) tử, giữ mẫu; khác mẫu thì quy đồng trước. Trừ đi một số là cộng với số đối của nó.",
+      "mucTieu": [
+        "Cộng, trừ hai phân số cùng mẫu và khác mẫu.",
+        "Tìm số đối của một phân số.",
+        "Dùng tính chất giao hoán, kết hợp để tính nhanh."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Số đối",
+          "noiDung": "Hai phân số gọi là đối nhau nếu tổng của chúng bằng 0. Số đối của $\\frac{a}{b}$ kí hiệu là $-\\frac{a}{b}$.",
+          "viDu": "Số đối của $\\frac{2}{5}$ là $-\\frac{2}{5}$ vì $\\frac{2}{5} + \\frac{-2}{5} = 0$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Cộng hai phân số cùng mẫu",
+          "noiDung": "Cộng các tử và giữ nguyên mẫu.",
+          "congThuc": "$\\frac{a}{m} + \\frac{b}{m} = \\frac{a + b}{m}$"
+        },
+        {
+          "ten": "Cộng hai phân số khác mẫu",
+          "noiDung": "Quy đồng mẫu rồi cộng các tử, giữ nguyên mẫu chung."
+        },
+        {
+          "ten": "Tính chất của phép cộng",
+          "noiDung": "Giao hoán: $\\frac{a}{b} + \\frac{c}{d} = \\frac{c}{d} + \\frac{a}{b}$.\nKết hợp: $(\\frac{a}{b} + \\frac{c}{d}) + \\frac{p}{q} = \\frac{a}{b} + (\\frac{c}{d} + \\frac{p}{q})$.\nCộng với 0: $\\frac{a}{b} + 0 = \\frac{a}{b}$."
+        },
+        {
+          "ten": "Cách viết số đối",
+          "noiDung": "Dấu trừ có thể đặt ở trước phân số, ở tử hoặc ở mẫu.",
+          "congThuc": "$-\\frac{a}{b} = \\frac{-a}{b} = \\frac{a}{-b}$"
+        },
+        {
+          "ten": "Phép trừ phân số",
+          "noiDung": "Muốn trừ một phân số, ta cộng với số đối của nó.",
+          "congThuc": "$\\frac{a}{b} - \\frac{c}{d} = \\frac{a}{b} + (-\\frac{c}{d})$"
+        },
+        {
+          "ten": "Quy tắc dấu ngoặc",
+          "noiDung": "Giống như với số nguyên: bỏ ngoặc có dấu “−” đứng trước thì đổi dấu mọi số hạng trong ngoặc."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Tính $\\frac{-1}{6} + \\frac{3}{4}$.",
+          "cacBuoc": [
+            "BCNN$(6, 4) = 12$: $\\frac{-1}{6} = \\frac{-2}{12}$; $\\frac{3}{4} = \\frac{9}{12}$.",
+            "$\\frac{-2}{12} + \\frac{9}{12} = \\frac{-2 + 9}{12} = \\frac{7}{12}$."
+          ],
+          "ketQua": "$\\frac{7}{12}$."
+        },
+        {
+          "de": "Tính nhanh $\\frac{5}{7} + \\frac{-3}{8} + \\frac{2}{7}$.",
+          "cacBuoc": [
+            "Đổi chỗ để nhóm hai phân số cùng mẫu: $(\\frac{5}{7} + \\frac{2}{7}) + \\frac{-3}{8}$.",
+            "$= 1 + \\frac{-3}{8} = \\frac{8}{8} + \\frac{-3}{8} = \\frac{5}{8}$."
+          ],
+          "ketQua": "$\\frac{5}{8}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Cộng tử với tử, mẫu với mẫu: $\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}$.",
+          "dung": "$\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$.",
+          "viSao": "Chỉ cộng được các phần khi chúng cùng loại, tức là cùng mẫu."
+        },
+        {
+          "sai": "$\\frac{3}{5} - \\frac{-1}{5} = \\frac{2}{5}$.",
+          "dung": "$\\frac{3}{5} - \\frac{-1}{5} = \\frac{3}{5} + \\frac{1}{5} = \\frac{4}{5}$.",
+          "viSao": "Trừ một số âm là cộng với số đối của nó (một số dương)."
+        },
+        {
+          "sai": "Kết quả để là $\\frac{6}{8}$ mà không rút gọn.",
+          "dung": "Rút gọn về $\\frac{3}{4}$.",
+          "viSao": "Kết quả cuối nên viết dưới dạng phân số tối giản."
+        }
+      ],
+      "meoNho": [
+        "“Khác mẫu thì quy đồng, cùng mẫu thì cộng tử.”",
+        "Thấy phép trừ, đổi thành cộng với số đối."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tính $\\frac{2}{9} + \\frac{4}{9}$.", "dap": "$\\frac{6}{9} = \\frac{2}{3}$." },
+        { "hoi": "Tính $\\frac{1}{4} - \\frac{5}{6}$.", "dap": "$\\frac{3}{12} - \\frac{10}{12} = \\frac{-7}{12}$." },
+        { "hoi": "Số đối của $\\frac{-3}{8}$ là gì?", "dap": "$\\frac{3}{8}$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C06.L26",
+      "tomTat": "Nhân phân số: tử nhân tử, mẫu nhân mẫu. Chia cho một phân số là nhân với phân số nghịch đảo của nó.",
+      "mucTieu": [
+        "Nhân hai phân số và dùng tính chất của phép nhân để tính nhanh.",
+        "Tìm phân số nghịch đảo.",
+        "Chia hai phân số."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Phân số nghịch đảo",
+          "noiDung": "Hai số gọi là nghịch đảo của nhau nếu tích của chúng bằng 1. Phân số $\\frac{a}{b}$ (với $a \\ne 0$, $b \\ne 0$) có phân số nghịch đảo là $\\frac{b}{a}$.",
+          "viDu": "Nghịch đảo của $\\frac{-2}{3}$ là $\\frac{3}{-2} = \\frac{-3}{2}$; nghịch đảo của $5$ là $\\frac{1}{5}$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Nhân hai phân số",
+          "noiDung": "Nhân các tử với nhau và nhân các mẫu với nhau.",
+          "congThuc": "$\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}$"
+        },
+        {
+          "ten": "Nhân số nguyên với phân số",
+          "noiDung": "Nhân số nguyên với tử, giữ nguyên mẫu.",
+          "congThuc": "$m \\cdot \\frac{a}{b} = \\frac{m \\cdot a}{b}$"
+        },
+        {
+          "ten": "Tính chất của phép nhân",
+          "noiDung": "Giao hoán, kết hợp, nhân với 1: $\\frac{a}{b} \\cdot 1 = \\frac{a}{b}$.\nPhân phối với phép cộng: $\\frac{a}{b} \\cdot (\\frac{c}{d} + \\frac{p}{q}) = \\frac{a}{b} \\cdot \\frac{c}{d} + \\frac{a}{b} \\cdot \\frac{p}{q}$."
+        },
+        {
+          "ten": "Chia hai phân số",
+          "noiDung": "Nhân số bị chia với số nghịch đảo của số chia.",
+          "congThuc": "$\\frac{a}{b} : \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$ với $\\frac{c}{d} \\ne 0$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Tính $\\frac{-4}{9} \\cdot \\frac{3}{8}$.",
+          "cacBuoc": [
+            "$\\frac{-4}{9} \\cdot \\frac{3}{8} = \\frac{(-4) \\cdot 3}{9 \\cdot 8}$.",
+            "Rút gọn trước khi nhân: chia 4 và 8 cho 4, chia 3 và 9 cho 3: $= \\frac{(-1) \\cdot 1}{3 \\cdot 2} = \\frac{-1}{6}$."
+          ],
+          "ketQua": "$\\frac{-1}{6}$."
+        },
+        {
+          "de": "Tính $\\frac{5}{6} : \\frac{-10}{3}$.",
+          "cacBuoc": [
+            "Nghịch đảo của $\\frac{-10}{3}$ là $\\frac{3}{-10}$.",
+            "$\\frac{5}{6} \\cdot \\frac{3}{-10} = \\frac{15}{-60} = \\frac{-1}{4}$."
+          ],
+          "ketQua": "$\\frac{-1}{4}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Quy đồng mẫu trước khi nhân: $\\frac{1}{2} \\cdot \\frac{1}{3} = \\frac{3}{6} \\cdot \\frac{2}{6} = \\frac{6}{6}$.",
+          "dung": "Nhân thẳng: $\\frac{1}{2} \\cdot \\frac{1}{3} = \\frac{1}{6}$.",
+          "viSao": "Phép nhân không cần quy đồng. Nếu quy đồng thì mẫu phải là $6 \\cdot 6 = 36$."
+        },
+        {
+          "sai": "Đảo ngược số bị chia: $\\frac{2}{3} : \\frac{4}{5} = \\frac{3}{2} \\cdot \\frac{4}{5}$.",
+          "dung": "Đảo ngược số chia: $\\frac{2}{3} : \\frac{4}{5} = \\frac{2}{3} \\cdot \\frac{5}{4} = \\frac{5}{6}$.",
+          "viSao": "Chỉ phân số đứng sau dấu chia mới được nghịch đảo."
+        },
+        {
+          "sai": "Tìm nghịch đảo của số 0.",
+          "dung": "Số 0 không có số nghịch đảo.",
+          "viSao": "Không có số nào nhân với 0 mà bằng 1."
+        }
+      ],
+      "meoNho": [
+        "Nhân: “tử nhân tử, mẫu nhân mẫu”.",
+        "Chia: “giữ, đổi, lật”: giữ số đầu, đổi dấu chia thành nhân, lật ngược số sau."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tính $\\frac{2}{5} \\cdot \\frac{15}{4}$.", "dap": "$\\frac{30}{20} = \\frac{3}{2}$." },
+        { "hoi": "Tìm nghịch đảo của $\\frac{-7}{3}$.", "dap": "$\\frac{-3}{7}$." },
+        { "hoi": "Tính $3 : \\frac{3}{4}$.", "dap": "$3 \\cdot \\frac{4}{3} = 4$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C06.L27",
+      "tomTat": "Biết số, tìm phần: nhân với phân số. Biết phần, tìm số: chia cho phân số.",
+      "mucTieu": [
+        "Tìm giá trị phân số của một số cho trước.",
+        "Tìm một số khi biết giá trị một phân số của nó.",
+        "Giải bài toán thực tế có phân số."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Giá trị phân số của một số",
+          "noiDung": "“$\\frac{m}{n}$ của $a$” là phần nhận được khi chia $a$ thành $n$ phần bằng nhau rồi lấy $m$ phần.",
+          "viDu": "$\\frac{3}{4}$ của 20 là: chia 20 thành 4 phần (mỗi phần 5), lấy 3 phần, được 15."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Bài toán 1: Tìm giá trị phân số của một số",
+          "noiDung": "Muốn tìm $\\frac{m}{n}$ của số $a$, ta tính $a \\cdot \\frac{m}{n}$.",
+          "congThuc": "$\\frac{m}{n}$ của $a$ là $a \\cdot \\frac{m}{n}$"
+        },
+        {
+          "ten": "Bài toán 2: Tìm một số biết giá trị phân số của nó",
+          "noiDung": "Muốn tìm một số biết $\\frac{m}{n}$ của nó bằng $a$, ta tính $a : \\frac{m}{n}$.",
+          "congThuc": "Số cần tìm $= a : \\frac{m}{n}$"
+        },
+        {
+          "ten": "Cả lượng ứng với 1",
+          "noiDung": "Toàn bộ một lượng ứng với phân số 1. Phần còn lại $= 1 -$ phần đã biết."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Lớp 6A có 40 học sinh, trong đó $\\frac{3}{8}$ số học sinh thích bóng đá. Hỏi có bao nhiêu bạn thích bóng đá?",
+          "cacBuoc": [
+            "Đây là bài toán tìm $\\frac{3}{8}$ của 40.",
+            "$40 \\cdot \\frac{3}{8} = 15$."
+          ],
+          "ketQua": "15 bạn."
+        },
+        {
+          "de": "Mai đã đọc 60 trang, bằng $\\frac{2}{5}$ cuốn sách. Cuốn sách có bao nhiêu trang?",
+          "cacBuoc": [
+            "Biết $\\frac{2}{5}$ của cuốn sách là 60 trang, tìm cả cuốn.",
+            "$60 : \\frac{2}{5} = 60 \\cdot \\frac{5}{2} = 150$."
+          ],
+          "ketQua": "150 trang."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Nhầm hai bài toán: biết $\\frac{2}{5}$ cuốn sách là 60 trang mà tính $60 \\cdot \\frac{2}{5} = 24$.",
+          "dung": "Đề cho phần, hỏi cả, nên phải chia: $60 : \\frac{2}{5} = 150$.",
+          "viSao": "Cả cuốn sách phải nhiều trang hơn một phần của nó. Kiểm tra lại: $150 \\cdot \\frac{2}{5} = 60$ đúng."
+        },
+        {
+          "sai": "Tính phần còn lại bằng cách lấy số lượng trừ phân số: $40 - \\frac{3}{8}$.",
+          "dung": "Phần còn lại là $1 - \\frac{3}{8} = \\frac{5}{8}$, ứng với $40 \\cdot \\frac{5}{8} = 25$ bạn.",
+          "viSao": "Phân số và số lượng là hai loại khác nhau, không trừ trực tiếp."
+        }
+      ],
+      "meoNho": [
+        "Biết cả, tìm phần thì nhân. Biết phần, tìm cả thì chia.",
+        "Làm xong, thử lại bằng bài toán ngược để kiểm tra."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tìm $\\frac{2}{3}$ của 45.", "dap": "$45 \\cdot \\frac{2}{3} = 30$." },
+        { "hoi": "Tìm một số biết $\\frac{3}{4}$ của nó bằng 27.", "dap": "$27 : \\frac{3}{4} = 36$." }
+      ]
+    },
+    {
+      "id": "T6.V2.C06.OT6",
+      "tomTat": "Ôn lại toàn bộ Chương VI: khái niệm phân số, so sánh, bốn phép tính và hai bài toán về phân số.",
+      "mucTieu": [
+        "Hệ thống lại kiến thức của 5 bài trong chương.",
+        "Biết chọn đúng quy tắc cho từng dạng bài.",
+        "Tính nhanh nhờ các tính chất của phép tính."
+      ],
+      "soDo": [
+        { "ten": "Bài 23. Phân số bằng nhau", "y": ["$\\frac{a}{b}$ với $a, b$ là số nguyên, $b \\ne 0$", "$\\frac{a}{b} = \\frac{c}{d}$ khi $a \\cdot d = b \\cdot c$", "Rút gọn: chia tử và mẫu cho ƯCLN"] },
+        { "ten": "Bài 24. So sánh. Hỗn số", "y": ["Quy đồng về cùng mẫu dương rồi so sánh tử", "$a\\frac{b}{c} = \\frac{a \\cdot c + b}{c}$"] },
+        { "ten": "Bài 25. Cộng, trừ", "y": ["Cùng mẫu: cộng (trừ) tử, giữ mẫu", "$\\frac{a}{b} - \\frac{c}{d} = \\frac{a}{b} + (-\\frac{c}{d})$"] },
+        { "ten": "Bài 26. Nhân, chia", "y": ["$\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}$", "$\\frac{a}{b} : \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$"] },
+        { "ten": "Bài 27. Hai bài toán", "y": ["$\\frac{m}{n}$ của $a$ là $a \\cdot \\frac{m}{n}$", "Biết $\\frac{m}{n}$ của số đó là $a$: số đó $= a : \\frac{m}{n}$"] }
+      ],
+      "quyTac": [
+        {
+          "ten": "Thứ tự thực hiện phép tính",
+          "noiDung": "Giống như với số nguyên: trong ngoặc trước; lũy thừa, rồi nhân chia, rồi cộng trừ; từ trái sang phải."
+        },
+        {
+          "ten": "Tính chất phân phối (dùng để tính nhanh)",
+          "noiDung": "Khi các tích có chung một thừa số, đặt thừa số chung ra ngoài.",
+          "congThuc": "$\\frac{a}{b} \\cdot \\frac{c}{d} + \\frac{a}{b} \\cdot \\frac{p}{q} = \\frac{a}{b} \\cdot (\\frac{c}{d} + \\frac{p}{q})$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Tính nhanh $\\frac{5}{9} \\cdot \\frac{7}{13} + \\frac{5}{9} \\cdot \\frac{6}{13}$.",
+          "cacBuoc": [
+            "Hai tích có chung thừa số $\\frac{5}{9}$: $= \\frac{5}{9} \\cdot (\\frac{7}{13} + \\frac{6}{13})$.",
+            "$= \\frac{5}{9} \\cdot 1 = \\frac{5}{9}$."
+          ],
+          "ketQua": "$\\frac{5}{9}$."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Cộng hỗn số bằng cách cộng phần nguyên rồi ghép phần phân số mà quên nhớ: $1\\frac{2}{3} + 2\\frac{2}{3} = 3\\frac{4}{3}$ và để nguyên.",
+          "dung": "$3\\frac{4}{3} = 3 + 1\\frac{1}{3} = 4\\frac{1}{3}$.",
+          "viSao": "Phần phân số của hỗn số phải nhỏ hơn 1."
+        },
+        {
+          "sai": "Làm phép cộng trước phép nhân: $\\frac{1}{2} + \\frac{1}{2} \\cdot 4 = 1 \\cdot 4 = 4$.",
+          "dung": "$\\frac{1}{2} + \\frac{1}{2} \\cdot 4 = \\frac{1}{2} + 2 = \\frac{5}{2}$.",
+          "viSao": "Nhân, chia làm trước cộng, trừ."
+        }
+      ],
+      "meoNho": [
+        "Gặp bài tính, hỏi trước: có tính nhanh được không? Tìm cặp cùng mẫu, cặp có tổng bằng 1, hay thừa số chung."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Tính $\\frac{3}{4} + \\frac{1}{4} : \\frac{1}{2}$.", "dap": "$\\frac{3}{4} + \\frac{1}{2} = \\frac{5}{4}$." },
+        { "hoi": "Sắp xếp tăng dần: $\\frac{1}{2}$; $\\frac{-1}{3}$; $\\frac{2}{3}$.", "dap": "$\\frac{-1}{3} < \\frac{1}{2} < \\frac{2}{3}$." }
+      ]
+    }
+  ]
+}

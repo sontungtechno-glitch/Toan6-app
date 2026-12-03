@@ -64,13 +64,16 @@ fun AppNav(app: Toan6App) {
         }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },
-                onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") })
+                onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") },
+                onKnowledge = { nav.navigate("knowledge/${b.arguments!!.getString("id")!!}") })
         }
+        composable("knowledge/{id}") { b -> KnowledgeScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() }) }
         composable("exercise/{id}") { b ->
             val id = b.arguments!!.getString("id")!!
             val vm: ExerciseViewModel = viewModel(key = id, factory = viewModelFactory { initializer { ExerciseViewModel(app, id) } })
             ExerciseScreen(vm, onBack = { nav.popBackStack() }, onSubmitted = { sid -> nav.navigate("result/$sid") { popUpTo("exercise/{id}") { inclusive = true } } },
-                onModel = { nav.navigate("model/$it") })
+                onModel = { nav.navigate("model/$it") },
+                onKnowledge = app.content.lessonOf(id)?.id?.takeIf { app.content.knowledgeOf(it) != null }?.let { lid -> { nav.navigate("knowledge/$lid") } })
         }
         composable("result/{sid}", arguments = listOf(navArgument("sid") { type = NavType.LongType })) { b ->
             ResultScreen(app, b.arguments!!.getLong("sid"), onBack = { nav.popBackStack() }, onSolution = { nav.navigate("solution/$it") },

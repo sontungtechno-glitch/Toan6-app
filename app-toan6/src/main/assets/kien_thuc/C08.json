@@ -1,0 +1,481 @@
+{
+  "chapter": "T6.V2.C08",
+  "lessons": [
+    {
+      "id": "T6.V2.C08.L32",
+      "tomTat": "Điểm và đường thẳng là hai hình cơ bản nhất. Qua hai điểm phân biệt có một và chỉ một đường thẳng. Hai đường thẳng phân biệt hoặc cắt nhau, hoặc song song.",
+      "mucTieu": [
+        "Đặt tên, vẽ điểm và đường thẳng; dùng kí hiệu $\\in$, $\\notin$.",
+        "Nhận biết ba điểm thẳng hàng.",
+        "Nhận biết hai đường thẳng cắt nhau, song song."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Điểm",
+          "noiDung": "Điểm được biểu diễn bằng một dấu chấm nhỏ, đặt tên bằng chữ cái in hoa: A, B, C, …",
+          "viDu": "Hai điểm có tên khác nhau là hai điểm phân biệt."
+        },
+        {
+          "ten": "Đường thẳng",
+          "noiDung": "Đường thẳng không bị giới hạn về hai phía. Đặt tên bằng chữ cái thường (a, d, …), bằng tên hai điểm trên nó (đường thẳng AB) hoặc hai chữ cái thường (đường thẳng xy).",
+          "viDu": "Đường thẳng AB và đường thẳng BA là một."
+        },
+        {
+          "ten": "Điểm thuộc, không thuộc đường thẳng",
+          "noiDung": "Điểm A nằm trên đường thẳng d: $A \\in d$. Điểm B không nằm trên d: $B \\notin d$.",
+          "viDu": "$A \\in d$ đọc là “điểm A thuộc đường thẳng d”."
+        },
+        {
+          "ten": "Ba điểm thẳng hàng",
+          "noiDung": "Ba điểm cùng thuộc một đường thẳng là ba điểm thẳng hàng. Nếu không có đường thẳng nào đi qua cả ba điểm thì ba điểm không thẳng hàng."
+        },
+        {
+          "ten": "Hai đường thẳng cắt nhau, song song",
+          "noiDung": "Hai đường thẳng có đúng một điểm chung gọi là cắt nhau; điểm chung đó là giao điểm.\nHai đường thẳng không có điểm chung nào gọi là song song.",
+          "viDu": "Hai mép đối diện của trang vở nằm trên hai đường thẳng song song."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đường thẳng qua hai điểm",
+          "noiDung": "Có một và chỉ một đường thẳng đi qua hai điểm phân biệt A và B."
+        },
+        {
+          "ten": "Đếm số đường thẳng",
+          "noiDung": "Với $n$ điểm, không có ba điểm nào thẳng hàng, số đường thẳng đi qua hai trong số các điểm đó là:",
+          "congThuc": "$\\frac{n \\cdot (n - 1)}{2}$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Cho ba điểm A, B, C không thẳng hàng. Vẽ được bao nhiêu đường thẳng đi qua hai trong ba điểm đó?",
+          "cacBuoc": [
+            "Mỗi cặp điểm cho một đường thẳng: AB, BC, CA.",
+            "Kiểm tra bằng công thức: $\\frac{3 \\cdot 2}{2} = 3$."
+          ],
+          "ketQua": "3 đường thẳng."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Vẽ đường thẳng có hai đầu chấm dừng lại ở hai điểm A và B.",
+          "dung": "Đường thẳng kéo dài về hai phía, không có điểm đầu, điểm cuối.",
+          "viSao": "Hình có hai đầu mút là đoạn thẳng, không phải đường thẳng."
+        },
+        {
+          "sai": "Thấy hai đường thẳng trên hình chưa gặp nhau thì kết luận chúng song song.",
+          "dung": "Kéo dài thêm: nếu chúng gặp nhau ở một điểm thì là cắt nhau.",
+          "viSao": "Hình vẽ chỉ thể hiện một phần của đường thẳng."
+        },
+        {
+          "sai": "Viết $A \\in a$ khi điểm A nằm ngoài đường thẳng a.",
+          "dung": "Viết $A \\notin a$.",
+          "viSao": "Kí hiệu $\\in$ nghĩa là “nằm trên”, có gạch chéo $\\notin$ là “không nằm trên”."
+        }
+      ],
+      "meoNho": [
+        "Điểm: chữ in hoa. Đường thẳng: chữ thường.",
+        "“Hai điểm, một đường”."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Có 4 điểm, không có ba điểm nào thẳng hàng. Vẽ được bao nhiêu đường thẳng đi qua hai trong bốn điểm?", "dap": "$\\frac{4 \\cdot 3}{2} = 6$ đường thẳng." },
+        { "hoi": "Hai đường thẳng phân biệt có thể có hai điểm chung không?", "dap": "Không. Nếu có hai điểm chung thì chúng trùng nhau, vì qua hai điểm chỉ có một đường thẳng." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.L33",
+      "tomTat": "Trong ba điểm thẳng hàng, có đúng một điểm nằm giữa hai điểm còn lại. Mỗi điểm O trên một đường thẳng chia đường thẳng thành hai tia đối nhau gốc O.",
+      "mucTieu": [
+        "Nhận biết điểm nằm giữa hai điểm.",
+        "Hiểu và vẽ tia, đọc tên tia.",
+        "Nhận biết hai tia đối nhau."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Điểm nằm giữa hai điểm",
+          "noiDung": "Khi A, B, C thẳng hàng và A, C nằm khác phía đối với B, ta nói B nằm giữa A và C. Trong ba điểm thẳng hàng, có một và chỉ một điểm nằm giữa hai điểm còn lại.",
+          "viDu": "A, B, C nằm trên một đường thẳng theo thứ tự đó thì B nằm giữa A và C."
+        },
+        {
+          "ten": "Tia",
+          "noiDung": "Hình gồm điểm O và một phần đường thẳng bị chia ra bởi O gọi là một tia gốc O. Tia chỉ giới hạn ở gốc, kéo dài mãi về một phía.",
+          "viDu": "Tia Ox, tia AB (gốc A, đi qua B)."
+        },
+        {
+          "ten": "Hai tia đối nhau",
+          "noiDung": "Hai tia chung gốc và tạo thành một đường thẳng gọi là hai tia đối nhau.",
+          "viDu": "Điểm O nằm trên đường thẳng xy tạo ra hai tia đối nhau Ox và Oy."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đọc tên tia",
+          "noiDung": "Luôn đọc (viết) tên gốc trước. Tia AB gồm điểm A và các điểm nằm cùng phía với B đối với A (kể cả B)."
+        },
+        {
+          "ten": "Điểm nằm giữa và hai tia đối nhau",
+          "noiDung": "Nếu B nằm giữa A và C thì hai tia BA và BC đối nhau; hai tia AB và AC trùng nhau."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Cho ba điểm M, N, P thẳng hàng theo thứ tự đó. Kể tên hai tia đối nhau gốc N và hai tia trùng nhau gốc M.",
+          "cacBuoc": [
+            "N nằm giữa M và P nên M, P nằm khác phía đối với N.",
+            "Tia NM và tia NP đối nhau.",
+            "N và P cùng phía đối với M nên tia MN và tia MP trùng nhau."
+          ],
+          "ketQua": "Đối nhau: NM và NP. Trùng nhau: MN và MP."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Tia AB và tia BA là một tia.",
+          "dung": "Tia AB có gốc A, tia BA có gốc B: đó là hai tia khác nhau.",
+          "viSao": "Tên tia phụ thuộc vào gốc. Còn đường thẳng AB và BA mới là một."
+        },
+        {
+          "sai": "Hai tia Ax và By nằm trên cùng một đường thẳng, ngược hướng nhau, là hai tia đối nhau.",
+          "dung": "Hai tia đối nhau phải chung gốc.",
+          "viSao": "Định nghĩa yêu cầu đủ hai điều: chung gốc và tạo thành một đường thẳng."
+        }
+      ],
+      "meoNho": [
+        "Tia như tia nắng: xuất phát từ một điểm và đi mãi về một phía.",
+        "Viết tên tia: gốc đứng trước."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Điểm O nằm trên đường thẳng xy. Có mấy tia gốc O trên đường thẳng đó?", "dap": "2 tia: Ox và Oy, chúng đối nhau." },
+        { "hoi": "A, B, C thẳng hàng, B nằm giữa A và C. Tia đối của tia BC là tia nào?", "dap": "Tia BA." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.L34",
+      "tomTat": "Đoạn thẳng AB gồm hai điểm A, B và tất cả các điểm nằm giữa A và B. Nếu M nằm giữa A và B thì $AM + MB = AB$.",
+      "mucTieu": [
+        "Nhận biết, vẽ đoạn thẳng.",
+        "Đo và so sánh độ dài hai đoạn thẳng.",
+        "Tính độ dài đoạn thẳng nhờ hệ thức $AM + MB = AB$."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Đoạn thẳng",
+          "noiDung": "Đoạn thẳng AB là hình gồm hai điểm A, B và tất cả các điểm nằm giữa A và B. A và B là hai đầu mút (hai mút) của đoạn thẳng.",
+          "viDu": "Đoạn thẳng AB và đoạn thẳng BA là một."
+        },
+        {
+          "ten": "Độ dài đoạn thẳng",
+          "noiDung": "Mỗi đoạn thẳng có một độ dài, là một số dương. Độ dài đoạn AB cũng là khoảng cách giữa hai điểm A và B, kí hiệu là AB.",
+          "viDu": "$AB = 5$ cm."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "So sánh hai đoạn thẳng",
+          "noiDung": "So sánh hai đoạn thẳng bằng cách so sánh độ dài của chúng: $AB = CD$, $AB < CD$ hoặc $AB > CD$."
+        },
+        {
+          "ten": "Cộng độ dài đoạn thẳng",
+          "noiDung": "Nếu điểm M nằm giữa hai điểm A và B thì:",
+          "congThuc": "$AM + MB = AB$"
+        },
+        {
+          "ten": "Đo độ dài",
+          "noiDung": "Đặt vạch số 0 của thước trùng với một mút, cạnh thước đi qua mút kia; đọc số ở vạch trùng với mút còn lại."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Điểm M nằm giữa A và B, $AM = 3$ cm, $AB = 8$ cm. Tính MB.",
+          "cacBuoc": [
+            "M nằm giữa A và B nên $AM + MB = AB$.",
+            "$3 + MB = 8$, suy ra $MB = 8 - 3 = 5$ (cm)."
+          ],
+          "ketQua": "$MB = 5$ cm."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Dùng $AM + MB = AB$ khi chưa biết M có nằm giữa A và B không.",
+          "dung": "Phải chỉ ra M nằm giữa A và B trước rồi mới viết hệ thức.",
+          "viSao": "Nếu B nằm giữa A và M thì hệ thức đúng lại là $AB + BM = AM$."
+        },
+        {
+          "sai": "Đo bắt đầu từ mép thước thay vì từ vạch số 0.",
+          "dung": "Đặt mút đoạn thẳng trùng vạch số 0.",
+          "viSao": "Nhiều thước có một khoảng trống trước vạch 0, đo từ mép sẽ bị sai."
+        },
+        {
+          "sai": "Viết đơn vị lẫn lộn: $AM = 3$ cm, $MB = 20$ mm nên $AB = 23$.",
+          "dung": "Đổi $20$ mm $= 2$ cm, $AB = 5$ cm.",
+          "viSao": "Chỉ cộng các độ dài cùng đơn vị đo."
+        }
+      ],
+      "meoNho": [
+        "Đường thẳng: hai đầu mở. Tia: một đầu mở. Đoạn thẳng: hai đầu đóng.",
+        "“Phần nhỏ cộng phần nhỏ bằng cả đoạn”: $AM + MB = AB$."
+      ],
+      "tuKiemTra": [
+        { "hoi": "M nằm giữa A và B, $AM = 2,5$ cm, $MB = 4$ cm. Tính AB.", "dap": "$AB = 2,5 + 4 = 6,5$ cm." },
+        { "hoi": "Có 4 điểm A, B, C, D thẳng hàng. Có bao nhiêu đoạn thẳng có hai mút là hai trong bốn điểm đó?", "dap": "$\\frac{4 \\cdot 3}{2} = 6$ đoạn thẳng." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.L35",
+      "tomTat": "Trung điểm I của đoạn thẳng AB là điểm nằm giữa A, B và cách đều A, B. Khi đó $IA = IB = \\frac{AB}{2}$.",
+      "mucTieu": [
+        "Nhận biết trung điểm của đoạn thẳng.",
+        "Tính độ dài khi biết trung điểm.",
+        "Vẽ trung điểm của một đoạn thẳng."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Trung điểm",
+          "noiDung": "Trung điểm của đoạn thẳng AB là điểm I nằm giữa A, B và $IA = IB$. Trung điểm còn gọi là điểm chính giữa.",
+          "viDu": "AB dài 6 cm, I là trung điểm thì $IA = IB = 3$ cm."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Độ dài khi có trung điểm",
+          "noiDung": "Nếu I là trung điểm của AB thì:",
+          "congThuc": "$IA = IB = \\frac{AB}{2}$; $\\quad AB = 2 \\cdot IA$"
+        },
+        {
+          "ten": "Cách vẽ trung điểm",
+          "noiDung": "Đo độ dài AB rồi chia đôi. Trên đoạn AB, đặt điểm I sao cho $AI = \\frac{AB}{2}$."
+        },
+        {
+          "ten": "Chứng tỏ một điểm là trung điểm",
+          "noiDung": "Cần nêu đủ hai ý: I nằm giữa A và B, và $IA = IB$."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Trên tia Ox lấy A, B sao cho $OA = 2$ cm, $OB = 6$ cm. Gọi M là trung điểm của AB. Tính AB và OM.",
+          "cacBuoc": [
+            "A, B cùng trên tia Ox và $OA < OB$ nên A nằm giữa O và B: $AB = 6 - 2 = 4$ (cm).",
+            "M là trung điểm AB nên $AM = \\frac{4}{2} = 2$ (cm).",
+            "A nằm giữa O và M nên $OM = OA + AM = 2 + 2 = 4$ (cm)."
+          ],
+          "ketQua": "$AB = 4$ cm, $OM = 4$ cm."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Chỉ cần $IA = IB$ là I là trung điểm của AB.",
+          "dung": "Thêm điều kiện I nằm giữa A và B.",
+          "viSao": "Một điểm nằm ngoài đường thẳng AB vẫn có thể cách đều A và B nhưng không phải trung điểm."
+        },
+        {
+          "sai": "I là trung điểm AB, $AB = 7$ cm nên $IA = 3$ cm.",
+          "dung": "$IA = 7 : 2 = 3,5$ cm.",
+          "viSao": "Độ dài có thể là số thập phân, không làm tròn khi đề không yêu cầu."
+        }
+      ],
+      "meoNho": [
+        "Trung điểm = “nằm giữa” + “cách đều”."
+      ],
+      "tuKiemTra": [
+        { "hoi": "I là trung điểm của MN, $IM = 4,5$ cm. Tính MN.", "dap": "$MN = 2 \\cdot 4,5 = 9$ cm." },
+        { "hoi": "Mỗi đoạn thẳng có bao nhiêu trung điểm?", "dap": "Đúng một trung điểm." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.L36",
+      "tomTat": "Góc là hình gồm hai tia chung gốc. Gốc chung là đỉnh, hai tia là hai cạnh. Khi hai cạnh là hai tia đối nhau, ta có góc bẹt.",
+      "mucTieu": [
+        "Nhận biết góc, đỉnh và cạnh của góc.",
+        "Đọc và viết kí hiệu góc.",
+        "Nhận biết góc bẹt và điểm nằm trong góc."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Góc",
+          "noiDung": "Góc là hình gồm hai tia chung gốc. Gốc chung là đỉnh của góc, hai tia là hai cạnh của góc.",
+          "viDu": "Hai tia Ox, Oy tạo thành góc xOy: đỉnh O, cạnh Ox và Oy."
+        },
+        {
+          "ten": "Kí hiệu góc",
+          "noiDung": "Góc xOy viết là $\\widehat{xOy}$, $\\widehat{yOx}$, $\\widehat{O}$ hoặc $\\angle xOy$. Đỉnh luôn viết ở giữa.",
+          "viDu": "Góc có đỉnh B, hai cạnh BA và BC là $\\widehat{ABC}$."
+        },
+        {
+          "ten": "Góc bẹt",
+          "noiDung": "Góc có hai cạnh là hai tia đối nhau gọi là góc bẹt.",
+          "viDu": "O nằm trên đường thẳng xy thì $\\widehat{xOy}$ là góc bẹt."
+        },
+        {
+          "ten": "Điểm trong của góc",
+          "noiDung": "Với góc xOy không phải góc bẹt, lấy A trên Ox và B trên Oy (khác O). Nếu M nằm giữa A và B thì M là điểm nằm trong góc xOy. Các điểm trên hai cạnh không phải điểm trong của góc."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Đếm số góc",
+          "noiDung": "Với $n$ tia chung gốc (không có hai tia nào trùng nhau), số góc tạo thành là:",
+          "congThuc": "$\\frac{n \\cdot (n - 1)}{2}$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Vẽ ba tia chung gốc Ox, Oy, Oz. Kể tên các góc tạo thành.",
+          "cacBuoc": [
+            "Mỗi cặp tia tạo một góc: $\\widehat{xOy}$, $\\widehat{yOz}$, $\\widehat{xOz}$.",
+            "Kiểm tra: $\\frac{3 \\cdot 2}{2} = 3$."
+          ],
+          "ketQua": "3 góc."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Viết góc đỉnh O là $\\widehat{Oxy}$.",
+          "dung": "$\\widehat{xOy}$: tên đỉnh nằm ở giữa.",
+          "viSao": "Chữ cái ở giữa luôn là đỉnh của góc."
+        },
+        {
+          "sai": "Viết $\\widehat{B}$ khi tại B có nhiều góc.",
+          "dung": "Dùng ba chữ cái, ví dụ $\\widehat{ABC}$, $\\widehat{ABD}$.",
+          "viSao": "Một chữ cái chỉ dùng được khi tại đỉnh đó chỉ có một góc, không gây nhầm lẫn."
+        }
+      ],
+      "meoNho": [
+        "Góc như chiếc compa mở: đỉnh là chỗ nối, hai chân là hai cạnh.",
+        "Đọc tên góc: “cạnh, ĐỈNH, cạnh”."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Có 4 tia chung gốc, không có hai tia nào trùng nhau. Có bao nhiêu góc?", "dap": "$\\frac{4 \\cdot 3}{2} = 6$ góc." },
+        { "hoi": "Góc $\\widehat{MNP}$ có đỉnh và các cạnh nào?", "dap": "Đỉnh N, hai cạnh NM và NP." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.L37",
+      "tomTat": "Mỗi góc có một số đo, đơn vị là độ (°). Góc bẹt bằng $180^\\circ$, góc vuông bằng $90^\\circ$. Nhỏ hơn góc vuông là góc nhọn, lớn hơn góc vuông và nhỏ hơn góc bẹt là góc tù.",
+      "mucTieu": [
+        "Đo góc bằng thước đo góc.",
+        "Vẽ góc có số đo cho trước.",
+        "Phân loại góc nhọn, vuông, tù, bẹt."
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Số đo góc",
+          "noiDung": "Mỗi góc có một số đo. Số đo của góc bẹt là $180^\\circ$. Số đo của mỗi góc không vượt quá $180^\\circ$.",
+          "viDu": "$\\widehat{xOy} = 60^\\circ$."
+        },
+        {
+          "ten": "Hai góc bằng nhau",
+          "noiDung": "Hai góc bằng nhau nếu số đo của chúng bằng nhau. Góc nào có số đo lớn hơn thì lớn hơn."
+        },
+        {
+          "ten": "Các loại góc",
+          "noiDung": "Góc vuông: bằng $90^\\circ$.\nGóc nhọn: nhỏ hơn $90^\\circ$.\nGóc tù: lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$.\nGóc bẹt: bằng $180^\\circ$."
+        }
+      ],
+      "quyTac": [
+        {
+          "ten": "Cách đo góc xOy",
+          "noiDung": "Bước 1: Đặt tâm thước trùng với đỉnh O.\nBước 2: Xoay thước để một cạnh, chẳng hạn Ox, đi qua vạch 0.\nBước 3: Cạnh Oy đi qua vạch nào trên vòng cung chứa vạch 0 đó thì số ghi ở vạch ấy là số đo góc."
+        },
+        {
+          "ten": "Cách vẽ góc xOy có số đo cho trước",
+          "noiDung": "Vẽ tia Ox. Đặt tâm thước trùng O, vạch 0 nằm trên Ox. Chấm một điểm A tại vạch ứng với số đo cần vẽ. Vẽ tia OA, ta được góc cần vẽ."
+        },
+        {
+          "ten": "Hai vòng số trên thước",
+          "noiDung": "Mỗi vạch có hai số ở hai vòng cung, tổng của chúng bằng $180^\\circ$.",
+          "congThuc": "$50^\\circ + 130^\\circ = 180^\\circ$"
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Khi đo góc nhọn xOy, cạnh Oy đi qua vạch có hai số $50^\\circ$ và $130^\\circ$. Góc xOy bằng bao nhiêu độ?",
+          "cacBuoc": [
+            "Góc xOy là góc nhọn nên nhỏ hơn $90^\\circ$.",
+            "Trong hai số $50^\\circ$ và $130^\\circ$, chỉ $50^\\circ$ nhỏ hơn $90^\\circ$."
+          ],
+          "ketQua": "$\\widehat{xOy} = 50^\\circ$."
+        },
+        {
+          "de": "Phân loại các góc: $35^\\circ$; $90^\\circ$; $120^\\circ$; $180^\\circ$.",
+          "cacBuoc": [
+            "$35^\\circ < 90^\\circ$: góc nhọn. $90^\\circ$: góc vuông.",
+            "$90^\\circ < 120^\\circ < 180^\\circ$: góc tù. $180^\\circ$: góc bẹt."
+          ],
+          "ketQua": "Nhọn, vuông, tù, bẹt."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Đọc nhầm vòng số: góc nhọn mà ghi $130^\\circ$.",
+          "dung": "Đọc trên vòng cung có vạch 0 nằm trên cạnh thứ nhất; ước lượng trước góc nhọn hay tù.",
+          "viSao": "Thước có hai vòng số ngược chiều nhau, mỗi vạch có hai số cộng lại bằng $180^\\circ$."
+        },
+        {
+          "sai": "Đặt tâm thước lệch khỏi đỉnh góc.",
+          "dung": "Tâm thước (điểm giữa cạnh thẳng của thước) phải trùng với đỉnh.",
+          "viSao": "Lệch tâm thì số đọc được sẽ sai."
+        },
+        {
+          "sai": "Cạnh góc vẽ ngắn nên nghĩ góc nhỏ hơn.",
+          "dung": "Độ lớn của góc chỉ phụ thuộc độ mở giữa hai cạnh.",
+          "viSao": "Cạnh của góc là tia, dài vô tận, độ dài vẽ trên giấy không quan trọng."
+        }
+      ],
+      "meoNho": [
+        "Ước lượng trước khi đo: “hẹp hơn góc vở là nhọn, rộng hơn là tù”.",
+        "Góc của trang vở, góc bảng là góc vuông."
+      ],
+      "tuKiemTra": [
+        { "hoi": "Lúc 3 giờ đúng, kim giờ và kim phút tạo thành góc bao nhiêu độ? Đó là góc gì?", "dap": "$90^\\circ$, góc vuông." },
+        { "hoi": "Lúc 6 giờ đúng thì sao?", "dap": "$180^\\circ$, góc bẹt." }
+      ]
+    },
+    {
+      "id": "T6.V2.C08.OT8",
+      "tomTat": "Ôn lại Chương VIII: điểm, đường thẳng, tia, đoạn thẳng, trung điểm, góc và số đo góc.",
+      "mucTieu": [
+        "Phân biệt đường thẳng, tia, đoạn thẳng.",
+        "Vận dụng hệ thức $AM + MB = AB$ và tính chất trung điểm.",
+        "Đo, vẽ và phân loại góc."
+      ],
+      "soDo": [
+        { "ten": "Bài 32. Điểm, đường thẳng", "y": ["Qua hai điểm có đúng một đường thẳng", "Cắt nhau: 1 điểm chung; song song: không có điểm chung"] },
+        { "ten": "Bài 33. Tia", "y": ["Trong 3 điểm thẳng hàng có đúng 1 điểm nằm giữa", "Hai tia đối nhau: chung gốc, tạo thành đường thẳng"] },
+        { "ten": "Bài 34. Đoạn thẳng", "y": ["M nằm giữa A và B thì $AM + MB = AB$"] },
+        { "ten": "Bài 35. Trung điểm", "y": ["I nằm giữa A, B và $IA = IB = \\frac{AB}{2}$"] },
+        { "ten": "Bài 36. Góc", "y": ["Hai tia chung gốc tạo thành góc", "Đỉnh viết ở giữa: $\\widehat{xOy}$"] },
+        { "ten": "Bài 37. Số đo góc", "y": ["Nhọn $< 90^\\circ$ = vuông $<$ tù $< 180^\\circ$ = bẹt"] }
+      ],
+      "khaiNiem": [
+        {
+          "ten": "Phân biệt ba hình",
+          "noiDung": "Đường thẳng AB: không giới hạn cả hai phía, AB và BA là một.\nTia AB: giới hạn ở gốc A, tia AB khác tia BA.\nĐoạn thẳng AB: giới hạn ở hai mút A và B, AB và BA là một."
+        }
+      ],
+      "viDuMau": [
+        {
+          "de": "Trên đường thẳng xy lấy O. Trên tia Ox lấy A với $OA = 3$ cm, trên tia Oy lấy B với $OB = 3$ cm. O có phải trung điểm của AB không?",
+          "cacBuoc": [
+            "Ox và Oy là hai tia đối nhau, A thuộc Ox, B thuộc Oy nên O nằm giữa A và B.",
+            "$OA = OB = 3$ cm."
+          ],
+          "ketQua": "O là trung điểm của AB."
+        }
+      ],
+      "loiSai": [
+        {
+          "sai": "Hai đường thẳng không cắt nhau thì luôn song song.",
+          "dung": "Hai đường thẳng phân biệt không cắt nhau thì song song.",
+          "viSao": "Hai đường thẳng trùng nhau cũng không “cắt nhau” theo nghĩa có đúng một điểm chung."
+        }
+      ],
+      "meoNho": [
+        "Đọc kĩ đề có chữ “đường thẳng”, “tia” hay “đoạn thẳng” để vẽ đúng hình."
+      ],
+      "tuKiemTra": [
+        { "hoi": "M nằm giữa A và B, $AB = 10$ cm, $AM = 5$ cm. M có phải trung điểm AB không?", "dap": "Có. $MB = 10 - 5 = 5 = AM$ và M nằm giữa A, B." },
+        { "hoi": "Góc $100^\\circ$ là góc gì?", "dap": "Góc tù." }
+      ]
+    }
+  ]
+}
