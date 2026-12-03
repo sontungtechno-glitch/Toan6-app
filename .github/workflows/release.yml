@@ -1,0 +1,80 @@
+name: Build AAB phát hành (Google Play)
+
+# Chạy tay: tab Actions > "Build AAB phát hành (Google Play)" > Run workflow.
+# Cần 4 secret trong Settings > Secrets and variables > Actions:
+#   RELEASE_KEYSTORE_BASE64   nội dung file upload-keystore.jks mã hoá base64
+#   RELEASE_KEYSTORE_PASSWORD mật khẩu kho khoá
+#   RELEASE_KEY_ALIAS         tên khoá (ví dụ: upload)
+#   RELEASE_KEY_PASSWORD      mật khẩu khoá
+# Kết quả: file .aab đã ký ở mục Artifacts của lần chạy, để tải lên Play Console.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Tên phiên bản hiển thị trên Play (ví dụ 1.0.0)'
+        required: true
+        default: '1.0.0'
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Kiểm tra đủ secret ký
+        env:
+          KS: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          KSP: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KP: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          missing=""
+          [ -z "$KS" ] && missing="$missing RELEASE_KEYSTORE_BASE64"
+          [ -z "$KSP" ] && missing="$missing RELEASE_KEYSTORE_PASSWORD"
+          [ -z "$KA" ] && missing="$missing RELEASE_KEY_ALIAS"
+          [ -z "$KP" ] && missing="$missing RELEASE_KEY_PASSWORD"
+          if [ -n "$missing" ]; then
+            echo "::error::Thiếu secret:$missing. Thêm ở Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Giải mã khoá tải lên ra file tạm
+        env:
+          KS: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+        run: echo "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"
+
+      - name: Kiểm thử lõi
+        run: chmod +x gradlew && ./gradlew :core-math:test :core-grading:test :core-content:test --no-daemon
+
+      - name: Build AAB đã ký
+        env:
+          RELEASE_KEYSTORE_PATH: ${{ runner.temp }}/upload.jks
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+          # Mã phiên bản tăng theo số lần chạy; cộng 100 để luôn lớn hơn các bản xem thử
+          VERSION_CODE: ${{ github.run_number }}00
+          VERSION_NAME: ${{ inputs.version_name }}
+        run: ./gradlew :app-toan6:bundleRelease --no-daemon
+
+      - name: Kiểm tra chữ ký
+        run: |
+          f=app-toan6/build/outputs/bundle/release/app-toan6-release.aab
+          jarsigner -verify "$f" | tail -1
+          jarsigner -verify "$f" | grep -q "jar verified"
+          cp "$f" "Toan6-${{ inputs.version_name }}-${{ github.run_number }}00.aab"
+
+      - name: Xoá khoá tạm
+        if: always()
+        run: rm -f "$RUNNER_TEMP/upload.jks"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toan6-aab-${{ inputs.version_name }}
+          path: Toan6-*.aab
+          retention-days: 30

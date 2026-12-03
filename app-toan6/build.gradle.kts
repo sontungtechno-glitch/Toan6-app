@@ -8,17 +8,35 @@ plugins {
 
 android {
     namespace = "vn.toan6.app"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "vn.toan6.giaibaitap"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 3
-        versionName = "0.3.0-preview"
+        // Google Play: từ 31/08/2026 app mới và bản cập nhật phải nhắm Android 16 (API 36)
+        targetSdk = 36
+        // CI phát hành truyền VERSION_CODE (số lần chạy) để mỗi bản tải lên Play có mã tăng dần
+        versionCode = (System.getenv("VERSION_CODE") ?: "3").toInt()
+        versionName = System.getenv("VERSION_NAME") ?: "0.3.0-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+    // Khoá tải lên (upload key) chỉ nằm trong GitHub Secrets, không commit vào repo.
+    // Workflow release.yml giải mã khoá ra file tạm rồi truyền đường dẫn và mật khẩu qua biến môi trường.
+    val keystorePath = System.getenv("RELEASE_KEYSTORE_PATH")
+    signingConfigs {
+        if (keystorePath != null) {
+            create("release") {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv("RELEASE_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("RELEASE_KEY_ALIAS")
+                keyPassword = System.getenv("RELEASE_KEY_PASSWORD")
+            }
+        }
+    }
     buildTypes {
-        release { isMinifyEnabled = false }
+        release {
+            isMinifyEnabled = false
+            if (keystorePath != null) signingConfig = signingConfigs.getByName("release")
+        }
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
