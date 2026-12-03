@@ -1,0 +1,4219 @@
+{
+ "packageId": "T6.V2.C06",
+ "schemaVersion": 1,
+ "generated": "2026-12-03",
+ "mathMarkup": "Văn bản dùng $...$ cho công thức (LaTeX rút gọn: \\frac, \\cdot, \\left/\\right, ^).",
+ "scoring": {
+  "maxPerItem": 1,
+  "notSimplified": 0.5,
+  "missingUnit": "x0.75",
+  "notLCD": 0.75,
+  "notCommonDen": 0.25,
+  "cells": "tỉ lệ ô đúng",
+  "choiceSet": "(đúng − sai)/số đáp án đúng, không âm",
+  "steps": "parent_review: lời giải từng bước lưu lại để phụ huynh xem, điểm tự động chỉ chấm đáp số"
+ },
+ "rules": {
+  "T6.V2.C06.L23.E01.a": {
+   "kind": "fraction",
+   "value": "5/15",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E01.b": {
+   "kind": "fraction",
+   "value": "5/15",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E01.c": {
+   "kind": "fraction",
+   "value": "5/8",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E01.d": {
+   "kind": "fraction",
+   "value": "6/16",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E02.a": {
+   "kind": "fraction",
+   "value": "-17/8",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "requireForm": "fraction",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E02.b": {
+   "kind": "fraction",
+   "value": "-8/-9",
+   "display": "\\frac{-8}{-9}",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "requireForm": "fraction",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E03.a": {
+   "kind": "fraction_list",
+   "values": [
+    "3/20",
+    "1/25"
+   ],
+   "unit": "m",
+   "ordered": true,
+   "requireSimplified": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E03.b": {
+   "kind": "fraction_list",
+   "values": [
+    "3/2000",
+    "7/20"
+   ],
+   "unit": "m²",
+   "ordered": true,
+   "requireSimplified": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E04.a": {
+   "kind": "fraction",
+   "value": "7/3",
+   "mode": "explain",
+   "note": "Học sinh điền phân số tối giản chung; phần giải thích để phụ huynh xem.",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E04.b": {
+   "kind": "fraction",
+   "value": "-12/17",
+   "mode": "explain",
+   "note": "Học sinh điền phân số tối giản chung; phần giải thích để phụ huynh xem.",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E05.a": {
+   "kind": "number",
+   "value": 135,
+   "mode": "explain",
+   "note": "Học sinh điền tích chung; phần giải thích để phụ huynh xem.",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E05.b": {
+   "kind": "number",
+   "value": -168,
+   "mode": "explain",
+   "note": "Học sinh điền tích chung; phần giải thích để phụ huynh xem.",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E06": {
+   "kind": "named_numbers",
+   "values": {
+    "x": -15,
+    "y": -28
+   },
+   "method": "named_values",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E07.a": {
+   "kind": "fraction",
+   "value": "2/3",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E07.b": {
+   "kind": "fraction",
+   "value": "-2/15",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E08": {
+   "kind": "multi_part",
+   "parts": {
+    "toiGian": {
+     "kind": "choice",
+     "values": [
+      "17/29"
+     ]
+    },
+    "rutGon": {
+     "kind": "fraction_list",
+     "values": [
+      "-15/32",
+      "-2/5"
+     ],
+     "ordered": true
+    }
+   },
+   "method": "multi_part",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E09": {
+   "kind": "fraction",
+   "value": "4/5",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L23.E10": {
+   "kind": "fraction_list",
+   "values": [
+    "12/26",
+    "24/52",
+    "30/65",
+    "36/78",
+    "42/91"
+   ],
+   "ordered": false,
+   "exactForm": true,
+   "allowIncludeGiven": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E11.a": {
+   "kind": "mixed",
+   "value": "6 1/7",
+   "requireSimplified": true,
+   "requireForm": "mixed",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E11.b": {
+   "kind": "mixed",
+   "value": "3 14/15",
+   "requireSimplified": true,
+   "requireForm": "mixed",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E12.a": {
+   "kind": "fraction",
+   "value": "19/4",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "requireForm": "fraction",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E12.b": {
+   "kind": "fraction",
+   "value": "98/9",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "requireForm": "fraction",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E13.a": {
+   "kind": "fraction",
+   "value": "1/15",
+   "acceptForms": [
+    "2/30"
+   ],
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E13.b": {
+   "kind": "fraction",
+   "value": "1/45",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E14.a": {
+   "kind": "fraction_list",
+   "values": [
+    "21/720",
+    "-2/720"
+   ],
+   "ordered": true,
+   "sameDenominator": true,
+   "preferLCD": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E14.b": {
+   "kind": "fraction_list",
+   "values": [
+    "-45/105",
+    "56/105",
+    "20/105"
+   ],
+   "ordered": true,
+   "sameDenominator": true,
+   "preferLCD": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E15.a": {
+   "kind": "fraction_list",
+   "values": [
+    "44/99",
+    "-27/99"
+   ],
+   "ordered": true,
+   "sameDenominator": true,
+   "preferLCD": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E15.b": {
+   "kind": "fraction_list",
+   "values": [
+    "80/45",
+    "-36/45"
+   ],
+   "ordered": true,
+   "sameDenominator": true,
+   "preferLCD": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E16.a": {
+   "kind": "compare",
+   "value": ">",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E16.b": {
+   "kind": "compare",
+   "value": "<",
+   "method": "exact",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E17": {
+   "kind": "choice",
+   "values": [
+    "Thứ Bảy"
+   ],
+   "working": {
+    "kind": "fraction_list",
+    "values": [
+     "31/2",
+     "46/3"
+    ],
+    "ordered": true,
+    "unit": "km/h"
+   },
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E18": {
+   "kind": "ordering",
+   "values": [
+    "-5/9",
+    "-5/24",
+    "-1/8",
+    "7/18",
+    "1/2"
+   ],
+   "method": "ordered_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E19": {
+   "kind": "choice",
+   "values": [
+    "3 gói"
+   ],
+   "working": {
+    "kind": "number_list",
+    "values": [
+     50000,
+     45000,
+     "130000/3"
+    ],
+    "unit": "đồng/gói"
+   },
+   "mode": "explain",
+   "method": "exact",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L24.E20": {
+   "kind": "number_set",
+   "values": [
+    5,
+    6,
+    7
+   ],
+   "method": "set_match",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E21": {
+   "kind": "table",
+   "cells": {
+    "a+b,0": "1",
+    "a-b,0": "-3/5",
+    "a+b,1": "-9/17",
+    "a-b,1": "33/17",
+    "a+b,2": "7/6",
+    "a-b,2": "1/3",
+    "a+b,3": "-1/18",
+    "a-b,3": "-37/90",
+    "a+b,4": "23/12",
+    "a-b,4": "-7/12"
+   },
+   "requireSimplified": false,
+   "simplifyPenalty": true,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E22.a": {
+   "kind": "fraction",
+   "value": "37/32",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E22.b": {
+   "kind": "fraction",
+   "value": "-59/56",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E23": {
+   "kind": "fraction",
+   "value": "5/8",
+   "unit": "cốc",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E24.a": {
+   "kind": "fraction",
+   "value": "1/2",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E24.b": {
+   "kind": "fraction",
+   "value": "-7/4",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E25.a": {
+   "kind": "fraction",
+   "value": "8/9",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E25.b": {
+   "kind": "fraction",
+   "value": "-14/13",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E26": {
+   "kind": "fraction",
+   "value": "107/210",
+   "unit": "công việc",
+   "unitOptional": true,
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E27": {
+   "kind": "fraction",
+   "value": "115/8",
+   "unit": "giờ",
+   "acceptForms": [
+    "14 3/8"
+   ],
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E28": {
+   "kind": "fraction",
+   "value": "154/15",
+   "unit": "cm",
+   "acceptForms": [
+    "10 4/15"
+   ],
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E29": {
+   "kind": "table",
+   "cells": {
+    "0,2": "-7/11",
+    "0,4": "-2/11",
+    "1,0": "-2/11",
+    "1,2": "-1/11",
+    "1,3": "4/11",
+    "2,0": "-14/11",
+    "2,1": "-13/11",
+    "3,0": "-27/11",
+    "3,1": "-10/11",
+    "4,0": "-37/11"
+   },
+   "note": "Ô (hàng, vị trí) đếm từ hàng đáy = 0, từ trái = 0.",
+   "requireSimplified": false,
+   "acceptEquivalent": true,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L25.E30": {
+   "kind": "equation_list",
+   "lines": {
+    "2": [
+     "1/3",
+     "1/6"
+    ],
+    "3": [
+     "1/4",
+     "1/12"
+    ],
+    "4": [
+     "1/5",
+     "1/20"
+    ],
+    "8": [
+     "1/9",
+     "1/72"
+    ],
+    "9": [
+     "1/10",
+     "1/90"
+    ],
+    "10": [
+     "1/11",
+     "1/110"
+    ]
+   },
+   "note": "Mỗi dòng: 1/n = 1/(n+1) + 1/(n(n+1)). Ba dòng trên: n = 2, 3, 4; ba dòng tiếp theo: n = 8, 9, 10.",
+   "requireSimplified": false,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E31": {
+   "kind": "table",
+   "cells": {
+    "ab,0": "-4/7",
+    "ab,1": "4/3",
+    "ab,2": "-7/48",
+    "ab,3": "0",
+    "ab,4": "1"
+   },
+   "requireSimplified": false,
+   "simplifyPenalty": true,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E32": {
+   "kind": "table",
+   "cells": {
+    "b,0": "-3/2",
+    "a,1": "-4/5",
+    "q,2": "54/49",
+    "b,3": "35/36",
+    "a,4": "0"
+   },
+   "requireSimplified": false,
+   "simplifyPenalty": true,
+   "cellScore": true,
+   "method": "cell_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E33.a": {
+   "kind": "fraction",
+   "value": "14",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E33.b": {
+   "kind": "fraction",
+   "value": "-18",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E34": {
+   "kind": "number",
+   "value": 13800000,
+   "unit": "km³",
+   "acceptUnits": {
+    "triệu km³": 1000000
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E35.a": {
+   "kind": "fraction",
+   "value": "7/25",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E35.b": {
+   "kind": "fraction",
+   "value": "7/3",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E36.a": {
+   "kind": "fraction",
+   "value": "19/3",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E36.b": {
+   "kind": "fraction",
+   "value": "1",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E37.a": {
+   "kind": "fraction",
+   "value": "1",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E37.b": {
+   "kind": "fraction",
+   "value": "-5",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E38": {
+   "kind": "fraction",
+   "value": "7/4",
+   "unit": "km",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E39": {
+   "kind": "number",
+   "value": "2.51",
+   "unit": "lít",
+   "approx": {
+    "accept": [
+     "2.5",
+     "2.51"
+    ],
+    "note": "Đề hỏi \"khoảng\"; chấp nhận 2,5 lít hoặc 2,51 lít (= 2510 ml)."
+   },
+   "acceptUnits": {
+    "ml": 0.001
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E40": {
+   "kind": "fraction",
+   "value": "184/15",
+   "acceptForms": [
+    "12 4/15"
+   ],
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E41.a": {
+   "kind": "fraction",
+   "value": "77/20",
+   "unit": "cm²",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L26.E41.b": {
+   "kind": "fraction",
+   "value": "9/4",
+   "unit": "cm",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E42.a": {
+   "kind": "fraction",
+   "value": "9",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E42.b": {
+   "kind": "fraction",
+   "value": "25/4",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E43.a": {
+   "kind": "fraction",
+   "value": "48",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E43.b": {
+   "kind": "fraction",
+   "value": "35",
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E44.a": {
+   "kind": "fraction",
+   "value": "3/7",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E44.b": {
+   "kind": "fraction",
+   "value": "5/8",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E45": {
+   "kind": "multi_part",
+   "parts": {
+    "itNhat": {
+     "kind": "choice",
+     "values": [
+      "Giờ thứ hai"
+     ]
+    },
+    "nhieuNhat": {
+     "kind": "choice",
+     "values": [
+      "Giờ thứ ba"
+     ]
+    }
+   },
+   "working": {
+    "kind": "fraction_list",
+    "values": [
+     "1/3",
+     "8/27",
+     "10/27"
+    ],
+    "ordered": true
+   },
+   "method": "multi_part",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E46": {
+   "kind": "number",
+   "value": 500,
+   "unit": "triệu đồng",
+   "acceptUnits": {
+    "đồng": 1e-06
+   },
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E47.a": {
+   "kind": "named_numbers",
+   "values": {
+    "Dao": 20,
+    "Thai": 120
+   },
+   "unit": "học sinh",
+   "method": "named_values",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.L27.E47.b": {
+   "kind": "fraction",
+   "value": "8/15",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.TN1": {
+   "kind": "choice_set",
+   "values": [
+    "B"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.TN2": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.TN3": {
+   "kind": "choice_set",
+   "values": [
+    "A"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.TN4": {
+   "kind": "choice_set",
+   "values": [
+    "A",
+    "D"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.TN5": {
+   "kind": "choice_set",
+   "values": [
+    "A",
+    "B",
+    "D"
+   ],
+   "partial": "per_option",
+   "method": "choice_set_partial",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E48": {
+   "kind": "fraction_list",
+   "values": [
+    "3/5",
+    "3/10",
+    "5/2"
+   ],
+   "ordered": true,
+   "unit": "giờ",
+   "requireSimplified": true,
+   "method": "fraction_list",
+   "stepGrading": "none",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E49": {
+   "kind": "fraction",
+   "value": "-1",
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E50": {
+   "kind": "fraction",
+   "value": "15/4",
+   "unit": "kg",
+   "acceptForms": [
+    "3 3/4"
+   ],
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E51": {
+   "kind": "fraction",
+   "value": "3/4",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E52": {
+   "kind": "number",
+   "value": 200,
+   "unit": "trang",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E53": {
+   "kind": "fraction",
+   "value": "5/3",
+   "requireSimplified": true,
+   "method": "fraction_compare",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E54": {
+   "kind": "number",
+   "value": 125000,
+   "unit": "đồng",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E55.a": {
+   "kind": "number",
+   "value": 40,
+   "unit": "phút",
+   "method": "numeric_with_unit",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  },
+  "T6.V2.C06.OT6.E55.b": {
+   "kind": "named_numbers",
+   "values": {
+    "I": "600/7",
+    "II": 200,
+    "III": 120
+   },
+   "unit": "phút",
+   "acceptForms": {
+    "I": [
+     "85 5/7"
+    ]
+   },
+   "method": "named_values",
+   "stepGrading": "parent_review",
+   "maxScore": 1
+  }
+ },
+ "testCases": {
+  "T6.V2.C06.L23.E01.a": [
+   {
+    "answer": {
+     "value": "1/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E01.b": [
+   {
+    "answer": {
+     "value": "1/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "4/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E01.c": [
+   {
+    "answer": {
+     "value": "5/8",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "13/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15/24",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E01.d": [
+   {
+    "answer": {
+     "value": "3/8",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "11/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "9/24",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E02.a": [
+   {
+    "answer": {
+     "value": "-17/8",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "17/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-9/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-51/24",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "-2 1/8"
+    },
+    "expect": 0.0,
+    "why": "đề yêu cầu phân số"
+   }
+  ],
+  "T6.V2.C06.L23.E02.b": [
+   {
+    "answer": {
+     "value": "8/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "17/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "24/27",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E03.a": [
+   {
+    "answer": {
+     "values": [
+      "3/20",
+      "1/25"
+     ],
+     "unit": "m"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "-3/20",
+      "1/25"
+     ],
+     "unit": "m"
+    },
+    "expect": 0.5,
+    "why": "sai một ý"
+   },
+   {
+    "answer": {
+     "values": [
+      "3/20",
+      "1/25"
+     ]
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L23.E03.b": [
+   {
+    "answer": {
+     "values": [
+      "3/2000",
+      "7/20"
+     ],
+     "unit": "m²"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "-3/2000",
+      "7/20"
+     ],
+     "unit": "m²"
+    },
+    "expect": 0.5,
+    "why": "sai một ý"
+   },
+   {
+    "answer": {
+     "values": [
+      "3/2000",
+      "7/20"
+     ]
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L23.E04.a": [
+   {
+    "answer": {
+     "value": "7/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "10/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E04.b": [
+   {
+    "answer": {
+     "value": "-12/17",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "12/17",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5/17",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-36/51",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E05.a": [
+   {
+    "answer": {
+     "value": "135",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "1350",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   }
+  ],
+  "T6.V2.C06.L23.E05.b": [
+   {
+    "answer": {
+     "value": "-168",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1680",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   }
+  ],
+  "T6.V2.C06.L23.E06": [
+   {
+    "answer": {
+     "values": {
+      "x": "-15",
+      "y": "-28"
+     },
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "x": "-14",
+      "y": "-28"
+     },
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   }
+  ],
+  "T6.V2.C06.L23.E07.a": [
+   {
+    "answer": {
+     "value": "2/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-2/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "5/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "6/9",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E07.b": [
+   {
+    "answer": {
+     "value": "-2/15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "2/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "13/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-6/45",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E08": [
+   {
+    "answer": {
+     "parts": {
+      "toiGian": {
+       "values": [
+        "17/29"
+       ]
+      },
+      "rutGon": {
+       "values": [
+        "-15/32",
+        "-2/5"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "rutGon": {
+       "values": [
+        "-15/32",
+        "-2/5"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C06.L23.E09": [
+   {
+    "answer": {
+     "value": "4/5",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-4/5",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "9/5",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "12/15",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L23.E10": [
+   {
+    "answer": {
+     "values": [
+      "12/26",
+      "24/52",
+      "30/65",
+      "36/78",
+      "42/91"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "12/26",
+      "24/52",
+      "30/65",
+      "36/78",
+      "42/91",
+      "18/39"
+     ]
+    },
+    "expect": 1.0,
+    "why": "ghi thêm phân số đã cho"
+   },
+   {
+    "answer": {
+     "values": [
+      "12/26",
+      "24/52",
+      "30/65",
+      "36/78"
+     ]
+    },
+    "expect": 0.8,
+    "why": "thiếu một phân số"
+   },
+   {
+    "answer": {
+     "values": [
+      "12/26",
+      "24/52",
+      "30/65",
+      "36/78",
+      "42/91",
+      "12/39"
+     ]
+    },
+    "expect": 0.8,
+    "why": "thêm phân số sai"
+   }
+  ],
+  "T6.V2.C06.L24.E11.a": [
+   {
+    "answer": {
+     "value": "6 1/7"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "43/7"
+    },
+    "expect": 0.0,
+    "why": "chưa viết dạng hỗn số"
+   },
+   {
+    "answer": {
+     "value": "7 1/7"
+    },
+    "expect": 0.0,
+    "why": "sai phần nguyên"
+   }
+  ],
+  "T6.V2.C06.L24.E11.b": [
+   {
+    "answer": {
+     "value": "3 14/15"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "59/15"
+    },
+    "expect": 0.0,
+    "why": "chưa viết dạng hỗn số"
+   },
+   {
+    "answer": {
+     "value": "4 14/15"
+    },
+    "expect": 0.0,
+    "why": "sai phần nguyên"
+   }
+  ],
+  "T6.V2.C06.L24.E12.a": [
+   {
+    "answer": {
+     "value": "19/4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-19/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "23/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "57/12",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "4 3/4"
+    },
+    "expect": 0.0,
+    "why": "đề yêu cầu phân số"
+   }
+  ],
+  "T6.V2.C06.L24.E12.b": [
+   {
+    "answer": {
+     "value": "98/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-98/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "107/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "294/27",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "10 8/9"
+    },
+    "expect": 0.0,
+    "why": "đề yêu cầu phân số"
+   }
+  ],
+  "T6.V2.C06.L24.E13.a": [
+   {
+    "answer": {
+     "value": "1/15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "16/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3/45",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "2/30",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "dạng tương đương được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.L24.E13.b": [
+   {
+    "answer": {
+     "value": "1/45",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1/45",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "46/45",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3/135",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L24.E14.a": [
+   {
+    "answer": {
+     "values": [
+      "21/720",
+      "-2/720"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "42/1440",
+      "-4/1440"
+     ]
+    },
+    "expect": 0.75,
+    "why": "mẫu chung không nhỏ nhất"
+   },
+   {
+    "answer": {
+     "values": [
+      "7/240",
+      "-1/360"
+     ]
+    },
+    "expect": 0.25,
+    "why": "đúng giá trị nhưng chưa quy đồng"
+   }
+  ],
+  "T6.V2.C06.L24.E14.b": [
+   {
+    "answer": {
+     "values": [
+      "-45/105",
+      "56/105",
+      "20/105"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "-90/210",
+      "112/210",
+      "40/210"
+     ]
+    },
+    "expect": 0.75,
+    "why": "mẫu chung không nhỏ nhất"
+   },
+   {
+    "answer": {
+     "values": [
+      "-3/7",
+      "8/15",
+      "4/21"
+     ]
+    },
+    "expect": 0.25,
+    "why": "đúng giá trị nhưng chưa quy đồng"
+   }
+  ],
+  "T6.V2.C06.L24.E15.a": [
+   {
+    "answer": {
+     "values": [
+      "44/99",
+      "-27/99"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "88/198",
+      "-54/198"
+     ]
+    },
+    "expect": 0.75,
+    "why": "mẫu chung không nhỏ nhất"
+   },
+   {
+    "answer": {
+     "values": [
+      "4/9",
+      "-3/11"
+     ]
+    },
+    "expect": 0.25,
+    "why": "đúng giá trị nhưng chưa quy đồng"
+   }
+  ],
+  "T6.V2.C06.L24.E15.b": [
+   {
+    "answer": {
+     "values": [
+      "80/45",
+      "-36/45"
+     ],
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "160/90",
+      "-72/90"
+     ]
+    },
+    "expect": 0.75,
+    "why": "mẫu chung không nhỏ nhất"
+   },
+   {
+    "answer": {
+     "values": [
+      "16/9",
+      "-4/5"
+     ]
+    },
+    "expect": 0.25,
+    "why": "đúng giá trị nhưng chưa quy đồng"
+   }
+  ],
+  "T6.V2.C06.L24.E16.a": [
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C06.L24.E16.b": [
+   {
+    "answer": {
+     "value": "<"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": ">"
+    },
+    "expect": 0.0,
+    "why": "ngược dấu"
+   }
+  ],
+  "T6.V2.C06.L24.E17": [
+   {
+    "answer": {
+     "value": "Thứ Bảy"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "Chủ nhật"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C06.L24.E18": [
+   {
+    "answer": {
+     "values": [
+      "-5/9",
+      "-5/24",
+      "-1/8",
+      "7/18",
+      "1/2"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng thứ tự"
+   },
+   {
+    "answer": {
+     "values": [
+      "1/2",
+      "7/18",
+      "-1/8",
+      "-5/24",
+      "-5/9"
+     ]
+    },
+    "expect": 0.0,
+    "why": "thứ tự ngược"
+   }
+  ],
+  "T6.V2.C06.L24.E19": [
+   {
+    "answer": {
+     "value": "3 gói"
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "value": "1 gói"
+    },
+    "expect": 0.0,
+    "why": "sai"
+   }
+  ],
+  "T6.V2.C06.L24.E20": [
+   {
+    "answer": {
+     "values": [
+      5,
+      6,
+      7
+     ]
+    },
+    "expect": 1.0,
+    "why": "đủ"
+   },
+   {
+    "answer": {
+     "values": [
+      5,
+      6
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một số"
+   },
+   {
+    "answer": {
+     "values": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thừa số 8"
+   }
+  ],
+  "T6.V2.C06.L25.E21": [
+   {
+    "answer": {
+     "cells": {
+      "a+b,0": "1",
+      "a-b,0": "-3/5",
+      "a+b,1": "-9/17",
+      "a-b,1": "33/17",
+      "a+b,2": "7/6",
+      "a-b,2": "1/3",
+      "a+b,3": "-1/18",
+      "a-b,3": "-37/90",
+      "a+b,4": "23/12",
+      "a-b,4": "-7/12"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "a-b,0": "-3/5",
+      "a+b,1": "-9/17",
+      "a-b,1": "33/17",
+      "a+b,2": "7/6",
+      "a-b,2": "1/3",
+      "a+b,3": "-1/18",
+      "a-b,3": "-37/90",
+      "a+b,4": "23/12",
+      "a-b,4": "-7/12"
+     }
+    },
+    "expect": 0.9,
+    "why": "bỏ trống một ô"
+   },
+   {
+    "answer": {
+     "cells": {
+      "a+b,0": "1",
+      "a-b,0": "-6/10",
+      "a+b,1": "-9/17",
+      "a-b,1": "33/17",
+      "a+b,2": "7/6",
+      "a-b,2": "1/3",
+      "a+b,3": "-1/18",
+      "a-b,3": "-37/90",
+      "a+b,4": "23/12",
+      "a-b,4": "-7/12"
+     }
+    },
+    "expect": 0.95,
+    "why": "một ô chưa rút gọn"
+   }
+  ],
+  "T6.V2.C06.L25.E22.a": [
+   {
+    "answer": {
+     "value": "37/32",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-37/32",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "69/32",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "111/96",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E22.b": [
+   {
+    "answer": {
+     "value": "-59/56",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "59/56",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-3/56",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-177/168",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E23": [
+   {
+    "answer": {
+     "value": "5/8",
+     "unit": "cốc"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5/8",
+     "unit": "cốc"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "13/8",
+     "unit": "cốc"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15/24",
+     "unit": "cốc"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cốc"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "5/8"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L25.E24.a": [
+   {
+    "answer": {
+     "value": "1/2",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1/2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "3/2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "3/6",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E24.b": [
+   {
+    "answer": {
+     "value": "-7/4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "7/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-3/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-21/12",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E25.a": [
+   {
+    "answer": {
+     "value": "8/9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "17/9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "24/27",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E25.b": [
+   {
+    "answer": {
+     "value": "-14/13",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "14/13",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-1/13",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "-42/39",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E26": [
+   {
+    "answer": {
+     "value": "107/210",
+     "unit": "công việc"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-107/210",
+     "unit": "công việc"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "317/210",
+     "unit": "công việc"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "321/630",
+     "unit": "công việc"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "công việc"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L25.E27": [
+   {
+    "answer": {
+     "value": "115/8",
+     "unit": "giờ"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-115/8",
+     "unit": "giờ"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "123/8",
+     "unit": "giờ"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "345/24",
+     "unit": "giờ"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "giờ"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "115/8"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "14 3/8",
+     "unit": "giờ"
+    },
+    "expect": 1.0,
+    "why": "dạng tương đương được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.L25.E28": [
+   {
+    "answer": {
+     "value": "154/15",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-154/15",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "169/15",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "462/45",
+     "unit": "cm"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "154/15"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "10 4/15",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "dạng tương đương được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.L25.E29": [
+   {
+    "answer": {
+     "cells": {
+      "0,2": "-7/11",
+      "0,4": "-2/11",
+      "1,0": "-2/11",
+      "1,2": "-1/11",
+      "1,3": "4/11",
+      "2,0": "-14/11",
+      "2,1": "-13/11",
+      "3,0": "-27/11",
+      "3,1": "-10/11",
+      "4,0": "-37/11"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "0,4": "-2/11",
+      "1,0": "-2/11",
+      "1,2": "-1/11",
+      "1,3": "4/11",
+      "2,0": "-14/11",
+      "2,1": "-13/11",
+      "3,0": "-27/11",
+      "3,1": "-10/11",
+      "4,0": "-37/11"
+     }
+    },
+    "expect": 0.9,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C06.L25.E30": [
+   {
+    "answer": {
+     "cells": {
+      "2": "1/3|1/6",
+      "3": "1/4|1/12",
+      "4": "1/5|1/20",
+      "8": "1/9|1/72",
+      "9": "1/10|1/90",
+      "10": "1/11|1/110"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "3": "1/4|1/12",
+      "4": "1/5|1/20",
+      "8": "1/9|1/72",
+      "9": "1/10|1/90",
+      "10": "1/11|1/110"
+     }
+    },
+    "expect": 0.8333333333333334,
+    "why": "bỏ trống một ô"
+   }
+  ],
+  "T6.V2.C06.L26.E31": [
+   {
+    "answer": {
+     "cells": {
+      "ab,0": "-4/7",
+      "ab,1": "4/3",
+      "ab,2": "-7/48",
+      "ab,3": "0",
+      "ab,4": "1"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "ab,1": "4/3",
+      "ab,2": "-7/48",
+      "ab,3": "0",
+      "ab,4": "1"
+     }
+    },
+    "expect": 0.8,
+    "why": "bỏ trống một ô"
+   },
+   {
+    "answer": {
+     "cells": {
+      "ab,0": "-8/14",
+      "ab,1": "4/3",
+      "ab,2": "-7/48",
+      "ab,3": "0",
+      "ab,4": "1"
+     }
+    },
+    "expect": 0.9,
+    "why": "một ô chưa rút gọn"
+   }
+  ],
+  "T6.V2.C06.L26.E32": [
+   {
+    "answer": {
+     "cells": {
+      "b,0": "-3/2",
+      "a,1": "-4/5",
+      "q,2": "54/49",
+      "b,3": "35/36",
+      "a,4": "0"
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng tất cả"
+   },
+   {
+    "answer": {
+     "cells": {
+      "a,1": "-4/5",
+      "q,2": "54/49",
+      "b,3": "35/36",
+      "a,4": "0"
+     }
+    },
+    "expect": 0.8,
+    "why": "bỏ trống một ô"
+   },
+   {
+    "answer": {
+     "cells": {
+      "b,0": "-6/4",
+      "a,1": "-4/5",
+      "q,2": "54/49",
+      "b,3": "35/36",
+      "a,4": "0"
+     }
+    },
+    "expect": 0.9,
+    "why": "một ô chưa rút gọn"
+   }
+  ],
+  "T6.V2.C06.L26.E33.a": [
+   {
+    "answer": {
+     "value": "14",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-14",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E33.b": [
+   {
+    "answer": {
+     "value": "-18",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "18",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-17",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E34": [
+   {
+    "answer": {
+     "value": "13800000",
+     "unit": "km³"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "13800000"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "138000000",
+     "unit": "km³"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "13,8",
+     "unit": "triệu km³"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   }
+  ],
+  "T6.V2.C06.L26.E35.a": [
+   {
+    "answer": {
+     "value": "7/25",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7/25",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "32/25",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21/75",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E35.b": [
+   {
+    "answer": {
+     "value": "7/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "10/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21/9",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E36.a": [
+   {
+    "answer": {
+     "value": "19/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-19/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "22/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "57/9",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E36.b": [
+   {
+    "answer": {
+     "value": "1",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E37.a": [
+   {
+    "answer": {
+     "value": "1",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-1",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "2",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E37.b": [
+   {
+    "answer": {
+     "value": "-5",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "5",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "-4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L26.E38": [
+   {
+    "answer": {
+     "value": "7/4",
+     "unit": "km"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-7/4",
+     "unit": "km"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "11/4",
+     "unit": "km"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "21/12",
+     "unit": "km"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "km"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "7/4"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L26.E39": [
+   {
+    "answer": {
+     "value": "2.51",
+     "unit": "lít"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "2.51"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "9",
+     "unit": "lít"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "2510",
+     "unit": "ml"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   },
+   {
+    "answer": {
+     "value": "2,5",
+     "unit": "lít"
+    },
+    "expect": 1.0,
+    "why": "giá trị gần đúng được chấp nhận"
+   },
+   {
+    "answer": {
+     "value": "2,51",
+     "unit": "lít"
+    },
+    "expect": 1.0,
+    "why": "giá trị gần đúng được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.L26.E40": [
+   {
+    "answer": {
+     "value": "184/15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-184/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "199/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "552/45",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "12 4/15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "dạng tương đương được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.L26.E41.a": [
+   {
+    "answer": {
+     "value": "77/20",
+     "unit": "cm²"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-77/20",
+     "unit": "cm²"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "97/20",
+     "unit": "cm²"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "231/60",
+     "unit": "cm²"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm²"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "77/20"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L26.E41.b": [
+   {
+    "answer": {
+     "value": "9/4",
+     "unit": "cm"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-9/4",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "13/4",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "27/12",
+     "unit": "cm"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "cm"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "9/4"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L27.E42.a": [
+   {
+    "answer": {
+     "value": "9",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-9",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "10",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E42.b": [
+   {
+    "answer": {
+     "value": "25/4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-25/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "29/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "75/12",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E43.a": [
+   {
+    "answer": {
+     "value": "48",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-48",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "49",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E43.b": [
+   {
+    "answer": {
+     "value": "35",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-35",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "36",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E44.a": [
+   {
+    "answer": {
+     "value": "3/7",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3/7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "10/7",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "9/21",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E44.b": [
+   {
+    "answer": {
+     "value": "5/8",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "13/8",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15/24",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.L27.E45": [
+   {
+    "answer": {
+     "parts": {
+      "itNhat": {
+       "values": [
+        "Giờ thứ hai"
+       ]
+      },
+      "nhieuNhat": {
+       "values": [
+        "Giờ thứ ba"
+       ]
+      }
+     }
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "parts": {
+      "nhieuNhat": {
+       "values": [
+        "Giờ thứ ba"
+       ]
+      }
+     }
+    },
+    "expect": 0.5,
+    "why": "thiếu một phần"
+   }
+  ],
+  "T6.V2.C06.L27.E46": [
+   {
+    "answer": {
+     "value": "500",
+     "unit": "triệu đồng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "500"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "5000",
+     "unit": "triệu đồng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "500000000",
+     "unit": "đồng"
+    },
+    "expect": 1.0,
+    "why": "đổi đơn vị khác"
+   }
+  ],
+  "T6.V2.C06.L27.E47.a": [
+   {
+    "answer": {
+     "values": {
+      "Dao": "20",
+      "Thai": "120"
+     },
+     "unit": "học sinh"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "Dao": "21",
+      "Thai": "120"
+     },
+     "unit": "học sinh"
+    },
+    "expect": 0.5,
+    "why": "sai một giá trị"
+   },
+   {
+    "answer": {
+     "values": {
+      "Dao": "20",
+      "Thai": "120"
+     }
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.L27.E47.b": [
+   {
+    "answer": {
+     "value": "8/15",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-8/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "23/15",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "24/45",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.OT6.TN1": [
+   {
+    "answer": {
+     "values": [
+      "B"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C06.OT6.TN2": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C06.OT6.TN3": [
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   }
+  ],
+  "T6.V2.C06.OT6.TN4": [
+   {
+    "answer": {
+     "values": [
+      "A",
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "A"
+     ]
+    },
+    "expect": 0.5,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C06.OT6.TN5": [
+   {
+    "answer": {
+     "values": [
+      "A",
+      "B",
+      "D"
+     ]
+    },
+    "expect": 1.0,
+    "why": "đúng"
+   },
+   {
+    "answer": {
+     "values": [
+      "C"
+     ]
+    },
+    "expect": 0.0,
+    "why": "chọn sai"
+   },
+   {
+    "answer": {
+     "values": [
+      "A",
+      "B"
+     ]
+    },
+    "expect": 0.6666666666666666,
+    "why": "thiếu một lựa chọn"
+   }
+  ],
+  "T6.V2.C06.OT6.E48": [
+   {
+    "answer": {
+     "values": [
+      "3/5",
+      "3/10",
+      "5/2"
+     ],
+     "unit": "giờ"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": [
+      "-3/5",
+      "3/10",
+      "5/2"
+     ],
+     "unit": "giờ"
+    },
+    "expect": 0.6666666666666666,
+    "why": "sai một ý"
+   },
+   {
+    "answer": {
+     "values": [
+      "3/5",
+      "3/10",
+      "5/2"
+     ]
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   }
+  ],
+  "T6.V2.C06.OT6.E49": [
+   {
+    "answer": {
+     "value": "-1",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "1",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "0",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.OT6.E50": [
+   {
+    "answer": {
+     "value": "15/4",
+     "unit": "kg"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-15/4",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "19/4",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "45/12",
+     "unit": "kg"
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": "kg"
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   },
+   {
+    "answer": {
+     "value": "15/4"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "3 3/4",
+     "unit": "kg"
+    },
+    "expect": 1.0,
+    "why": "dạng tương đương được chấp nhận"
+   }
+  ],
+  "T6.V2.C06.OT6.E51": [
+   {
+    "answer": {
+     "value": "3/4",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-3/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "7/4",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "9/12",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.OT6.E52": [
+   {
+    "answer": {
+     "value": "200",
+     "unit": "trang"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "200"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "2000",
+     "unit": "trang"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   }
+  ],
+  "T6.V2.C06.OT6.E53": [
+   {
+    "answer": {
+     "value": "5/3",
+     "unit": null
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "-5/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai dấu"
+   },
+   {
+    "answer": {
+     "value": "8/3",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   },
+   {
+    "answer": {
+     "value": "15/9",
+     "unit": null
+    },
+    "expect": 0.5,
+    "why": "chưa rút gọn"
+   },
+   {
+    "answer": {
+     "value": "abc",
+     "unit": null
+    },
+    "expect": 0.0,
+    "why": "không đọc được"
+   }
+  ],
+  "T6.V2.C06.OT6.E54": [
+   {
+    "answer": {
+     "value": "125000",
+     "unit": "đồng"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "125000"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "1250000",
+     "unit": "đồng"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   }
+  ],
+  "T6.V2.C06.OT6.E55.a": [
+   {
+    "answer": {
+     "value": "40",
+     "unit": "phút"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "value": "40"
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "value": "400",
+     "unit": "phút"
+    },
+    "expect": 0.0,
+    "why": "sai giá trị"
+   }
+  ],
+  "T6.V2.C06.OT6.E55.b": [
+   {
+    "answer": {
+     "values": {
+      "I": "600/7",
+      "II": "200",
+      "III": "120"
+     },
+     "unit": "phút"
+    },
+    "expect": 1.0,
+    "why": "đáp án chuẩn"
+   },
+   {
+    "answer": {
+     "values": {
+      "I": "607/7",
+      "II": "200",
+      "III": "120"
+     },
+     "unit": "phút"
+    },
+    "expect": 0.6666666666666666,
+    "why": "sai một giá trị"
+   },
+   {
+    "answer": {
+     "values": {
+      "I": "600/7",
+      "II": "200",
+      "III": "120"
+     }
+    },
+    "expect": 0.75,
+    "why": "thiếu đơn vị"
+   },
+   {
+    "answer": {
+     "values": {
+      "I": "85 5/7",
+      "II": "200",
+      "III": "120"
+     },
+     "unit": "phút"
+    },
+    "expect": 1.0,
+    "why": "hỗn số tương đương"
+   }
+  ]
+ }
+}

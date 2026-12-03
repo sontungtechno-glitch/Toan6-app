@@ -1,0 +1,57 @@
+package vn.toan6.app.ui.components
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Backspace
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import vn.toan6.app.ui.theme.Blue
+import vn.toan6.app.ui.theme.BlueSoft
+import vn.toan6.app.ui.theme.Ink
+
+/** Bàn phím toán riêng: số, dấu âm, phân số, hỗn số, dấu phẩy thập phân. */
+@Composable
+fun MathKeypad(onKey: (String) -> Unit, modifier: Modifier = Modifier) {
+    val rows = listOf(
+        listOf("7", "8", "9", "back"),
+        listOf("4", "5", "6", "frac"),
+        listOf("1", "2", "3", "neg"),
+        listOf("mixed", "0", "comma", "done"),
+    )
+    Surface(color = androidx.compose.ui.graphics.Color(0xFFE8EEF5), tonalElevation = 3.dp, modifier = modifier.testTag("keypad")) {
+        Column(Modifier.fillMaxWidth().padding(6.dp).navigationBarsPadding(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            rows.forEach { row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    row.forEach { k ->
+                        val special = k.length > 1
+                        Button(
+                            onClick = { onKey(k) },
+                            modifier = Modifier.weight(1f).height(50.dp).testTag("key:$k"),
+                            shape = MaterialTheme.shapes.medium,
+                            contentPadding = PaddingValues(0.dp),
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = if (k == "done") Blue else if (special) BlueSoft else androidx.compose.ui.graphics.Color.White,
+                                contentColor = if (k == "done") androidx.compose.ui.graphics.Color.White else Ink),
+                        ) {
+                            when (k) {
+                                "back" -> Icon(Icons.AutoMirrored.Filled.Backspace, contentDescription = "Xóa")
+                                "frac" -> MathInline(MathParser.parse("\\frac{a}{b}"), MaterialTheme.typography.bodyMedium.copy(color = Ink))
+                                "neg" -> Text("−", fontSize = 24.sp)
+                                "mixed" -> Text("Hỗn số", fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                                "comma" -> Text(",", fontSize = 24.sp)
+                                "done" -> Text("Xong", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                                else -> Text(k, fontSize = 22.sp, fontWeight = FontWeight.Medium)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
