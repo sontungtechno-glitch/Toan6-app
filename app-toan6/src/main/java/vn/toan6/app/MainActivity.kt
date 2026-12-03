@@ -49,7 +49,7 @@ fun AppNav(app: Toan6App) {
             })
         }
         composable("setup") { ProfileScreen(app, edit = false, onDone = { nav.navigate("home") { popUpTo("setup") { inclusive = true } } }) }
-        composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }) }
+        composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }, onExercise = { nav.navigate("exercise/$it") }) }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },
                 onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") })

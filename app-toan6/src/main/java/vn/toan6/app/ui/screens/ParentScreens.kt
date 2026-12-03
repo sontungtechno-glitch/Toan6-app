@@ -114,7 +114,7 @@ fun ParentHomeScreen(app: Toan6App, onBack: () -> Unit, onReview: (Long) -> Unit
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
     val profile by app.db.dao().profileFlow().collectAsState(initial = null)
     val exporter = rememberPdfExporter(app)
-    val pending = subs.filter { it.pendingReview() > 0 }
+    val pending = remember(subs) { subs.filter { it.pendingReview() > 0 } }
     val avg = if (subs.isEmpty()) 0.0 else latestPerExercise(subs).let { l -> l.sumOf { it.score / it.maxScore * 10 } / l.size }
     Column(Modifier.fillMaxSize().background(Paper).verticalScroll(rememberScrollState()).testTag("parentHome")) {
         Header("Góc phụ huynh", profile?.let { "${it.name} · Lớp ${it.className}" } ?: "", onBack)
@@ -161,6 +161,7 @@ private fun SubRow(app: Toan6App, s: SubmissionEntity, onReview: (Long) -> Unit)
             Text(exTitle(ex.no), style = MaterialTheme.typography.labelLarge, color = Ink)
             Text("${dateTime(s.submittedAt)} · ${duration(s.durationMillis)}", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         }
+        Spacer(Modifier.width(10.dp))
         Text(fmt(s.score / s.maxScore * 10), style = MaterialTheme.typography.titleLarge, color = Coral)
         Text("/10", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         Spacer(Modifier.width(8.dp))
