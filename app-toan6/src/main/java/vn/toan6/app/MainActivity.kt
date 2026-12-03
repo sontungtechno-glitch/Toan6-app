@@ -29,7 +29,14 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = application as Toan6App
-        setContent { Toan6Theme { AppNav(app) } }
+        setContent {
+            // Cỡ chữ chọn trong Cài đặt: nhân thêm vào cỡ chữ hệ thống của máy
+            val d = androidx.compose.ui.platform.LocalDensity.current
+            androidx.compose.runtime.CompositionLocalProvider(
+                androidx.compose.ui.platform.LocalDensity provides androidx.compose.ui.unit.Density(d.density, d.fontScale * app.fontScale)) {
+                Toan6Theme { AppNav(app) }
+            }
+        }
     }
 }
 
@@ -49,7 +56,10 @@ fun AppNav(app: Toan6App) {
             })
         }
         composable("setup") { ProfileScreen(app, edit = false, onDone = { nav.navigate("home") { popUpTo("setup") { inclusive = true } } }) }
-        composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }, onExercise = { nav.navigate("exercise/$it") }) }
+        composable("home") {
+            MainTabs(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }, onExercise = { nav.navigate("exercise/$it") },
+                onResult = { nav.navigate("result/$it") }, onReview = { nav.navigate("review/$it") }, onProfile = { nav.navigate("profile") })
+        }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },
                 onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") })

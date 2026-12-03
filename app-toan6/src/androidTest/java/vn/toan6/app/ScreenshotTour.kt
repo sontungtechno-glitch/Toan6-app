@@ -243,6 +243,26 @@ class ScreenshotTour {
             down(p(6.905f, 1.53f)); moveTo(p(4f, 3f)); moveTo(p(2.65f, 4.1375f)); up()
         }
         shot("36_bang_ve_8_8")
+        home()
+
+        // Thanh mục dưới đáy: Tiến độ, Cài đặt (cỡ chữ), Phụ huynh
+        rule.onNodeWithTag("tab:tiendo").performClick(); waitTag("progress")
+        shot("50_tien_do")
+        rule.onNodeWithTag("progress").performScrollToNode(hasTestTag("chapter:0")); rule.onNodeWithTag("chapter:0").performClick()
+        rule.onNodeWithTag("progress").performScrollToNode(hasTestTag("chapter:0"))
+        shot("51_tien_do_chuong_6")
+        rule.onNodeWithTag("tab:caidat").performClick(); waitTag("settings")
+        shot("52_cai_dat")
+        rule.onNodeWithTag("font:Rất lớn").performClick()
+        shot("53_cai_dat_chu_rat_lon")
+        rule.onNodeWithTag("tab:hoc").performClick(); waitTag("home")
+        shot("54_trang_chu_chu_rat_lon")
+        rule.onNodeWithTag("tab:caidat").performClick(); waitTag("settings")
+        rule.onNodeWithTag("font:Vừa").performClick()
+        rule.onNodeWithTag("tab:phuhuynh").performClick()
+        rule.waitUntil(15_000) { rule.onAllNodesWithTag("parentHome").fetchSemanticsNodes().isNotEmpty() || rule.onAllNodesWithTag("pinGate").fetchSemanticsNodes().isNotEmpty() }
+        shot("55_tab_phu_huynh")
+        back(); waitTag("home")
     }
 
     private fun home() {
