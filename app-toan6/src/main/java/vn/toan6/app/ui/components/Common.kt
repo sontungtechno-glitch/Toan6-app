@@ -45,7 +45,7 @@ fun DiagramImage(id: String, modifier: Modifier = Modifier) {
             Box(Modifier.horizontalScroll(rememberScrollState())) {
                 AsyncImage(model = req, contentDescription = "Hình minh họa", contentScale = ContentScale.Fit, modifier = Modifier.size(w.dp, h.dp))
             }
-            Text("Vuốt ngang để xem hết hình →", style = MaterialTheme.typography.bodySmall, color = InkSoft)
+            Text("Vuốt ngang để xem hết hình", style = MaterialTheme.typography.bodySmall, color = InkSoft)
         } else AsyncImage(model = req, contentDescription = "Hình minh họa", contentScale = ContentScale.Fit,
             modifier = Modifier.fillMaxWidth().heightIn(max = 260.dp))
     }
