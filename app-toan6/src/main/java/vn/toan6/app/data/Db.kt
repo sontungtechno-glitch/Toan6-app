@@ -69,6 +69,7 @@ interface AttemptDao {
     @Query("UPDATE submission SET reviewJson = :reviewJson, reviewedAt = :at, score = :score WHERE id = :id")
     suspend fun saveReview(id: Long, reviewJson: String, at: Long, score: Double)
     @Query("SELECT DISTINCT exerciseId FROM draft") fun inProgress(): Flow<List<String>>
+    @Query("SELECT exerciseId FROM draft ORDER BY updatedAt DESC LIMIT 1") fun lastDraftExercise(): Flow<String?>
 
     @Query("SELECT * FROM profile WHERE id = 1") suspend fun profile(): ProfileEntity?
     @Query("SELECT * FROM profile WHERE id = 1") fun profileFlow(): Flow<ProfileEntity?>

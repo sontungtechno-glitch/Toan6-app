@@ -31,15 +31,18 @@ import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
 
 @Composable
-fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) {
+fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit, onExercise: (String) -> Unit = {}) {
     val profile by app.db.dao().profileFlow().collectAsState(initial = null)
     val subs by app.db.dao().allSubmissions().collectAsState(initial = emptyList())
-    val doneIds = subs.map { it.exerciseId }.toSet()
+    val lastDraft by app.db.dao().lastDraftExercise().collectAsState(initial = null)
+    val doneIds = remember(subs) { subs.map { it.exerciseId }.toSet() }
+    val pend = remember(subs) { subs.sumOf { it.pendingReview() } }
     val chapters = app.content.chapters
-    val lessons = chapters.flatMap { it.lessons }.map { l -> l.copy(exercises = l.exercises.filterNot { it.notebookOnly() }) }
+    val lessons = remember(chapters) { chapters.flatMap { it.lessons }.map { l -> l.copy(exercises = l.exercises.filterNot { it.notebookOnly() }) } }
     val total = lessons.sumOf { it.exercises.size }
     val done = lessons.sumOf { l -> l.exercises.count { it.id in doneIds } }
     val next = lessons.firstOrNull { l -> l.exercises.any { it.id !in doneIds } }
+    val resume = lastDraft?.let { app.content.exercise(it) }
     LazyColumn(Modifier.fillMaxSize().background(Paper).testTag("home"), contentPadding = PaddingValues(bottom = 28.dp)) {
         item {
             Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 20.dp, end = 20.dp, top = 14.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -74,20 +77,27 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) 
                 }
             }
         }
-        if (next != null) item {
+        if (resume != null || next != null) item {
+            // Có bài đang làm dở: mở thẳng bài đó. Nếu không: mở bài học đầu tiên còn bài chưa làm.
+            val resumeLesson = resume?.let { app.content.lessonOf(it.id) }
             Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 18.dp).shadow(6.dp, CardShape).clip(CardShape).background(Color.White)
-                .clickable { onLesson(next.id) }.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                NumberTile(lessonCode(next.id), Teal)
+                .clickable { if (resume != null) onExercise(resume.id) else onLesson(next!!.id) }.testTag("continue").padding(14.dp),
+                verticalAlignment = Alignment.CenterVertically) {
+                NumberTile(lessonCode((resumeLesson ?: next)!!.id), if (resume != null) Coral else Teal)
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
-                    Text("Học tiếp", style = MaterialTheme.typography.labelLarge, color = Ink)
-                    Text(lessonTitle(next.id, next.title), style = MaterialTheme.typography.bodySmall, color = InkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    if (resume != null) {
+                        Text("Làm tiếp ${exTitle(resume.no)}", style = MaterialTheme.typography.labelLarge, color = Ink)
+                        Text("Bài đang làm dở, đã tự động lưu", style = MaterialTheme.typography.bodySmall, color = InkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    } else {
+                        Text("Học tiếp", style = MaterialTheme.typography.labelLarge, color = Ink)
+                        Text(lessonTitle(next!!.id, next.title), style = MaterialTheme.typography.bodySmall, color = InkSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
                 }
                 Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = Coral)
             }
         }
         item {
-            val pend = subs.sumOf { it.pendingReview() }
             Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp).clip(CardShape).background(Ink)
                 .clickable(onClick = onParent).testTag("parentCorner").padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(44.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp)).background(Coral), contentAlignment = Alignment.Center) {
@@ -124,8 +134,8 @@ fun HomeScreen(app: Toan6App, onLesson: (String) -> Unit, onParent: () -> Unit) 
             }
         }
         item {
-            Text("Bản xem thử 0.4 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
-                color = InkSoft, modifier = Modifier.padding(20.dp))
+            Text("Bản xem thử 0.5 · Nội dung offline, không dùng AI khi học sinh làm bài.", style = MaterialTheme.typography.bodySmall,
+                color = InkSoft, modifier = Modifier.padding(20.dp).navigationBarsPadding())
         }
     }
 }

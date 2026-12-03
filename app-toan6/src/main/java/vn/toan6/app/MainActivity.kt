@@ -17,6 +17,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
+import androidx.navigation.createGraph
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
@@ -29,7 +30,14 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = application as Toan6App
-        setContent { Toan6Theme { AppNav(app) } }
+        setContent {
+            // Cỡ chữ chọn trong Cài đặt: nhân thêm vào cỡ chữ hệ thống của máy
+            val d = androidx.compose.ui.platform.LocalDensity.current
+            androidx.compose.runtime.CompositionLocalProvider(
+                androidx.compose.ui.platform.LocalDensity provides androidx.compose.ui.unit.Density(d.density, d.fontScale * app.fontScale)) {
+                Toan6Theme { AppNav(app) }
+            }
+        }
     }
 }
 
@@ -41,7 +49,8 @@ fun AppNav(app: Toan6App) {
     val nav = rememberNavController()
     val prefs = app.getSharedPreferences("toan6", android.content.Context.MODE_PRIVATE)
     val afterWelcome = if (first == "setup") "setup" else "home"
-    NavHost(nav, startDestination = if (prefs.getBoolean("welcomed", false)) first else "welcome") {
+    // Tạo sơ đồ màn hình một lần: nếu tạo lại mỗi lần vẽ lại (ví dụ đổi cỡ chữ), app sẽ quay về màn đầu tiên.
+    val graph = remember(nav) { nav.createGraph(startDestination = if (prefs.getBoolean("welcomed", false)) first else "welcome") {
         composable("welcome") {
             WelcomeScreen(onStart = {
                 prefs.edit().putBoolean("welcomed", true).apply()
@@ -49,7 +58,10 @@ fun AppNav(app: Toan6App) {
             })
         }
         composable("setup") { ProfileScreen(app, edit = false, onDone = { nav.navigate("home") { popUpTo("setup") { inclusive = true } } }) }
-        composable("home") { HomeScreen(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }) }
+        composable("home") {
+            MainTabs(app, onLesson = { nav.navigate("lesson/$it") }, onParent = { nav.navigate("parent") }, onExercise = { nav.navigate("exercise/$it") },
+                onResult = { nav.navigate("result/$it") }, onReview = { nav.navigate("review/$it") }, onProfile = { nav.navigate("profile") })
+        }
         composable("lesson/{id}") { b ->
             LessonScreen(app, b.arguments!!.getString("id")!!, onBack = { nav.popBackStack() },
                 onExercise = { nav.navigate("exercise/$it") }, onResult = { nav.navigate("result/$it") })
@@ -79,5 +91,6 @@ fun AppNav(app: Toan6App) {
         composable("profile") {
             ParentGuard(app, onBack = { nav.popBackStack() }) { ProfileScreen(app, edit = true, onDone = { nav.popBackStack() }, onBack = { nav.popBackStack() }) }
         }
-    }
+    } }
+    NavHost(nav, graph)
 }

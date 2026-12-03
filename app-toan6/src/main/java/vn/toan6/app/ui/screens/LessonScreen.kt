@@ -18,6 +18,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import vn.toan6.app.Toan6App
+import vn.toan6.app.data.notebookOnly
 import vn.toan6.app.ui.components.*
 import vn.toan6.app.ui.theme.*
 
@@ -41,6 +42,7 @@ fun LessonScreen(app: Toan6App, lessonId: String, onBack: () -> Unit, onExercise
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(if (ex.no.startsWith("TN")) "Trắc nghiệm ${ex.no.drop(2)}" else "Bài ${ex.no}", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                             when {
+                                ex.notebookOnly() -> Chip("Làm vào vở", WarnSoft, Warn)
                                 sub != null -> { val (bg, fg) = scoreColors(sub.score / sub.maxScore); Chip("Đã nộp · ${fmt(sub.score / sub.maxScore * 10)}/10", bg, fg) }
                                 ex.id in inProgress -> Chip("Đang làm", WarnSoft, Warn)
                                 else -> Chip("Chưa làm", Color(0xFFEDF2F8), Ink.copy(alpha = 0.7f))

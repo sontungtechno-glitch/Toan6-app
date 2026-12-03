@@ -1,6 +1,9 @@
 package vn.toan6.app.ui.components
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
@@ -20,12 +23,16 @@ sealed interface MNode
 data class MText(val s: String) : MNode
 data class MFrac(val num: List<MNode>, val den: List<MNode>) : MNode
 data class MSup(val base: List<MNode>, val exp: List<MNode>) : MNode
+/** Ký hiệu góc kiểu sách giáo khoa: dấu mũ trên tên góc (\\widehat{xOy}). */
+data class MHat(val body: List<MNode>) : MNode
 
 object MathParser {
     private val symbols = mapOf(
         "cdot" to "·", "times" to "×", "ne" to "≠", "neq" to "≠", "le" to "≤", "leq" to "≤", "ge" to "≥", "geq" to "≥",
         "approx" to "≈", "in" to "∈", "ldots" to "…", "dots" to "…", "quad" to "  ", "qquad" to "    ", "," to " ", " " to " ",
         ";" to " ", "{" to "{", "}" to "}", "%" to "%", "pm" to "±", "to" to "→", "Rightarrow" to "⇒", "mid" to "|",
+        "circ" to "°", "notin" to "∉", "parallel" to "∥", "perp" to "⊥", "angle" to "∠", "cap" to "∩", "cup" to "∪",
+        "subset" to "⊂", "div" to ":", "lt" to "<", "gt" to ">", "colon" to ":",
     )
     fun parse(src: String): List<MNode> {
         val s = src.replace("$", "")
@@ -49,6 +56,7 @@ object MathParser {
                         when (cmd) {
                             "frac", "dfrac", "tfrac" -> { flush(); val n = arg(); val d = arg(); out += MFrac(n, d) }
                             "text", "mathrm", "textbf" -> { flush(); out += arg() }
+                            "widehat", "hat" -> { flush(); out += MHat(arg()) }
                             "left", "right" -> {
                                 while (i < s.length && s[i] == ' ') i++
                                 if (i < s.length) {
@@ -61,6 +69,10 @@ object MathParser {
                             }
                             else -> buf.append(symbols[cmd] ?: cmd)
                         }
+                    }
+                    // 30^\circ, 30^{\circ}: dấu độ viết liền, không đặt thành số mũ
+                    c == '^' && (s.startsWith("\\circ", i + 1) || s.startsWith("{\\circ}", i + 1)) -> {
+                        i += if (s[i + 1] == '{') 8 else 6; buf.append('°')
                     }
                     c == '^' -> {
                         i++; flush()
@@ -80,6 +92,13 @@ object MathParser {
         fun arg(): List<MNode> {
             while (i < s.length && s[i] == ' ') i++
             if (i >= s.length) return emptyList()
+            if (s[i] == '\\') {
+                // đối số là một lệnh (ví dụ ^\prime, \frac\pi 2): đọc trọn tên lệnh
+                i++; val st = i
+                if (i < s.length && !s[i].isLetter()) i++ else while (i < s.length && s[i].isLetter()) i++
+                val cmd = s.substring(st, i)
+                return listOf(MText(symbols[cmd] ?: cmd))
+            }
             return if (s[i] == '{') { i++; seq(true) } else { val c = s[i]; i++; listOf(MText(c.toString())) }
         }
     }
@@ -129,6 +148,14 @@ fun MathInline(nodes: List<MNode>, style: TextStyle) {
                         Box(Modifier.padding(vertical = 1.dp).fillMaxWidth().widthIn(min = 12.dp).height(1.5.dp).background(LocalContentColor.current.copy(alpha = 0.9f)))
                         MathInline(n.den, small)
                     }
+                }
+                is MHat -> Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.width(IntrinsicSize.Max)) {
+                    val color = LocalContentColor.current
+                    Canvas(Modifier.fillMaxWidth().padding(horizontal = 3.dp).height(5.dp)) {
+                        val w = size.width; val h = size.height
+                        drawPath(Path().apply { moveTo(0f, h); lineTo(w / 2, 0f); lineTo(w, h) }, color, style = Stroke(width = 1.4.dp.toPx()))
+                    }
+                    MathInline(n.body, style)
                 }
                 is MSup -> Row {
                     MathInline(n.base, style)

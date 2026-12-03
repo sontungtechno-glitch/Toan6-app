@@ -69,7 +69,7 @@ jobs:
           script: |
             adb install -r apk/app-toan6-debug.apk
             adb install -r apk/app-toan6-debug-androidTest.apk
-            adb shell am instrument -w -e class vn.toan6.app.MigrationTest,vn.toan6.app.ScreenshotTour,vn.toan6.app.GeoTour vn.toan6.giaibaitap.test/androidx.test.runner.AndroidJUnitRunner | tee instrument.txt
+            adb shell am instrument -w -e class vn.toan6.app.MigrationTest,vn.toan6.app.ScreenshotTour,vn.toan6.app.GeoTour,vn.toan6.app.AllExercisesTour vn.toan6.giaibaitap.test/androidx.test.runner.AndroidJUnitRunner | tee instrument.txt
             mkdir -p screens && adb exec-out run-as vn.toan6.giaibaitap tar c -C files screens > screens.tar && tar xf screens.tar -C screens --strip-components=1 || true
             adb logcat -d > screens/logcat.txt || true
             cp instrument.txt screens/ || true
@@ -105,3 +105,13 @@ jobs:
           git -c user.name=ci -c user.email=ci@local add ci-preview
           git -c user.name=ci -c user.email=ci@local commit -q -m "CI: ảnh chụp màn hình lần chạy ${{ github.run_number }}" || exit 0
           git push -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} HEAD:${{ github.ref_name }}
+      - name: Nhánh thử nghiệm - ảnh thu nhỏ của mọi bài vào nhánh riêng ci-all (ghi đè mỗi lần)
+        if: always() && github.ref != 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -d screens/all ] || exit 0
+          cd screens/all && git init -q -b ci-all
+          git -c user.name=ci -c user.email=ci@local add -A
+          git -c user.name=ci -c user.email=ci@local commit -q -m "Ảnh mọi bài, lần chạy ${{ github.run_number }}"
+          git push -f -q https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} ci-all
